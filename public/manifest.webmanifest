@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "ORVY — English Learning Platform",
+  "short_name": "ORVY",
+  "description": "ORVY — Learn • Practice • Grow. Offline-first English learning platform.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#047857",
+  "icons": [
+    {
+      "src": "./assets/aistudio/StudyFlow_f8cbf108.jpg",
+      "sizes": "1024x1024",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}

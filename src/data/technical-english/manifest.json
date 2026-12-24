@@ -1,0 +1,11 @@
+{
+  "datasetId": "orvy-technical-english-v1",
+  "name": "ORVY Technical English Vocabulary Dataset",
+  "version": "1.2.0",
+  "domain": "vocabulary",
+  "description": "Comprehensive technical English vocabulary for Computer Science, IT, Programming, Networking, Linux, and Cybersecurity.",
+  "recordCount": 3101,
+  "sourceName": "ORVY Technical English Curriculum",
+  "sourceLicense": "CC-BY-4.0",
+  "createdAt": "2026-12-06T00:00:00.000Z"
+}

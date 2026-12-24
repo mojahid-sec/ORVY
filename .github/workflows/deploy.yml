@@ -1,0 +1,138 @@
+name: Deploy ORVY to GitHub Pages
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      VITE_BASE_PATH: /ORVY/
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Setup Bun
+        uses: oven-sh/setup-bun@v2
+
+      - name: Install dependencies
+        run: |
+          if [ -f bun.lock ] || [ -f bun.lockb ]; then
+            bun install --frozen-lockfile
+          elif [ -f package-lock.json ]; then
+            npm ci
+          else
+            npm install
+          fi
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Run TypeScript check
+        run: npm run lint
+
+      - name: Clean and build production bundle for GitHub Pages
+        run: |
+          REPO_NAME="${GITHUB_REPOSITORY#*/}"
+          echo "Repository: ${GITHUB_REPOSITORY:-mojahid-sec/ORVY}"
+          echo "Production base path: ${VITE_BASE_PATH}"
+          if [ -n "$REPO_NAME" ] && [ "$REPO_NAME" != "ORVY" ]; then
+            echo "::warning::Repository name '${REPO_NAME}' does not exactly match 'ORVY'. GitHub Pages project URLs are case-sensitive."
+          fi
+          rm -rf dist
+          npm run build
+
+      - name: Verify Pages artifacts and all route chunks
+        run: |
+          test -f dist/index.html
+          test -f dist/404.html
+          test -f dist/.nojekyll
+          test -f dist/manifest.webmanifest
+          test -f dist/assets/aistudio/StudyFlow_f8cbf108.jpg
+          ! grep -q '%BASE_URL%' dist/index.html
+          ! grep -q '/src/main.tsx' dist/index.html
+          grep -q "${VITE_BASE_PATH}assets/" dist/index.html
+          grep -q "${VITE_BASE_PATH}manifest.webmanifest" dist/index.html
+          EXPECTED_SEGMENTS=$([ "$VITE_BASE_PATH" = "/" ] && echo 0 || echo 1)
+          grep -q "pathSegmentsToKeep = ${EXPECTED_SEGMENTS}" dist/404.html
+          node <<'EOF'
+          const fs = require('fs');
+          const path = require('path');
+          const basePath = process.env.VITE_BASE_PATH || '/';
+          const escBase = basePath.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+          const dir = 'dist/assets';
+          const files = new Set(fs.readdirSync(dir));
+          const expectedPages = [
+            'DashboardPage',
+            'DailyCoursePage',
+            'VocabularyPage',
+            'SpellingPage',
+            'GrammarPage',
+            'SentenceBuildingPage',
+            'SentencePage',
+            'TechnicalEnglishPage',
+            'SettingsPage',
+            'RevisionPage',
+            'GamesPage',
+            'NotebookPage',
+            'ProgressPage',
+            'ModulePlaceholderPage',
+            'NotFoundPage',
+          ];
+          for (const page of expectedPages) {
+            const re = new RegExp('^' + page + '-.*\\.js$');
+            if (![...files].some((f) => re.test(f))) {
+              throw new Error('Missing route chunk for ' + page);
+            }
+          }
+          const html = fs.readFileSync('dist/index.html', 'utf8');
+          const jsRef = html.match(new RegExp('src="' + escBase + 'assets/([^"]+\\.js)"'))?.[1];
+          const cssRef = html.match(new RegExp('href="' + escBase + 'assets/([^"]+\\.css)"'))?.[1];
+          if (!jsRef || !files.has(jsRef)) throw new Error('Main JS missing: ' + jsRef);
+          if (!cssRef || !files.has(cssRef)) throw new Error('Main CSS missing: ' + cssRef);
+          const missing = [];
+          for (const f of files) {
+            if (!f.endsWith('.js')) continue;
+            const src = fs.readFileSync(path.join(dir, f), 'utf8');
+            const re = new RegExp('(?:from|import)\\s*\\(?\\s*["\'](?:\\./|' + escBase + 'assets/|assets/)([^"\'?#]+\\.js)["\']', 'g');
+            let m;
+            while ((m = re.exec(src))) {
+              if (!files.has(m[1])) missing.push(f + ' -> ' + m[1]);
+            }
+          }
+          if (missing.length > 0) throw new Error('Missing chunk imports: ' + missing.join(', '));
+          console.log('Verified ' + files.size + ' assets for base=' + basePath + ', all 15 route chunks, JS=' + jsRef + ', CSS=' + cssRef);
+          EOF
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./dist
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,21 @@
+{
+  "datasetId": "vocabulary-core-registry",
+  "name": "ORVY Vocabulary Registry",
+  "version": "1.0.0",
+  "domain": "vocabulary",
+  "description": "Registry for structured vocabulary packs with mandatory Bangla translations.",
+  "recordCount": 35,
+  "sourceName": "ORVY Starter Vocabulary Pack",
+  "sourceLicense": "CC0-1.0",
+  "chunkFiles": [
+    "daily/daily_conversation.json",
+    "general/general_core.json",
+    "academic/academic_core.json",
+    "technical/technical_core.json",
+    "programming/programming_core.json",
+    "networking/networking_core.json",
+    "linux/linux_core.json",
+    "cybersecurity/cybersecurity_core.json"
+  ],
+  "createdAt": "2026-12-05T00:00:00.000Z"
+}

@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "datasetId": "orvy-linux-starter-v1",
+  "name": "Linux & Operating Systems Core",
+  "version": "1.0.0",
+  "sourceName": "ORVY Starter Vocabulary Pack",
+  "sourceLicense": "CC0-1.0",
+  "exportedAt": "2026-12-05T00:00:00.000Z",
+  "words": [
+    {
+      "headword": "Permission",
+      "pronunciation": "per-mish-uhn",
+      "phoneticUk": "/pəˈmɪʃ.ən/",
+      "phoneticUs": "/pɚˈmɪʃ.ən/",
+      "difficulty": "elementary",
+      "cefrLevel": "A2",
+      "categorySlugs": ["linux", "operating-systems", "daily-conversation", "nouns"],
+      "tags": ["multi-meaning", "security"],
+      "verificationStatus": "needs_review",
+      "meanings": [
+        {
+          "partOfSpeech": "noun",
+          "definition": "Access rights assigned to users or groups to read, write, or execute a file or directory.",
+          "banglaMeanings": ["অনুমতি", "প্রবেশাধিকার"],
+          "contextNote": "Linux & Operating Systems",
+          "synonyms": ["authorization", "privilege", "access"],
+          "antonyms": ["restriction", "denial"],
+          "register": "technical",
+          "verificationStatus": "needs_review",
+          "examples": [
+            {
+              "sentence": "Check file permissions before running the deployment script.",
+              "banglaTranslation": "ডিপ্লয়মেন্ট স্ক্রিপ্ট চালানোর আগে ফাইলের অনুমতি পরীক্ষা করুন।"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": "noun",
+          "definition": "Consent or official approval allowing someone to do something.",
+          "banglaMeanings": ["সম্মতি", "অনুমোদন"],
+          "contextNote": "General usage",
+          "synonyms": ["consent", "approval"],
+          "antonyms": ["prohibition"],
+          "register": "neutral",
+          "verificationStatus": "needs_review",
+          "examples": [
+            {
+              "sentence": "Students asked for permission to use the lab after class.",
+              "banglaTranslation": "শিক্ষার্থীরা ক্লাসের পর ল্যাব ব্যবহারের অনুমতি চেয়েছিল।"
+            }
+          ]
+        }
+      ],
+      "forms": [
+        { "form": "permissions", "formType": "plural" },
+        { "form": "permit", "formType": "verb_form" }
+      ]
+    },
+    {
+      "headword": "Directory",
+      "pronunciation": "di-rek-tuh-ree",
+      "phoneticUk": "/dɪˈrek.tər.i/",
+      "phoneticUs": "/dəˈrek.tɚ.i/",
+      "difficulty": "intermediate",
+      "cefrLevel": "B1",
+      "categorySlugs": ["linux", "operating-systems", "computer-fundamentals", "nouns"],
+      "tags": ["filesystem", "cli"],
+      "verificationStatus": "needs_review",
+      "meanings": [
+        {
+          "partOfSpeech": "noun",
+          "definition": "A hierarchical container within a filesystem used to organize files and subdirectories.",
+          "banglaMeanings": ["ফোল্ডার", "ডিরেক্টরি", "ফাইল রাখার স্থান"],
+          "synonyms": ["folder", "catalog"],
+          "antonyms": [],
+          "register": "technical",
+          "verificationStatus": "needs_review",
+          "examples": [
+            {
+              "sentence": "Navigate to the root directory to view the configuration files.",
+              "banglaTranslation": "কনফিগারেশন ফাইলগুলো দেখতে মূল ডিরেক্টরিতে যান।"
+            }
+          ]
+        }
+      ],
+      "forms": [
+        { "form": "directories", "formType": "plural" }
+      ]
+    },
+    {
+      "headword": "Daemon",
+      "pronunciation": "dee-muhn",
+      "phoneticUk": "/ˈdiː.mən/",
+      "phoneticUs": "/ˈdiː.mən/",
+      "difficulty": "advanced",
+      "cefrLevel": "C1",
+      "categorySlugs": ["linux", "operating-systems", "nouns"],
+      "tags": ["processes", "unix"],
+      "verificationStatus": "needs_review",
+      "meanings": [
+        {
+          "partOfSpeech": "noun",
+          "definition": "A computer program that runs silently as a background process rather than under direct interactive user control.",
+          "banglaMeanings": ["ব্যাকগ্রাউন্ড সেবা প্রক্রিয়া", "ডেমন প্রোগ্রাম"],
+          "synonyms": ["background service", "worker"],
+          "antonyms": [],
+          "register": "technical",
+          "verificationStatus": "needs_review",
+          "examples": [
+            {
+              "sentence": "A system daemon monitors incoming network connections continuously.",
+              "banglaTranslation": "একটি সিস্টেম ডেমন ক্রমাগত আগত নেটওয়ার্ক সংযোগ পর্যবেক্ষণ করে।"
+            }
+          ]
+        }
+      ],
+      "forms": [
+        { "form": "daemons", "formType": "plural" }
+      ]
+    }
+  ]
+}

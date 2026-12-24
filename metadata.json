@@ -1,0 +1,6 @@
+{
+  "name": "ORVY",
+  "description": "ORVY — Learn • Practice • Grow. A scalable, offline-first English learning platform foundation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

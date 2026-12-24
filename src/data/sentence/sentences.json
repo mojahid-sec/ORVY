@@ -1,0 +1,2536 @@
+{
+  "module": "Sentence",
+  "totalSentences": 400,
+  "categories": [
+    {
+      "id": 1,
+      "name": "Morning Routine",
+      "nameBn": "সকালের দৈনন্দিন কাজ",
+      "sentences": [
+        {
+          "id": 1,
+          "english": "I wake up early.",
+          "bangla": "আমি সকালে ঘুম থেকে উঠি।",
+          "completed": false
+        },
+        {
+          "id": 2,
+          "english": "I am getting out of bed.",
+          "bangla": "আমি বিছানা থেকে উঠছি।",
+          "completed": false
+        },
+        {
+          "id": 3,
+          "english": "Wake up!",
+          "bangla": "ঘুম থেকে ওঠো!",
+          "completed": false
+        },
+        {
+          "id": 4,
+          "english": "What time is it?",
+          "bangla": "এখন কয়টা বাজে?",
+          "completed": false
+        },
+        {
+          "id": 5,
+          "english": "It's a beautiful morning.",
+          "bangla": "সকালটা খুব সুন্দর।",
+          "completed": false
+        },
+        {
+          "id": 6,
+          "english": "Open the window.",
+          "bangla": "জানালাটি খোলো।",
+          "completed": false
+        },
+        {
+          "id": 7,
+          "english": "I am making my bed.",
+          "bangla": "আমি বিছানা গুছাচ্ছি।",
+          "completed": false
+        },
+        {
+          "id": 8,
+          "english": "I am brushing my teeth.",
+          "bangla": "আমি দাঁত ব্রাশ করছি।",
+          "completed": false
+        },
+        {
+          "id": 9,
+          "english": "I am washing my face.",
+          "bangla": "আমি মুখ ধুচ্ছি।",
+          "completed": false
+        },
+        {
+          "id": 10,
+          "english": "I am going to take a shower.",
+          "bangla": "আমি গোসল করতে যাচ্ছি।",
+          "completed": false
+        },
+        {
+          "id": 11,
+          "english": "Are you awake?",
+          "bangla": "তুমি কি জেগে আছো?",
+          "completed": false
+        },
+        {
+          "id": 12,
+          "english": "I feel fresh today.",
+          "bangla": "আজ আমার বেশ সতেজ লাগছে।",
+          "completed": false
+        },
+        {
+          "id": 13,
+          "english": "I am getting dressed.",
+          "bangla": "আমি পোশাক পরছি।",
+          "completed": false
+        },
+        {
+          "id": 14,
+          "english": "I am getting ready.",
+          "bangla": "আমি প্রস্তুত হচ্ছি।",
+          "completed": false
+        },
+        {
+          "id": 15,
+          "english": "Hurry up!",
+          "bangla": "তাড়াতাড়ি করো!",
+          "completed": false
+        },
+        {
+          "id": 16,
+          "english": "I have a busy day ahead.",
+          "bangla": "সামনে আমার ব্যস্ত একটি দিন।",
+          "completed": false
+        },
+        {
+          "id": 17,
+          "english": "The weather is nice today.",
+          "bangla": "আজ আবহাওয়া সুন্দর।",
+          "completed": false
+        },
+        {
+          "id": 18,
+          "english": "Let's have some tea.",
+          "bangla": "চলো চা খাই।",
+          "completed": false
+        },
+        {
+          "id": 19,
+          "english": "Let's start the day.",
+          "bangla": "চলো দিনটি শুরু করি।",
+          "completed": false
+        },
+        {
+          "id": 20,
+          "english": "I will make today productive.",
+          "bangla": "আজকের দিনটি ফলপ্রসূ করব।",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Food & Kitchen",
+      "nameBn": "খাবার ও রান্নাঘর",
+      "sentences": [
+        {
+          "id": 21,
+          "english": "I am hungry.",
+          "bangla": "আমার ক্ষুধা লেগেছে।",
+          "completed": false
+        },
+        {
+          "id": 22,
+          "english": "I am thirsty.",
+          "bangla": "আমার পিপাসা পেয়েছে।",
+          "completed": false
+        },
+        {
+          "id": 23,
+          "english": "What is for breakfast?",
+          "bangla": "সকালের নাস্তায় কী আছে?",
+          "completed": false
+        },
+        {
+          "id": 24,
+          "english": "Breakfast is ready.",
+          "bangla": "সকালের নাস্তা তৈরি।",
+          "completed": false
+        },
+        {
+          "id": 25,
+          "english": "Please have your breakfast.",
+          "bangla": "দয়া করে নাশতা খেয়ে নাও।",
+          "completed": false
+        },
+        {
+          "id": 26,
+          "english": "I would like some tea.",
+          "bangla": "আমি একটু চা চাই।",
+          "completed": false
+        },
+        {
+          "id": 27,
+          "english": "Do you want some coffee?",
+          "bangla": "তুমি কি কফি চাও?",
+          "completed": false
+        },
+        {
+          "id": 28,
+          "english": "Please give me a glass of water.",
+          "bangla": "আমাকে এক গ্লাস পানি দাও।",
+          "completed": false
+        },
+        {
+          "id": 29,
+          "english": "The food smells delicious.",
+          "bangla": "খাবারের ঘ্রাণ খুব সুন্দর।",
+          "completed": false
+        },
+        {
+          "id": 30,
+          "english": "It tastes delicious.",
+          "bangla": "খেতে খুব সুস্বাদু।",
+          "completed": false
+        },
+        {
+          "id": 31,
+          "english": "I am cooking rice.",
+          "bangla": "আমি ভাত রান্না করছি।",
+          "completed": false
+        },
+        {
+          "id": 32,
+          "english": "Please bring a plate.",
+          "bangla": "একটি প্লেট নিয়ে এসো।",
+          "completed": false
+        },
+        {
+          "id": 33,
+          "english": "Pass me the spoon.",
+          "bangla": "আমাকে চামচটা দাও।",
+          "completed": false
+        },
+        {
+          "id": 34,
+          "english": "The food is too hot.",
+          "bangla": "খাবারটি খুব গরম।",
+          "completed": false
+        },
+        {
+          "id": 35,
+          "english": "I need some salt.",
+          "bangla": "আমার একটু লবণ দরকার।",
+          "completed": false
+        },
+        {
+          "id": 36,
+          "english": "Don't waste food.",
+          "bangla": "খাবার নষ্ট করো না।",
+          "completed": false
+        },
+        {
+          "id": 37,
+          "english": "Eat slowly.",
+          "bangla": "ধীরে ধীরে খাও।",
+          "completed": false
+        },
+        {
+          "id": 38,
+          "english": "I have finished eating.",
+          "bangla": "আমার খাওয়া হয়ে গেছে।",
+          "completed": false
+        },
+        {
+          "id": 39,
+          "english": "Please wash the dishes.",
+          "bangla": "দয়া করে বাসনগুলো ধুয়ে দাও।",
+          "completed": false
+        },
+        {
+          "id": 40,
+          "english": "Let's have lunch together.",
+          "bangla": "চলো একসঙ্গে দুপুরের খাবার খাই।",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Family Conversation",
+      "nameBn": "পরিবারের সঙ্গে কথোপকথন",
+      "sentences": [
+        {
+          "id": 41,
+          "english": "How are you?",
+          "bangla": "তুমি কেমন আছো?",
+          "completed": false
+        },
+        {
+          "id": 42,
+          "english": "I am doing well.",
+          "bangla": "আমি ভালো আছি।",
+          "completed": false
+        },
+        {
+          "id": 43,
+          "english": "What are you doing?",
+          "bangla": "তুমি কী করছো?",
+          "completed": false
+        },
+        {
+          "id": 44,
+          "english": "Where are you going?",
+          "bangla": "তুমি কোথায় যাচ্ছো?",
+          "completed": false
+        },
+        {
+          "id": 45,
+          "english": "Come here, please.",
+          "bangla": "দয়া করে এখানে আসো।",
+          "completed": false
+        },
+        {
+          "id": 46,
+          "english": "Sit down, please.",
+          "bangla": "দয়া করে বসো।",
+          "completed": false
+        },
+        {
+          "id": 47,
+          "english": "Listen to me carefully.",
+          "bangla": "আমার কথা মনোযোগ দিয়ে শোনো।",
+          "completed": false
+        },
+        {
+          "id": 48,
+          "english": "Don't worry.",
+          "bangla": "চিন্তা করো না।",
+          "completed": false
+        },
+        {
+          "id": 49,
+          "english": "Everything will be fine.",
+          "bangla": "সবকিছু ঠিক হয়ে যাবে।",
+          "completed": false
+        },
+        {
+          "id": 50,
+          "english": "Take care of yourself.",
+          "bangla": "নিজের যত্ন নিও।",
+          "completed": false
+        },
+        {
+          "id": 51,
+          "english": "I am busy right now.",
+          "bangla": "আমি এখন ব্যস্ত।",
+          "completed": false
+        },
+        {
+          "id": 52,
+          "english": "Give me a minute.",
+          "bangla": "আমাকে এক মিনিট সময় দাও।",
+          "completed": false
+        },
+        {
+          "id": 53,
+          "english": "I will be back soon.",
+          "bangla": "আমি শিগগিরই ফিরে আসব।",
+          "completed": false
+        },
+        {
+          "id": 54,
+          "english": "Please help me.",
+          "bangla": "দয়া করে আমাকে সাহায্য করো।",
+          "completed": false
+        },
+        {
+          "id": 55,
+          "english": "Can you hear me?",
+          "bangla": "তুমি কি আমার কথা শুনতে পাচ্ছো?",
+          "completed": false
+        },
+        {
+          "id": 56,
+          "english": "I don't understand.",
+          "bangla": "আমি বুঝতে পারছি না।",
+          "completed": false
+        },
+        {
+          "id": 57,
+          "english": "Please speak slowly.",
+          "bangla": "দয়া করে ধীরে কথা বলো।",
+          "completed": false
+        },
+        {
+          "id": 58,
+          "english": "Say it again.",
+          "bangla": "আবার বলো।",
+          "completed": false
+        },
+        {
+          "id": 59,
+          "english": "That's a good idea.",
+          "bangla": "এটি একটি ভালো ধারণা।",
+          "completed": false
+        },
+        {
+          "id": 60,
+          "english": "I agree with you.",
+          "bangla": "আমি তোমার সঙ্গে একমত।",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Travel & Transportation",
+      "nameBn": "বাইরে চলাফেরা ও যাতায়াত",
+      "sentences": [
+        {
+          "id": 61,
+          "english": "I am going outside.",
+          "bangla": "আমি বাইরে যাচ্ছি।",
+          "completed": false
+        },
+        {
+          "id": 62,
+          "english": "Where is the bus stop?",
+          "bangla": "বাসস্ট্যান্ড কোথায়?",
+          "completed": false
+        },
+        {
+          "id": 63,
+          "english": "I need a taxi.",
+          "bangla": "আমার একটি ট্যাক্সি দরকার।",
+          "completed": false
+        },
+        {
+          "id": 64,
+          "english": "How much is the fare?",
+          "bangla": "ভাড়া কত?",
+          "completed": false
+        },
+        {
+          "id": 65,
+          "english": "Please stop here.",
+          "bangla": "দয়া করে এখানে থামুন।",
+          "completed": false
+        },
+        {
+          "id": 66,
+          "english": "How far is it?",
+          "bangla": "এটি কত দূরে?",
+          "completed": false
+        },
+        {
+          "id": 67,
+          "english": "Is it far from here?",
+          "bangla": "এটি কি এখান থেকে দূরে?",
+          "completed": false
+        },
+        {
+          "id": 68,
+          "english": "Turn left.",
+          "bangla": "বামে মোড় নিন।",
+          "completed": false
+        },
+        {
+          "id": 69,
+          "english": "Turn right.",
+          "bangla": "ডানে মোড় নিন।",
+          "completed": false
+        },
+        {
+          "id": 70,
+          "english": "Go straight ahead.",
+          "bangla": "সোজা সামনে যান।",
+          "completed": false
+        },
+        {
+          "id": 71,
+          "english": "I am on my way.",
+          "bangla": "আমি পথে আছি।",
+          "completed": false
+        },
+        {
+          "id": 72,
+          "english": "I am getting late.",
+          "bangla": "আমার দেরি হয়ে যাচ্ছে।",
+          "completed": false
+        },
+        {
+          "id": 73,
+          "english": "The traffic is heavy.",
+          "bangla": "যানজট অনেক।",
+          "completed": false
+        },
+        {
+          "id": 74,
+          "english": "Be careful.",
+          "bangla": "সাবধান থাকুন।",
+          "completed": false
+        },
+        {
+          "id": 75,
+          "english": "Watch your step.",
+          "bangla": "পা ফেলে সাবধানে চলুন।",
+          "completed": false
+        },
+        {
+          "id": 76,
+          "english": "I have reached my destination.",
+          "bangla": "আমি গন্তব্যে পৌঁছেছি।",
+          "completed": false
+        },
+        {
+          "id": 77,
+          "english": "Please wait for me.",
+          "bangla": "আমার জন্য অপেক্ষা করুন।",
+          "completed": false
+        },
+        {
+          "id": 78,
+          "english": "I missed the bus.",
+          "bangla": "আমি বাসটি ধরতে পারিনি।",
+          "completed": false
+        },
+        {
+          "id": 79,
+          "english": "Let's go together.",
+          "bangla": "চলো একসঙ্গে যাই।",
+          "completed": false
+        },
+        {
+          "id": 80,
+          "english": "Have a safe journey.",
+          "bangla": "আপনার যাত্রা নিরাপদ হোক।",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Shopping & Market",
+      "nameBn": "বাজার ও কেনাকাটা",
+      "sentences": [
+        {
+          "id": 81,
+          "english": "How much does it cost?",
+          "bangla": "এটির দাম কত?",
+          "completed": false
+        },
+        {
+          "id": 82,
+          "english": "It's too expensive.",
+          "bangla": "এটি অনেক দামি।",
+          "completed": false
+        },
+        {
+          "id": 83,
+          "english": "Can you reduce the price?",
+          "bangla": "দাম কি একটু কমাতে পারবেন?",
+          "completed": false
+        },
+        {
+          "id": 84,
+          "english": "I want to buy this.",
+          "bangla": "আমি এটি কিনতে চাই।",
+          "completed": false
+        },
+        {
+          "id": 85,
+          "english": "Show me another one.",
+          "bangla": "আমাকে আরেকটি দেখান।",
+          "completed": false
+        },
+        {
+          "id": 86,
+          "english": "Do you have a different color?",
+          "bangla": "অন্য রং আছে কি?",
+          "completed": false
+        },
+        {
+          "id": 87,
+          "english": "I am just looking.",
+          "bangla": "আমি শুধু দেখছি।",
+          "completed": false
+        },
+        {
+          "id": 88,
+          "english": "Where is the cashier?",
+          "bangla": "ক্যাশিয়ার কোথায়?",
+          "completed": false
+        },
+        {
+          "id": 89,
+          "english": "Can I pay by card?",
+          "bangla": "আমি কি কার্ড দিয়ে পেমেন্ট করতে পারি?",
+          "completed": false
+        },
+        {
+          "id": 90,
+          "english": "Please give me a receipt.",
+          "bangla": "দয়া করে আমাকে রসিদ দিন।",
+          "completed": false
+        },
+        {
+          "id": 91,
+          "english": "I need a shopping bag.",
+          "bangla": "আমার একটি শপিং ব্যাগ দরকার।",
+          "completed": false
+        },
+        {
+          "id": 92,
+          "english": "This is too small.",
+          "bangla": "এটি খুব ছোট।",
+          "completed": false
+        },
+        {
+          "id": 93,
+          "english": "This is too big.",
+          "bangla": "এটি খুব বড়।",
+          "completed": false
+        },
+        {
+          "id": 94,
+          "english": "Do you have a larger size?",
+          "bangla": "আরও বড় সাইজ আছে কি?",
+          "completed": false
+        },
+        {
+          "id": 95,
+          "english": "I like this one.",
+          "bangla": "এটি আমার পছন্দ হয়েছে।",
+          "completed": false
+        },
+        {
+          "id": 96,
+          "english": "I don't like this color.",
+          "bangla": "এই রংটি আমার পছন্দ নয়।",
+          "completed": false
+        },
+        {
+          "id": 97,
+          "english": "Is there any discount?",
+          "bangla": "কোনো ছাড় আছে কি?",
+          "completed": false
+        },
+        {
+          "id": 98,
+          "english": "I will think about it.",
+          "bangla": "আমি এটি নিয়ে ভাবব।",
+          "completed": false
+        },
+        {
+          "id": 99,
+          "english": "Pack it, please.",
+          "bangla": "দয়া করে এটি প্যাক করে দিন।",
+          "completed": false
+        },
+        {
+          "id": 100,
+          "english": "Thank you for your service.",
+          "bangla": "আপনার সেবার জন্য ধন্যবাদ।",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Study & Workplace",
+      "nameBn": "পড়াশোনা ও কর্মক্ষেত্র",
+      "sentences": [
+        {
+          "id": 101,
+          "english": "I am studying English.",
+          "bangla": "আমি ইংরেজি পড়ছি।",
+          "completed": false
+        },
+        {
+          "id": 102,
+          "english": "I want to improve my English.",
+          "bangla": "আমি আমার ইংরেজি উন্নত করতে চাই।",
+          "completed": false
+        },
+        {
+          "id": 103,
+          "english": "Practice makes perfect.",
+          "bangla": "অনুশীলন মানুষকে দক্ষ করে তোলে।",
+          "completed": false
+        },
+        {
+          "id": 104,
+          "english": "Please explain this.",
+          "bangla": "দয়া করে এটি বুঝিয়ে বলুন।",
+          "completed": false
+        },
+        {
+          "id": 105,
+          "english": "I have a question.",
+          "bangla": "আমার একটি প্রশ্ন আছে।",
+          "completed": false
+        },
+        {
+          "id": 106,
+          "english": "May I ask something?",
+          "bangla": "আমি কি কিছু জিজ্ঞাসা করতে পারি?",
+          "completed": false
+        },
+        {
+          "id": 107,
+          "english": "I have completed my homework.",
+          "bangla": "আমি আমার বাড়ির কাজ শেষ করেছি।",
+          "completed": false
+        },
+        {
+          "id": 108,
+          "english": "I need more practice.",
+          "bangla": "আমার আরও অনুশীলন দরকার।",
+          "completed": false
+        },
+        {
+          "id": 109,
+          "english": "Don't be afraid of making mistakes.",
+          "bangla": "ভুল করতে ভয় পেও না।",
+          "completed": false
+        },
+        {
+          "id": 110,
+          "english": "I am learning something new.",
+          "bangla": "আমি নতুন কিছু শিখছি।",
+          "completed": false
+        },
+        {
+          "id": 111,
+          "english": "Let's start the lesson.",
+          "bangla": "চলো পাঠ শুরু করি।",
+          "completed": false
+        },
+        {
+          "id": 112,
+          "english": "Please pay attention.",
+          "bangla": "দয়া করে মনোযোগ দাও।",
+          "completed": false
+        },
+        {
+          "id": 113,
+          "english": "Open your book.",
+          "bangla": "তোমার বই খোলো।",
+          "completed": false
+        },
+        {
+          "id": 114,
+          "english": "Write it down.",
+          "bangla": "এটি লিখে নাও।",
+          "completed": false
+        },
+        {
+          "id": 115,
+          "english": "Read it aloud.",
+          "bangla": "এটি জোরে জোরে পড়ো।",
+          "completed": false
+        },
+        {
+          "id": 116,
+          "english": "I understand the topic.",
+          "bangla": "আমি বিষয়টি বুঝতে পেরেছি।",
+          "completed": false
+        },
+        {
+          "id": 117,
+          "english": "I need some clarification.",
+          "bangla": "আমার কিছু বিষয় পরিষ্কার করা দরকার।",
+          "completed": false
+        },
+        {
+          "id": 118,
+          "english": "Let's discuss the matter.",
+          "bangla": "চলো বিষয়টি আলোচনা করি।",
+          "completed": false
+        },
+        {
+          "id": 119,
+          "english": "I will try my best.",
+          "bangla": "আমি আমার সর্বোচ্চ চেষ্টা করব।",
+          "completed": false
+        },
+        {
+          "id": 120,
+          "english": "Never stop learning.",
+          "bangla": "শেখা কখনো বন্ধ করো না।",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Friends Conversation",
+      "nameBn": "বন্ধুদের সঙ্গে কথোপকথন",
+      "sentences": [
+        {
+          "id": 121,
+          "english": "What's up?",
+          "bangla": "কী খবর?",
+          "completed": false
+        },
+        {
+          "id": 122,
+          "english": "Long time no see.",
+          "bangla": "অনেক দিন দেখা হয় না।",
+          "completed": false
+        },
+        {
+          "id": 123,
+          "english": "How have you been?",
+          "bangla": "তুমি কেমন আছো এত দিন?",
+          "completed": false
+        },
+        {
+          "id": 124,
+          "english": "What are you up to?",
+          "bangla": "কী নিয়ে ব্যস্ত আছো?",
+          "completed": false
+        },
+        {
+          "id": 125,
+          "english": "Let's hang out.",
+          "bangla": "চলো একসঙ্গে সময় কাটাই।",
+          "completed": false
+        },
+        {
+          "id": 126,
+          "english": "That's awesome!",
+          "bangla": "দারুণ তো!",
+          "completed": false
+        },
+        {
+          "id": 127,
+          "english": "Are you serious?",
+          "bangla": "তুমি কি সত্যি বলছো?",
+          "completed": false
+        },
+        {
+          "id": 128,
+          "english": "No way!",
+          "bangla": "অসম্ভব! / তাই নাকি!",
+          "completed": false
+        },
+        {
+          "id": 129,
+          "english": "That's interesting.",
+          "bangla": "বিষয়টি মজার।",
+          "completed": false
+        },
+        {
+          "id": 130,
+          "english": "I am kidding.",
+          "bangla": "আমি মজা করছি।",
+          "completed": false
+        },
+        {
+          "id": 131,
+          "english": "Don't take it seriously.",
+          "bangla": "বিষয়টি সিরিয়াসভাবে নিয়ো না।",
+          "completed": false
+        },
+        {
+          "id": 132,
+          "english": "You made my day.",
+          "bangla": "তুমি আমার দিনটি আনন্দময় করে দিলে।",
+          "completed": false
+        },
+        {
+          "id": 133,
+          "english": "I missed you.",
+          "bangla": "তোমাকে খুব মনে পড়েছে।",
+          "completed": false
+        },
+        {
+          "id": 134,
+          "english": "Keep in touch.",
+          "bangla": "যোগাযোগ রেখো।",
+          "completed": false
+        },
+        {
+          "id": 135,
+          "english": "See you later.",
+          "bangla": "পরে দেখা হবে।",
+          "completed": false
+        },
+        {
+          "id": 136,
+          "english": "I am happy for you.",
+          "bangla": "তোমার জন্য আমি আনন্দিত।",
+          "completed": false
+        },
+        {
+          "id": 137,
+          "english": "That's not fair.",
+          "bangla": "এটা ন্যায্য নয়।",
+          "completed": false
+        },
+        {
+          "id": 138,
+          "english": "You are absolutely right.",
+          "bangla": "তুমি একদম ঠিক বলেছো।",
+          "completed": false
+        },
+        {
+          "id": 139,
+          "english": "Let's take a break.",
+          "bangla": "চলো একটু বিরতি নিই।",
+          "completed": false
+        },
+        {
+          "id": 140,
+          "english": "Have fun!",
+          "bangla": "আনন্দ করো!",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Feelings & Emotions",
+      "nameBn": "অনুভূতি ও মনের কথা",
+      "sentences": [
+        {
+          "id": 141,
+          "english": "I am happy.",
+          "bangla": "আমি খুশি।",
+          "completed": false
+        },
+        {
+          "id": 142,
+          "english": "I am feeling sad.",
+          "bangla": "আমার মন খারাপ লাগছে।",
+          "completed": false
+        },
+        {
+          "id": 143,
+          "english": "I am excited.",
+          "bangla": "আমি খুব উচ্ছ্বসিত।",
+          "completed": false
+        },
+        {
+          "id": 144,
+          "english": "I am nervous.",
+          "bangla": "আমি নার্ভাস বোধ করছি।",
+          "completed": false
+        },
+        {
+          "id": 145,
+          "english": "I am confused.",
+          "bangla": "আমি বিভ্রান্ত।",
+          "completed": false
+        },
+        {
+          "id": 146,
+          "english": "I am disappointed.",
+          "bangla": "আমি হতাশ।",
+          "completed": false
+        },
+        {
+          "id": 147,
+          "english": "I feel better now.",
+          "bangla": "এখন আমার ভালো লাগছে।",
+          "completed": false
+        },
+        {
+          "id": 148,
+          "english": "I am proud of you.",
+          "bangla": "তোমাকে নিয়ে আমি গর্বিত।",
+          "completed": false
+        },
+        {
+          "id": 149,
+          "english": "I appreciate your help.",
+          "bangla": "তোমার সাহায্যের জন্য আমি কৃতজ্ঞ।",
+          "completed": false
+        },
+        {
+          "id": 150,
+          "english": "I am sorry.",
+          "bangla": "আমি দুঃখিত।",
+          "completed": false
+        },
+        {
+          "id": 151,
+          "english": "Please forgive me.",
+          "bangla": "দয়া করে আমাকে ক্ষমা করো।",
+          "completed": false
+        },
+        {
+          "id": 152,
+          "english": "That's my mistake.",
+          "bangla": "এটি আমার ভুল।",
+          "completed": false
+        },
+        {
+          "id": 153,
+          "english": "I didn't mean that.",
+          "bangla": "আমি ওটা বোঝাতে চাইনি।",
+          "completed": false
+        },
+        {
+          "id": 154,
+          "english": "I feel comfortable.",
+          "bangla": "আমার স্বস্তি লাগছে।",
+          "completed": false
+        },
+        {
+          "id": 155,
+          "english": "I need some rest.",
+          "bangla": "আমার একটু বিশ্রাম দরকার।",
+          "completed": false
+        },
+        {
+          "id": 156,
+          "english": "I am worried about you.",
+          "bangla": "আমি তোমাকে নিয়ে চিন্তিত।",
+          "completed": false
+        },
+        {
+          "id": 157,
+          "english": "I hope for the best.",
+          "bangla": "আমি ভালো কিছুর আশা করি।",
+          "completed": false
+        },
+        {
+          "id": 158,
+          "english": "Everything happens for a reason.",
+          "bangla": "সবকিছুর পেছনেই কোনো না কোনো কারণ থাকে।",
+          "completed": false
+        },
+        {
+          "id": 159,
+          "english": "I believe in myself.",
+          "bangla": "আমি নিজের ওপর বিশ্বাস রাখি।",
+          "completed": false
+        },
+        {
+          "id": 160,
+          "english": "Never lose hope.",
+          "bangla": "কখনো আশা হারিয়ো না।",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Phone & Online Conversation",
+      "nameBn": "ফোন ও অনলাইনে কথোপকথন",
+      "sentences": [
+        {
+          "id": 161,
+          "english": "Hello, who is speaking?",
+          "bangla": "হ্যালো, কে বলছেন?",
+          "completed": false
+        },
+        {
+          "id": 162,
+          "english": "Can I speak to you?",
+          "bangla": "আমি কি আপনার সঙ্গে কথা বলতে পারি?",
+          "completed": false
+        },
+        {
+          "id": 163,
+          "english": "Are you available now?",
+          "bangla": "আপনি কি এখন সময় দিতে পারবেন?",
+          "completed": false
+        },
+        {
+          "id": 164,
+          "english": "I will call you later.",
+          "bangla": "আমি আপনাকে পরে ফোন করব।",
+          "completed": false
+        },
+        {
+          "id": 165,
+          "english": "Please call me back.",
+          "bangla": "দয়া করে আমাকে আবার ফোন করুন।",
+          "completed": false
+        },
+        {
+          "id": 166,
+          "english": "Your voice is breaking up.",
+          "bangla": "আপনার কথা স্পষ্ট শোনা যাচ্ছে না।",
+          "completed": false
+        },
+        {
+          "id": 167,
+          "english": "I can't hear you clearly.",
+          "bangla": "আমি আপনাকে পরিষ্কার শুনতে পাচ্ছি না।",
+          "completed": false
+        },
+        {
+          "id": 168,
+          "english": "Can you hear me now?",
+          "bangla": "এখন কি আমাকে শুনতে পাচ্ছেন?",
+          "completed": false
+        },
+        {
+          "id": 169,
+          "english": "Please send me a message.",
+          "bangla": "আমাকে একটি মেসেজ পাঠান।",
+          "completed": false
+        },
+        {
+          "id": 170,
+          "english": "Check your inbox.",
+          "bangla": "আপনার ইনবক্স দেখুন।",
+          "completed": false
+        },
+        {
+          "id": 171,
+          "english": "I have sent you the file.",
+          "bangla": "আমি আপনাকে ফাইলটি পাঠিয়েছি।",
+          "completed": false
+        },
+        {
+          "id": 172,
+          "english": "Did you get my message?",
+          "bangla": "আপনি কি আমার মেসেজ পেয়েছেন?",
+          "completed": false
+        },
+        {
+          "id": 173,
+          "english": "Let me check.",
+          "bangla": "আমাকে একটু দেখতে দিন।",
+          "completed": false
+        },
+        {
+          "id": 174,
+          "english": "I am online now.",
+          "bangla": "আমি এখন অনলাইনে আছি।",
+          "completed": false
+        },
+        {
+          "id": 175,
+          "english": "Please share the link.",
+          "bangla": "দয়া করে লিংকটি শেয়ার করুন।",
+          "completed": false
+        },
+        {
+          "id": 176,
+          "english": "I will reply soon.",
+          "bangla": "আমি শিগগিরই উত্তর দেব।",
+          "completed": false
+        },
+        {
+          "id": 177,
+          "english": "Sorry, I was offline.",
+          "bangla": "দুঃখিত, আমি অফলাইনে ছিলাম।",
+          "completed": false
+        },
+        {
+          "id": 178,
+          "english": "The internet is slow.",
+          "bangla": "ইন্টারনেটের গতি কম।",
+          "completed": false
+        },
+        {
+          "id": 179,
+          "english": "Let's have a video call.",
+          "bangla": "চলো ভিডিও কলে কথা বলি।",
+          "completed": false
+        },
+        {
+          "id": 180,
+          "english": "Talk to you soon.",
+          "bangla": "শিগগিরই আবার কথা হবে।",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Night Routine",
+      "nameBn": "রাতে ঘুমানোর আগে",
+      "sentences": [
+        {
+          "id": 181,
+          "english": "I am feeling sleepy.",
+          "bangla": "আমার ঘুম পাচ্ছে।",
+          "completed": false
+        },
+        {
+          "id": 182,
+          "english": "It's getting late.",
+          "bangla": "অনেক রাত হয়ে যাচ্ছে।",
+          "completed": false
+        },
+        {
+          "id": 183,
+          "english": "I am going to bed.",
+          "bangla": "আমি ঘুমাতে যাচ্ছি।",
+          "completed": false
+        },
+        {
+          "id": 184,
+          "english": "Turn off the light.",
+          "bangla": "বাতি বন্ধ করো।",
+          "completed": false
+        },
+        {
+          "id": 185,
+          "english": "Close the door.",
+          "bangla": "দরজাটি বন্ধ করো।",
+          "completed": false
+        },
+        {
+          "id": 186,
+          "english": "Set the alarm.",
+          "bangla": "অ্যালার্ম সেট করো।",
+          "completed": false
+        },
+        {
+          "id": 187,
+          "english": "I need to wake up early tomorrow.",
+          "bangla": "আগামীকাল আমাকে সকালে উঠতে হবে।",
+          "completed": false
+        },
+        {
+          "id": 188,
+          "english": "I had a busy day.",
+          "bangla": "আজ আমার ব্যস্ত একটি দিন কেটেছে।",
+          "completed": false
+        },
+        {
+          "id": 189,
+          "english": "Today was wonderful.",
+          "bangla": "আজকের দিনটি চমৎকার ছিল।",
+          "completed": false
+        },
+        {
+          "id": 190,
+          "english": "I learned something new today.",
+          "bangla": "আজ আমি নতুন কিছু শিখেছি।",
+          "completed": false
+        },
+        {
+          "id": 191,
+          "english": "I made some mistakes today.",
+          "bangla": "আজ আমি কিছু ভুল করেছি।",
+          "completed": false
+        },
+        {
+          "id": 192,
+          "english": "I will do better tomorrow.",
+          "bangla": "আগামীকাল আরও ভালো করব।",
+          "completed": false
+        },
+        {
+          "id": 193,
+          "english": "Let's prepare for tomorrow.",
+          "bangla": "চলো আগামীকালের জন্য প্রস্তুতি নিই।",
+          "completed": false
+        },
+        {
+          "id": 194,
+          "english": "I am grateful for today.",
+          "bangla": "আজকের দিনের জন্য আমি কৃতজ্ঞ।",
+          "completed": false
+        },
+        {
+          "id": 195,
+          "english": "Good night.",
+          "bangla": "শুভরাত্রি।",
+          "completed": false
+        },
+        {
+          "id": 196,
+          "english": "Sweet dreams.",
+          "bangla": "মধুর স্বপ্ন দেখো।",
+          "completed": false
+        },
+        {
+          "id": 197,
+          "english": "Sleep well.",
+          "bangla": "ভালোভাবে ঘুমাও।",
+          "completed": false
+        },
+        {
+          "id": 198,
+          "english": "See you tomorrow.",
+          "bangla": "আগামীকাল দেখা হবে।",
+          "completed": false
+        },
+        {
+          "id": 199,
+          "english": "Tomorrow is a new day.",
+          "bangla": "আগামীকাল একটি নতুন দিন।",
+          "completed": false
+        },
+        {
+          "id": 200,
+          "english": "I will never give up learning English.",
+          "bangla": "আমি ইংরেজি শেখা কখনো ছেড়ে দেব না।",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Health & Personal Care",
+      "sentences": [
+        {
+          "id": 201,
+          "english": "I have a headache.",
+          "bangla": "আমার মাথাব্যথা করছে।",
+          "completed": false
+        },
+        {
+          "id": 202,
+          "english": "My stomach hurts.",
+          "bangla": "আমার পেটে ব্যথা করছে।",
+          "completed": false
+        },
+        {
+          "id": 203,
+          "english": "I need to see a doctor.",
+          "bangla": "আমার একজন ডাক্তার দেখানো দরকার।",
+          "completed": false
+        },
+        {
+          "id": 204,
+          "english": "Please check my temperature.",
+          "bangla": "দয়া করে আমার তাপমাত্রা পরীক্ষা করুন।",
+          "completed": false
+        },
+        {
+          "id": 205,
+          "english": "I have a fever.",
+          "bangla": "আমার জ্বর হয়েছে।",
+          "completed": false
+        },
+        {
+          "id": 206,
+          "english": "I am feeling much better now.",
+          "bangla": "এখন আমার অনেক ভালো লাগছে।",
+          "completed": false
+        },
+        {
+          "id": 207,
+          "english": "Take this medicine after meals.",
+          "bangla": "খাবারের পরে এই ওষুধটি খাও।",
+          "completed": false
+        },
+        {
+          "id": 208,
+          "english": "I need some rest.",
+          "bangla": "আমার একটু বিশ্রাম দরকার।",
+          "completed": false
+        },
+        {
+          "id": 209,
+          "english": "Don't forget to wash your hands.",
+          "bangla": "হাত ধুতে ভুলবে না।",
+          "completed": false
+        },
+        {
+          "id": 210,
+          "english": "Brush your teeth twice a day.",
+          "bangla": "দিনে দুইবার দাঁত ব্রাশ করো।",
+          "completed": false
+        },
+        {
+          "id": 211,
+          "english": "I need to take a shower.",
+          "bangla": "আমার গোসল করা দরকার।",
+          "completed": false
+        },
+        {
+          "id": 212,
+          "english": "My skin feels dry.",
+          "bangla": "আমার ত্বক শুষ্ক লাগছে।",
+          "completed": false
+        },
+        {
+          "id": 213,
+          "english": "I should drink more water.",
+          "bangla": "আমার আরও বেশি পানি পান করা উচিত।",
+          "completed": false
+        },
+        {
+          "id": 214,
+          "english": "I haven't been sleeping well.",
+          "bangla": "আমার ভালো ঘুম হচ্ছে না।",
+          "completed": false
+        },
+        {
+          "id": 215,
+          "english": "I feel dizzy.",
+          "bangla": "আমার মাথা ঘুরছে।",
+          "completed": false
+        },
+        {
+          "id": 216,
+          "english": "Please call an ambulance.",
+          "bangla": "দয়া করে একটি অ্যাম্বুলেন্স ডাকুন।",
+          "completed": false
+        },
+        {
+          "id": 217,
+          "english": "I need an appointment with the doctor.",
+          "bangla": "আমার ডাক্তারের সঙ্গে সাক্ষাতের সময় নেওয়া দরকার।",
+          "completed": false
+        },
+        {
+          "id": 218,
+          "english": "Keep the medicine away from children.",
+          "bangla": "ওষুধটি শিশুদের নাগালের বাইরে রাখো।",
+          "completed": false
+        },
+        {
+          "id": 219,
+          "english": "I am allergic to this medicine.",
+          "bangla": "এই ওষুধে আমার অ্যালার্জি আছে।",
+          "completed": false
+        },
+        {
+          "id": 220,
+          "english": "Health is more important than money.",
+          "bangla": "স্বাস্থ্যের গুরুত্ব টাকার চেয়েও বেশি।",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Weather & Environment",
+      "sentences": [
+        {
+          "id": 221,
+          "english": "It is very hot outside.",
+          "bangla": "বাইরে খুব গরম।",
+          "completed": false
+        },
+        {
+          "id": 222,
+          "english": "The weather is getting colder.",
+          "bangla": "আবহাওয়া আরও ঠান্ডা হচ্ছে।",
+          "completed": false
+        },
+        {
+          "id": 223,
+          "english": "It looks like rain.",
+          "bangla": "মনে হচ্ছে বৃষ্টি হবে।",
+          "completed": false
+        },
+        {
+          "id": 224,
+          "english": "The sky is full of clouds.",
+          "bangla": "আকাশ মেঘে ভরা।",
+          "completed": false
+        },
+        {
+          "id": 225,
+          "english": "The wind is blowing strongly.",
+          "bangla": "বাতাস খুব জোরে বইছে।",
+          "completed": false
+        },
+        {
+          "id": 226,
+          "english": "It rained all night.",
+          "bangla": "সারা রাত বৃষ্টি হয়েছে।",
+          "completed": false
+        },
+        {
+          "id": 227,
+          "english": "The roads are wet.",
+          "bangla": "রাস্তাগুলো ভেজা।",
+          "completed": false
+        },
+        {
+          "id": 228,
+          "english": "Please close the window.",
+          "bangla": "দয়া করে জানালাটি বন্ধ করো।",
+          "completed": false
+        },
+        {
+          "id": 229,
+          "english": "The sun is shining brightly.",
+          "bangla": "সূর্য উজ্জ্বলভাবে আলো দিচ্ছে।",
+          "completed": false
+        },
+        {
+          "id": 230,
+          "english": "I love the fresh morning air.",
+          "bangla": "সকালের সতেজ বাতাস আমার ভালো লাগে।",
+          "completed": false
+        },
+        {
+          "id": 231,
+          "english": "There is a lot of dust today.",
+          "bangla": "আজ অনেক ধুলাবালি।",
+          "completed": false
+        },
+        {
+          "id": 232,
+          "english": "The weather is perfect for a walk.",
+          "bangla": "হাঁটার জন্য আবহাওয়া খুব সুন্দর।",
+          "completed": false
+        },
+        {
+          "id": 233,
+          "english": "Don't go outside during the storm.",
+          "bangla": "ঝড়ের সময় বাইরে যেও না।",
+          "completed": false
+        },
+        {
+          "id": 234,
+          "english": "The temperature is rising.",
+          "bangla": "তাপমাত্রা বাড়ছে।",
+          "completed": false
+        },
+        {
+          "id": 235,
+          "english": "It may rain this afternoon.",
+          "bangla": "আজ বিকেলে বৃষ্টি হতে পারে।",
+          "completed": false
+        },
+        {
+          "id": 236,
+          "english": "The river is overflowing.",
+          "bangla": "নদীর পানি উপচে পড়ছে।",
+          "completed": false
+        },
+        {
+          "id": 237,
+          "english": "We should plant more trees.",
+          "bangla": "আমাদের আরও বেশি গাছ লাগানো উচিত।",
+          "completed": false
+        },
+        {
+          "id": 238,
+          "english": "Please don't throw rubbish here.",
+          "bangla": "দয়া করে এখানে ময়লা ফেলবেন না।",
+          "completed": false
+        },
+        {
+          "id": 239,
+          "english": "The air is polluted in this area.",
+          "bangla": "এই এলাকায় বাতাস দূষিত।",
+          "completed": false
+        },
+        {
+          "id": 240,
+          "english": "We must protect the environment.",
+          "bangla": "আমাদের পরিবেশ রক্ষা করতে হবে।",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Home & Household Tasks",
+      "sentences": [
+        {
+          "id": 241,
+          "english": "Please turn off the fan.",
+          "bangla": "দয়া করে ফ্যানটি বন্ধ করো।",
+          "completed": false
+        },
+        {
+          "id": 242,
+          "english": "The light is not working.",
+          "bangla": "বাতিটি কাজ করছে না।",
+          "completed": false
+        },
+        {
+          "id": 243,
+          "english": "The door is locked.",
+          "bangla": "দরজাটি তালাবদ্ধ।",
+          "completed": false
+        },
+        {
+          "id": 244,
+          "english": "Where is the spare key?",
+          "bangla": "অতিরিক্ত চাবিটি কোথায়?",
+          "completed": false
+        },
+        {
+          "id": 245,
+          "english": "The floor needs cleaning.",
+          "bangla": "মেঝেটি পরিষ্কার করা দরকার।",
+          "completed": false
+        },
+        {
+          "id": 246,
+          "english": "Please arrange the furniture.",
+          "bangla": "দয়া করে আসবাবপত্রগুলো গুছিয়ে রাখো।",
+          "completed": false
+        },
+        {
+          "id": 247,
+          "english": "The tap is leaking.",
+          "bangla": "পানির কল দিয়ে পানি পড়ছে।",
+          "completed": false
+        },
+        {
+          "id": 248,
+          "english": "We need to fix the broken chair.",
+          "bangla": "আমাদের ভাঙা চেয়ারটি মেরামত করতে হবে।",
+          "completed": false
+        },
+        {
+          "id": 249,
+          "english": "Put the clothes in the cupboard.",
+          "bangla": "কাপড়গুলো আলমারিতে রাখো।",
+          "completed": false
+        },
+        {
+          "id": 250,
+          "english": "The washing machine is running.",
+          "bangla": "ওয়াশিং মেশিনটি চলছে।",
+          "completed": false
+        },
+        {
+          "id": 251,
+          "english": "I need to wash these clothes.",
+          "bangla": "আমার এই কাপড়গুলো ধোয়া দরকার।",
+          "completed": false
+        },
+        {
+          "id": 252,
+          "english": "Please open the curtains.",
+          "bangla": "দয়া করে পর্দাগুলো সরাও।",
+          "completed": false
+        },
+        {
+          "id": 253,
+          "english": "The room needs more light.",
+          "bangla": "ঘরটিতে আরও আলো দরকার।",
+          "completed": false
+        },
+        {
+          "id": 254,
+          "english": "Someone is knocking at the door.",
+          "bangla": "কেউ দরজায় কড়া নাড়ছে।",
+          "completed": false
+        },
+        {
+          "id": 255,
+          "english": "Please keep your shoes outside.",
+          "bangla": "দয়া করে জুতাগুলো বাইরে রাখো।",
+          "completed": false
+        },
+        {
+          "id": 256,
+          "english": "The electricity has gone out.",
+          "bangla": "বিদ্যুৎ চলে গেছে।",
+          "completed": false
+        },
+        {
+          "id": 257,
+          "english": "We need to buy a new bulb.",
+          "bangla": "আমাদের একটি নতুন বাল্ব কিনতে হবে।",
+          "completed": false
+        },
+        {
+          "id": 258,
+          "english": "Don't leave the tap running.",
+          "bangla": "পানির কল ছেড়ে রেখো না।",
+          "completed": false
+        },
+        {
+          "id": 259,
+          "english": "The house is looking tidy.",
+          "bangla": "বাড়িটি পরিপাটি দেখাচ্ছে।",
+          "completed": false
+        },
+        {
+          "id": 260,
+          "english": "Let's clean the balcony together.",
+          "bangla": "চলো একসঙ্গে বারান্দাটি পরিষ্কার করি।",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Appointments & Public Services",
+      "sentences": [
+        {
+          "id": 261,
+          "english": "I have an appointment today.",
+          "bangla": "আজ আমার একটি অ্যাপয়েন্টমেন্ট আছে।",
+          "completed": false
+        },
+        {
+          "id": 262,
+          "english": "What time does the office open?",
+          "bangla": "অফিস কয়টায় খোলে?",
+          "completed": false
+        },
+        {
+          "id": 263,
+          "english": "The office is closed today.",
+          "bangla": "আজ অফিস বন্ধ।",
+          "completed": false
+        },
+        {
+          "id": 264,
+          "english": "I need to submit this form.",
+          "bangla": "আমার এই ফর্মটি জমা দেওয়া দরকার।",
+          "completed": false
+        },
+        {
+          "id": 265,
+          "english": "Please give me a token number.",
+          "bangla": "দয়া করে আমাকে একটি টোকেন নম্বর দিন।",
+          "completed": false
+        },
+        {
+          "id": 266,
+          "english": "Where should I stand in the queue?",
+          "bangla": "আমাকে কোথায় লাইনে দাঁড়াতে হবে?",
+          "completed": false
+        },
+        {
+          "id": 267,
+          "english": "How long will it take?",
+          "bangla": "কতক্ষণ সময় লাগবে?",
+          "completed": false
+        },
+        {
+          "id": 268,
+          "english": "I have been waiting for an hour.",
+          "bangla": "আমি এক ঘণ্টা ধরে অপেক্ষা করছি।",
+          "completed": false
+        },
+        {
+          "id": 269,
+          "english": "Please fill out this application.",
+          "bangla": "দয়া করে এই আবেদনপত্রটি পূরণ করুন।",
+          "completed": false
+        },
+        {
+          "id": 270,
+          "english": "I need a photocopy of this document.",
+          "bangla": "এই নথিটির একটি ফটোকপি আমার দরকার।",
+          "completed": false
+        },
+        {
+          "id": 271,
+          "english": "Where can I collect my certificate?",
+          "bangla": "আমি কোথা থেকে আমার সনদ সংগ্রহ করতে পারি?",
+          "completed": false
+        },
+        {
+          "id": 272,
+          "english": "The service is temporarily unavailable.",
+          "bangla": "সেবাটি সাময়িকভাবে বন্ধ রয়েছে।",
+          "completed": false
+        },
+        {
+          "id": 273,
+          "english": "Please check your application status.",
+          "bangla": "দয়া করে আপনার আবেদনের অবস্থা দেখুন।",
+          "completed": false
+        },
+        {
+          "id": 274,
+          "english": "I forgot to bring my identity card.",
+          "bangla": "আমি আমার পরিচয়পত্র আনতে ভুলে গেছি।",
+          "completed": false
+        },
+        {
+          "id": 275,
+          "english": "Can I reschedule the appointment?",
+          "bangla": "আমি কি অ্যাপয়েন্টমেন্টের সময় পরিবর্তন করতে পারি?",
+          "completed": false
+        },
+        {
+          "id": 276,
+          "english": "Please wait for your turn.",
+          "bangla": "দয়া করে আপনার পালার জন্য অপেক্ষা করুন।",
+          "completed": false
+        },
+        {
+          "id": 277,
+          "english": "I need some official information.",
+          "bangla": "আমার কিছু সরকারি তথ্য প্রয়োজন।",
+          "completed": false
+        },
+        {
+          "id": 278,
+          "english": "Where is the nearest post office?",
+          "bangla": "নিকটতম ডাকঘর কোথায়?",
+          "completed": false
+        },
+        {
+          "id": 279,
+          "english": "I want to send this parcel.",
+          "bangla": "আমি এই পার্সেলটি পাঠাতে চাই।",
+          "completed": false
+        },
+        {
+          "id": 280,
+          "english": "Thank you for your assistance.",
+          "bangla": "আপনার সহযোগিতার জন্য ধন্যবাদ।",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Directions & Places",
+      "sentences": [
+        {
+          "id": 281,
+          "english": "How can I get there?",
+          "bangla": "আমি সেখানে কীভাবে যেতে পারি?",
+          "completed": false
+        },
+        {
+          "id": 282,
+          "english": "Is this the right direction?",
+          "bangla": "এটি কি সঠিক দিক?",
+          "completed": false
+        },
+        {
+          "id": 283,
+          "english": "Go straight ahead.",
+          "bangla": "সোজা সামনে যাও।",
+          "completed": false
+        },
+        {
+          "id": 284,
+          "english": "Turn left at the next corner.",
+          "bangla": "পরের মোড়ে বামে ঘুরবে।",
+          "completed": false
+        },
+        {
+          "id": 285,
+          "english": "Turn right after the bridge.",
+          "bangla": "সেতুর পরে ডান দিকে ঘুরবে।",
+          "completed": false
+        },
+        {
+          "id": 286,
+          "english": "The building is on your left.",
+          "bangla": "ভবনটি তোমার বাম পাশে।",
+          "completed": false
+        },
+        {
+          "id": 287,
+          "english": "It is opposite the school.",
+          "bangla": "এটি স্কুলের বিপরীত পাশে।",
+          "completed": false
+        },
+        {
+          "id": 288,
+          "english": "The bank is next to the pharmacy.",
+          "bangla": "ব্যাংকটি ফার্মেসির পাশে।",
+          "completed": false
+        },
+        {
+          "id": 289,
+          "english": "I think we are lost.",
+          "bangla": "আমার মনে হয় আমরা পথ হারিয়েছি।",
+          "completed": false
+        },
+        {
+          "id": 290,
+          "english": "Can you show me the location?",
+          "bangla": "আপনি কি আমাকে জায়গাটি দেখাতে পারবেন?",
+          "completed": false
+        },
+        {
+          "id": 291,
+          "english": "The road is blocked.",
+          "bangla": "রাস্তাটি বন্ধ।",
+          "completed": false
+        },
+        {
+          "id": 292,
+          "english": "Take the second street on the right.",
+          "bangla": "ডান পাশের দ্বিতীয় রাস্তাটি ধরো।",
+          "completed": false
+        },
+        {
+          "id": 293,
+          "english": "We are almost there.",
+          "bangla": "আমরা প্রায় পৌঁছে গেছি।",
+          "completed": false
+        },
+        {
+          "id": 294,
+          "english": "This place is easy to find.",
+          "bangla": "এই জায়গাটি খুঁজে পাওয়া সহজ।",
+          "completed": false
+        },
+        {
+          "id": 295,
+          "english": "How far is the bus station?",
+          "bangla": "বাসস্ট্যান্ড কত দূরে?",
+          "completed": false
+        },
+        {
+          "id": 296,
+          "english": "The market is within walking distance.",
+          "bangla": "বাজারটি হেঁটে যাওয়ার মতো দূরত্বে।",
+          "completed": false
+        },
+        {
+          "id": 297,
+          "english": "Please wait near the main gate.",
+          "bangla": "দয়া করে প্রধান ফটকের কাছে অপেক্ষা করুন।",
+          "completed": false
+        },
+        {
+          "id": 298,
+          "english": "I have never visited this place before.",
+          "bangla": "আমি আগে কখনো এই জায়গায় আসিনি।",
+          "completed": false
+        },
+        {
+          "id": 299,
+          "english": "Let's take a different route.",
+          "bangla": "চলো অন্য একটি রাস্তা দিয়ে যাই।",
+          "completed": false
+        },
+        {
+          "id": 300,
+          "english": "Follow the signs on the road.",
+          "bangla": "রাস্তার নির্দেশনাগুলো অনুসরণ করো।",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Money & Banking",
+      "sentences": [
+        {
+          "id": 301,
+          "english": "I need to withdraw some cash.",
+          "bangla": "আমার কিছু নগদ টাকা তুলতে হবে।",
+          "completed": false
+        },
+        {
+          "id": 302,
+          "english": "I want to deposit money into my account.",
+          "bangla": "আমি আমার অ্যাকাউন্টে টাকা জমা দিতে চাই।",
+          "completed": false
+        },
+        {
+          "id": 303,
+          "english": "What is my account balance?",
+          "bangla": "আমার অ্যাকাউন্টে কত টাকা আছে?",
+          "completed": false
+        },
+        {
+          "id": 304,
+          "english": "My card is not working.",
+          "bangla": "আমার কার্ডটি কাজ করছে না।",
+          "completed": false
+        },
+        {
+          "id": 305,
+          "english": "I forgot my ATM PIN.",
+          "bangla": "আমি আমার এটিএম পিন ভুলে গেছি।",
+          "completed": false
+        },
+        {
+          "id": 306,
+          "english": "Please give me a receipt.",
+          "bangla": "দয়া করে আমাকে একটি রসিদ দিন।",
+          "completed": false
+        },
+        {
+          "id": 307,
+          "english": "The payment was successful.",
+          "bangla": "পেমেন্ট সফল হয়েছে।",
+          "completed": false
+        },
+        {
+          "id": 308,
+          "english": "The transaction has failed.",
+          "bangla": "লেনদেনটি ব্যর্থ হয়েছে।",
+          "completed": false
+        },
+        {
+          "id": 309,
+          "english": "I need to pay the electricity bill.",
+          "bangla": "আমার বিদ্যুৎ বিল পরিশোধ করতে হবে।",
+          "completed": false
+        },
+        {
+          "id": 310,
+          "english": "Can I pay by card?",
+          "bangla": "আমি কি কার্ড দিয়ে পেমেন্ট করতে পারি?",
+          "completed": false
+        },
+        {
+          "id": 311,
+          "english": "I don't have enough cash.",
+          "bangla": "আমার কাছে পর্যাপ্ত নগদ টাকা নেই।",
+          "completed": false
+        },
+        {
+          "id": 312,
+          "english": "Please send me the money.",
+          "bangla": "দয়া করে আমাকে টাকাটা পাঠাও।",
+          "completed": false
+        },
+        {
+          "id": 313,
+          "english": "I received the payment.",
+          "bangla": "আমি পেমেন্টটি পেয়েছি।",
+          "completed": false
+        },
+        {
+          "id": 314,
+          "english": "The bank is crowded today.",
+          "bangla": "আজ ব্যাংকে অনেক ভিড়।",
+          "completed": false
+        },
+        {
+          "id": 315,
+          "english": "I need to update my account information.",
+          "bangla": "আমার অ্যাকাউন্টের তথ্য হালনাগাদ করতে হবে।",
+          "completed": false
+        },
+        {
+          "id": 316,
+          "english": "Keep your banking password private.",
+          "bangla": "তোমার ব্যাংকিং পাসওয়ার্ড গোপন রাখো।",
+          "completed": false
+        },
+        {
+          "id": 317,
+          "english": "Never share your OTP with anyone.",
+          "bangla": "কারও সঙ্গে কখনো তোমার ওটিপি শেয়ার করবে না।",
+          "completed": false
+        },
+        {
+          "id": 318,
+          "english": "I want to open a savings account.",
+          "bangla": "আমি একটি সঞ্চয়ী অ্যাকাউন্ট খুলতে চাই।",
+          "completed": false
+        },
+        {
+          "id": 319,
+          "english": "The money has been transferred.",
+          "bangla": "টাকাটি স্থানান্তর করা হয়েছে।",
+          "completed": false
+        },
+        {
+          "id": 320,
+          "english": "I need to check my bank statement.",
+          "bangla": "আমার ব্যাংক স্টেটমেন্ট পরীক্ষা করা দরকার।",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Emergencies & Safety",
+      "sentences": [
+        {
+          "id": 321,
+          "english": "Help me, please!",
+          "bangla": "দয়া করে আমাকে সাহায্য করুন!",
+          "completed": false
+        },
+        {
+          "id": 322,
+          "english": "There is a fire in the building.",
+          "bangla": "ভবনটিতে আগুন লেগেছে।",
+          "completed": false
+        },
+        {
+          "id": 323,
+          "english": "Call the police immediately.",
+          "bangla": "দ্রুত পুলিশ ডাকো।",
+          "completed": false
+        },
+        {
+          "id": 324,
+          "english": "Stay away from the broken glass.",
+          "bangla": "ভাঙা কাচ থেকে দূরে থাকো।",
+          "completed": false
+        },
+        {
+          "id": 325,
+          "english": "Be careful while crossing the road.",
+          "bangla": "রাস্তা পার হওয়ার সময় সাবধান হও।",
+          "completed": false
+        },
+        {
+          "id": 326,
+          "english": "Don't touch that wire.",
+          "bangla": "ওই তারটি স্পর্শ করো না।",
+          "completed": false
+        },
+        {
+          "id": 327,
+          "english": "Someone has lost their bag.",
+          "bangla": "কেউ তার ব্যাগ হারিয়েছে।",
+          "completed": false
+        },
+        {
+          "id": 328,
+          "english": "I can't find my wallet.",
+          "bangla": "আমি আমার মানিব্যাগ খুঁজে পাচ্ছি না।",
+          "completed": false
+        },
+        {
+          "id": 329,
+          "english": "Please keep the emergency exit clear.",
+          "bangla": "দয়া করে জরুরি বের হওয়ার পথটি খালি রাখুন।",
+          "completed": false
+        },
+        {
+          "id": 330,
+          "english": "We need to leave this place.",
+          "bangla": "আমাদের এই জায়গাটি ছেড়ে যেতে হবে।",
+          "completed": false
+        },
+        {
+          "id": 331,
+          "english": "Is everyone safe?",
+          "bangla": "সবাই কি নিরাপদে আছে?",
+          "completed": false
+        },
+        {
+          "id": 332,
+          "english": "Don't panic.",
+          "bangla": "আতঙ্কিত হয়ো না।",
+          "completed": false
+        },
+        {
+          "id": 333,
+          "english": "Stay calm and follow the instructions.",
+          "bangla": "শান্ত থাকো এবং নির্দেশনাগুলো অনুসরণ করো।",
+          "completed": false
+        },
+        {
+          "id": 334,
+          "english": "The road is slippery.",
+          "bangla": "রাস্তাটি পিচ্ছিল।",
+          "completed": false
+        },
+        {
+          "id": 335,
+          "english": "I need immediate help.",
+          "bangla": "আমার জরুরি সাহায্য প্রয়োজন।",
+          "completed": false
+        },
+        {
+          "id": 336,
+          "english": "There has been an accident.",
+          "bangla": "একটি দুর্ঘটনা ঘটেছে।",
+          "completed": false
+        },
+        {
+          "id": 337,
+          "english": "Please don't crowd around.",
+          "bangla": "দয়া করে এখানে ভিড় করবেন না।",
+          "completed": false
+        },
+        {
+          "id": 338,
+          "english": "Keep a safe distance.",
+          "bangla": "নিরাপদ দূরত্ব বজায় রাখো।",
+          "completed": false
+        },
+        {
+          "id": 339,
+          "english": "Make sure the door is secure.",
+          "bangla": "দরজাটি ভালোভাবে নিরাপদ করা আছে কি না নিশ্চিত করো।",
+          "completed": false
+        },
+        {
+          "id": 340,
+          "english": "Safety should always come first.",
+          "bangla": "নিরাপত্তাকে সবসময় প্রথমে গুরুত্ব দেওয়া উচিত।",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "name": "Hobbies & Free Time",
+      "sentences": [
+        {
+          "id": 341,
+          "english": "I enjoy reading books.",
+          "bangla": "আমি বই পড়তে পছন্দ করি।",
+          "completed": false
+        },
+        {
+          "id": 342,
+          "english": "Photography is my favourite hobby.",
+          "bangla": "ফটোগ্রাফি আমার প্রিয় শখ।",
+          "completed": false
+        },
+        {
+          "id": 343,
+          "english": "I like listening to music.",
+          "bangla": "আমি গান শুনতে পছন্দ করি।",
+          "completed": false
+        },
+        {
+          "id": 344,
+          "english": "Do you play any musical instruments?",
+          "bangla": "তুমি কি কোনো বাদ্যযন্ত্র বাজাও?",
+          "completed": false
+        },
+        {
+          "id": 345,
+          "english": "I want to learn how to draw.",
+          "bangla": "আমি ছবি আঁকা শিখতে চাই।",
+          "completed": false
+        },
+        {
+          "id": 346,
+          "english": "Gardening makes me happy.",
+          "bangla": "বাগান করা আমাকে আনন্দ দেয়।",
+          "completed": false
+        },
+        {
+          "id": 347,
+          "english": "I usually spend my free time outdoors.",
+          "bangla": "আমি সাধারণত অবসর সময় বাইরে কাটাই।",
+          "completed": false
+        },
+        {
+          "id": 348,
+          "english": "Let's play a board game.",
+          "bangla": "চলো একটি বোর্ড গেম খেলি।",
+          "completed": false
+        },
+        {
+          "id": 349,
+          "english": "I am interested in learning new skills.",
+          "bangla": "আমি নতুন দক্ষতা শিখতে আগ্রহী।",
+          "completed": false
+        },
+        {
+          "id": 350,
+          "english": "This book is really interesting.",
+          "bangla": "এই বইটি সত্যিই আকর্ষণীয়।",
+          "completed": false
+        },
+        {
+          "id": 351,
+          "english": "I watch documentaries in my spare time.",
+          "bangla": "অবসর সময়ে আমি তথ্যচিত্র দেখি।",
+          "completed": false
+        },
+        {
+          "id": 352,
+          "english": "I want to try something different.",
+          "bangla": "আমি ভিন্ন কিছু চেষ্টা করতে চাই।",
+          "completed": false
+        },
+        {
+          "id": 353,
+          "english": "Painting helps me relax.",
+          "bangla": "ছবি আঁকা আমাকে মানসিকভাবে শান্ত করে।",
+          "completed": false
+        },
+        {
+          "id": 354,
+          "english": "I have started learning guitar.",
+          "bangla": "আমি গিটার শেখা শুরু করেছি।",
+          "completed": false
+        },
+        {
+          "id": 355,
+          "english": "We should spend some time outside.",
+          "bangla": "আমাদের কিছু সময় বাইরে কাটানো উচিত।",
+          "completed": false
+        },
+        {
+          "id": 356,
+          "english": "I love exploring new ideas.",
+          "bangla": "নতুন ধারণা নিয়ে অনুসন্ধান করতে আমার ভালো লাগে।",
+          "completed": false
+        },
+        {
+          "id": 357,
+          "english": "This activity is enjoyable.",
+          "bangla": "এই কাজটি উপভোগ্য।",
+          "completed": false
+        },
+        {
+          "id": 358,
+          "english": "I need a break from my routine.",
+          "bangla": "আমার প্রতিদিনের রুটিন থেকে একটু বিরতি দরকার।",
+          "completed": false
+        },
+        {
+          "id": 359,
+          "english": "What do you do for fun?",
+          "bangla": "আনন্দের জন্য তুমি কী করো?",
+          "completed": false
+        },
+        {
+          "id": 360,
+          "english": "Everyone needs some personal time.",
+          "bangla": "সবারই নিজের জন্য কিছু সময় প্রয়োজন।",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "name": "Plans, Decisions & Arrangements",
+      "sentences": [
+        {
+          "id": 361,
+          "english": "What are your plans for tomorrow?",
+          "bangla": "আগামীকালের জন্য তোমার পরিকল্পনা কী?",
+          "completed": false
+        },
+        {
+          "id": 362,
+          "english": "I haven't decided yet.",
+          "bangla": "আমি এখনো সিদ্ধান্ত নিইনি।",
+          "completed": false
+        },
+        {
+          "id": 363,
+          "english": "Let me think about it.",
+          "bangla": "আমাকে বিষয়টি নিয়ে ভাবতে দাও।",
+          "completed": false
+        },
+        {
+          "id": 364,
+          "english": "We need to make a decision.",
+          "bangla": "আমাদের একটি সিদ্ধান্ত নিতে হবে।",
+          "completed": false
+        },
+        {
+          "id": 365,
+          "english": "I agree with your suggestion.",
+          "bangla": "আমি তোমার পরামর্শের সঙ্গে একমত।",
+          "completed": false
+        },
+        {
+          "id": 366,
+          "english": "I don't think that is a good idea.",
+          "bangla": "আমার মনে হয় না এটি ভালো ধারণা।",
+          "completed": false
+        },
+        {
+          "id": 367,
+          "english": "Let's discuss this later.",
+          "bangla": "চলো বিষয়টি পরে আলোচনা করি।",
+          "completed": false
+        },
+        {
+          "id": 368,
+          "english": "I will let you know soon.",
+          "bangla": "আমি তোমাকে শিগগিরই জানাব।",
+          "completed": false
+        },
+        {
+          "id": 369,
+          "english": "We have enough time.",
+          "bangla": "আমাদের যথেষ্ট সময় আছে।",
+          "completed": false
+        },
+        {
+          "id": 370,
+          "english": "Don't make a decision in a hurry.",
+          "bangla": "তাড়াহুড়ো করে সিদ্ধান্ত নিয়ো না।",
+          "completed": false
+        },
+        {
+          "id": 371,
+          "english": "I need to change my plans.",
+          "bangla": "আমার পরিকল্পনা পরিবর্তন করতে হবে।",
+          "completed": false
+        },
+        {
+          "id": 372,
+          "english": "Everything is going according to plan.",
+          "bangla": "সবকিছু পরিকল্পনা অনুযায়ী চলছে।",
+          "completed": false
+        },
+        {
+          "id": 373,
+          "english": "Let's set a date for the meeting.",
+          "bangla": "চলো মিটিংয়ের একটি তারিখ ঠিক করি।",
+          "completed": false
+        },
+        {
+          "id": 374,
+          "english": "I am available this weekend.",
+          "bangla": "এই সপ্তাহান্তে আমি সময় দিতে পারব।",
+          "completed": false
+        },
+        {
+          "id": 375,
+          "english": "That sounds like a good plan.",
+          "bangla": "পরিকল্পনাটি ভালো মনে হচ্ছে।",
+          "completed": false
+        },
+        {
+          "id": 376,
+          "english": "We should prepare in advance.",
+          "bangla": "আমাদের আগে থেকেই প্রস্তুত হওয়া উচিত।",
+          "completed": false
+        },
+        {
+          "id": 377,
+          "english": "Please confirm your availability.",
+          "bangla": "দয়া করে তোমার সময় দেওয়ার বিষয়টি নিশ্চিত করো।",
+          "completed": false
+        },
+        {
+          "id": 378,
+          "english": "Something unexpected happened.",
+          "bangla": "অপ্রত্যাশিত কিছু একটা ঘটেছে।",
+          "completed": false
+        },
+        {
+          "id": 379,
+          "english": "We can try again next week.",
+          "bangla": "আমরা আগামী সপ্তাহে আবার চেষ্টা করতে পারি।",
+          "completed": false
+        },
+        {
+          "id": 380,
+          "english": "I hope everything works out.",
+          "bangla": "আশা করি সবকিছু ঠিকভাবে হবে।",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "name": "Opinions, Requests & Polite Communication",
+      "sentences": [
+        {
+          "id": 381,
+          "english": "What do you think about this?",
+          "bangla": "এ বিষয়ে তোমার কী মতামত?",
+          "completed": false
+        },
+        {
+          "id": 382,
+          "english": "In my opinion, this is better.",
+          "bangla": "আমার মতে, এটি আরও ভালো।",
+          "completed": false
+        },
+        {
+          "id": 383,
+          "english": "Could you explain that again?",
+          "bangla": "আপনি কি বিষয়টি আবার বুঝিয়ে বলতে পারবেন?",
+          "completed": false
+        },
+        {
+          "id": 384,
+          "english": "Please speak a little louder.",
+          "bangla": "দয়া করে একটু জোরে কথা বলুন।",
+          "completed": false
+        },
+        {
+          "id": 385,
+          "english": "I didn't catch the last part.",
+          "bangla": "শেষের অংশটি আমি বুঝতে পারিনি।",
+          "completed": false
+        },
+        {
+          "id": 386,
+          "english": "Would you mind helping me?",
+          "bangla": "আমাকে সাহায্য করলে কি আপনার অসুবিধা হবে?",
+          "completed": false
+        },
+        {
+          "id": 387,
+          "english": "That's a reasonable point.",
+          "bangla": "এটি একটি যুক্তিসংগত কথা।",
+          "completed": false
+        },
+        {
+          "id": 388,
+          "english": "I see what you mean.",
+          "bangla": "তুমি কী বোঝাতে চাচ্ছ তা বুঝতে পারছি।",
+          "completed": false
+        },
+        {
+          "id": 389,
+          "english": "I completely understand your concern.",
+          "bangla": "তোমার উদ্বেগের বিষয়টি আমি পুরোপুরি বুঝতে পারছি।",
+          "completed": false
+        },
+        {
+          "id": 390,
+          "english": "Please give me a moment.",
+          "bangla": "দয়া করে আমাকে একটু সময় দিন।",
+          "completed": false
+        },
+        {
+          "id": 391,
+          "english": "I would appreciate your feedback.",
+          "bangla": "আপনার মতামত পেলে আমি কৃতজ্ঞ থাকব।",
+          "completed": false
+        },
+        {
+          "id": 392,
+          "english": "That is not what I meant.",
+          "bangla": "আমি আসলে সেটা বোঝাতে চাইনি।",
+          "completed": false
+        },
+        {
+          "id": 393,
+          "english": "Let me clarify my point.",
+          "bangla": "আমাকে আমার কথাটি পরিষ্কার করতে দাও।",
+          "completed": false
+        },
+        {
+          "id": 394,
+          "english": "You are absolutely right.",
+          "bangla": "তুমি সম্পূর্ণ সঠিক।",
+          "completed": false
+        },
+        {
+          "id": 395,
+          "english": "I respectfully disagree with you.",
+          "bangla": "আমি সম্মানের সঙ্গে তোমার মতের বিরোধিতা করছি।",
+          "completed": false
+        },
+        {
+          "id": 396,
+          "english": "Could you please repeat the question?",
+          "bangla": "আপনি কি দয়া করে প্রশ্নটি আবার বলতে পারবেন?",
+          "completed": false
+        },
+        {
+          "id": 397,
+          "english": "Thank you for being honest.",
+          "bangla": "সৎ থাকার জন্য তোমাকে ধন্যবাদ।",
+          "completed": false
+        },
+        {
+          "id": 398,
+          "english": "I appreciate your patience.",
+          "bangla": "আপনার ধৈর্যের জন্য আমি কৃতজ্ঞ।",
+          "completed": false
+        },
+        {
+          "id": 399,
+          "english": "Please let me finish speaking.",
+          "bangla": "দয়া করে আমাকে কথা শেষ করতে দিন।",
+          "completed": false
+        },
+        {
+          "id": 400,
+          "english": "It was nice talking to you.",
+          "bangla": "তোমার সঙ্গে কথা বলে ভালো লাগল।",
+          "completed": false
+        }
+      ]
+    }
+  ]
+}

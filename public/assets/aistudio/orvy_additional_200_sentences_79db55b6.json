@@ -1,0 +1,1473 @@
+{
+  "module": "ORVY Sentence",
+  "version": 2,
+  "range": {
+    "startId": 201,
+    "endId": 400
+  },
+  "totalSentences": 200,
+  "categories": [
+    {
+      "name": "Health & Personal Care",
+      "startId": 201,
+      "endId": 220,
+      "sentenceCount": 20
+    },
+    {
+      "name": "Weather & Environment",
+      "startId": 221,
+      "endId": 240,
+      "sentenceCount": 20
+    },
+    {
+      "name": "Home & Household Tasks",
+      "startId": 241,
+      "endId": 260,
+      "sentenceCount": 20
+    },
+    {
+      "name": "Appointments & Public Services",
+      "startId": 261,
+      "endId": 280,
+      "sentenceCount": 20
+    },
+    {
+      "name": "Directions & Places",
+      "startId": 281,
+      "endId": 300,
+      "sentenceCount": 20
+    },
+    {
+      "name": "Money & Banking",
+      "startId": 301,
+      "endId": 320,
+      "sentenceCount": 20
+    },
+    {
+      "name": "Emergencies & Safety",
+      "startId": 321,
+      "endId": 340,
+      "sentenceCount": 20
+    },
+    {
+      "name": "Hobbies & Free Time",
+      "startId": 341,
+      "endId": 360,
+      "sentenceCount": 20
+    },
+    {
+      "name": "Plans, Decisions & Arrangements",
+      "startId": 361,
+      "endId": 380,
+      "sentenceCount": 20
+    },
+    {
+      "name": "Opinions, Requests & Polite Communication",
+      "startId": 381,
+      "endId": 400,
+      "sentenceCount": 20
+    }
+  ],
+  "sentences": [
+    {
+      "id": 201,
+      "category": "Health & Personal Care",
+      "english": "I have a headache.",
+      "bangla": "আমার মাথাব্যথা করছে।",
+      "completed": false
+    },
+    {
+      "id": 202,
+      "category": "Health & Personal Care",
+      "english": "My stomach hurts.",
+      "bangla": "আমার পেটে ব্যথা করছে।",
+      "completed": false
+    },
+    {
+      "id": 203,
+      "category": "Health & Personal Care",
+      "english": "I need to see a doctor.",
+      "bangla": "আমার একজন ডাক্তার দেখানো দরকার।",
+      "completed": false
+    },
+    {
+      "id": 204,
+      "category": "Health & Personal Care",
+      "english": "Please check my temperature.",
+      "bangla": "দয়া করে আমার তাপমাত্রা পরীক্ষা করুন।",
+      "completed": false
+    },
+    {
+      "id": 205,
+      "category": "Health & Personal Care",
+      "english": "I have a fever.",
+      "bangla": "আমার জ্বর হয়েছে।",
+      "completed": false
+    },
+    {
+      "id": 206,
+      "category": "Health & Personal Care",
+      "english": "I am feeling much better now.",
+      "bangla": "এখন আমার অনেক ভালো লাগছে।",
+      "completed": false
+    },
+    {
+      "id": 207,
+      "category": "Health & Personal Care",
+      "english": "Take this medicine after meals.",
+      "bangla": "খাবারের পরে এই ওষুধটি খাও।",
+      "completed": false
+    },
+    {
+      "id": 208,
+      "category": "Health & Personal Care",
+      "english": "I need some rest.",
+      "bangla": "আমার একটু বিশ্রাম দরকার।",
+      "completed": false
+    },
+    {
+      "id": 209,
+      "category": "Health & Personal Care",
+      "english": "Don't forget to wash your hands.",
+      "bangla": "হাত ধুতে ভুলবে না।",
+      "completed": false
+    },
+    {
+      "id": 210,
+      "category": "Health & Personal Care",
+      "english": "Brush your teeth twice a day.",
+      "bangla": "দিনে দুইবার দাঁত ব্রাশ করো।",
+      "completed": false
+    },
+    {
+      "id": 211,
+      "category": "Health & Personal Care",
+      "english": "I need to take a shower.",
+      "bangla": "আমার গোসল করা দরকার।",
+      "completed": false
+    },
+    {
+      "id": 212,
+      "category": "Health & Personal Care",
+      "english": "My skin feels dry.",
+      "bangla": "আমার ত্বক শুষ্ক লাগছে।",
+      "completed": false
+    },
+    {
+      "id": 213,
+      "category": "Health & Personal Care",
+      "english": "I should drink more water.",
+      "bangla": "আমার আরও বেশি পানি পান করা উচিত।",
+      "completed": false
+    },
+    {
+      "id": 214,
+      "category": "Health & Personal Care",
+      "english": "I haven't been sleeping well.",
+      "bangla": "আমার ভালো ঘুম হচ্ছে না।",
+      "completed": false
+    },
+    {
+      "id": 215,
+      "category": "Health & Personal Care",
+      "english": "I feel dizzy.",
+      "bangla": "আমার মাথা ঘুরছে।",
+      "completed": false
+    },
+    {
+      "id": 216,
+      "category": "Health & Personal Care",
+      "english": "Please call an ambulance.",
+      "bangla": "দয়া করে একটি অ্যাম্বুলেন্স ডাকুন।",
+      "completed": false
+    },
+    {
+      "id": 217,
+      "category": "Health & Personal Care",
+      "english": "I need an appointment with the doctor.",
+      "bangla": "আমার ডাক্তারের সঙ্গে সাক্ষাতের সময় নেওয়া দরকার।",
+      "completed": false
+    },
+    {
+      "id": 218,
+      "category": "Health & Personal Care",
+      "english": "Keep the medicine away from children.",
+      "bangla": "ওষুধটি শিশুদের নাগালের বাইরে রাখো।",
+      "completed": false
+    },
+    {
+      "id": 219,
+      "category": "Health & Personal Care",
+      "english": "I am allergic to this medicine.",
+      "bangla": "এই ওষুধে আমার অ্যালার্জি আছে।",
+      "completed": false
+    },
+    {
+      "id": 220,
+      "category": "Health & Personal Care",
+      "english": "Health is more important than money.",
+      "bangla": "স্বাস্থ্যের গুরুত্ব টাকার চেয়েও বেশি।",
+      "completed": false
+    },
+    {
+      "id": 221,
+      "category": "Weather & Environment",
+      "english": "It is very hot outside.",
+      "bangla": "বাইরে খুব গরম।",
+      "completed": false
+    },
+    {
+      "id": 222,
+      "category": "Weather & Environment",
+      "english": "The weather is getting colder.",
+      "bangla": "আবহাওয়া আরও ঠান্ডা হচ্ছে।",
+      "completed": false
+    },
+    {
+      "id": 223,
+      "category": "Weather & Environment",
+      "english": "It looks like rain.",
+      "bangla": "মনে হচ্ছে বৃষ্টি হবে।",
+      "completed": false
+    },
+    {
+      "id": 224,
+      "category": "Weather & Environment",
+      "english": "The sky is full of clouds.",
+      "bangla": "আকাশ মেঘে ভরা।",
+      "completed": false
+    },
+    {
+      "id": 225,
+      "category": "Weather & Environment",
+      "english": "The wind is blowing strongly.",
+      "bangla": "বাতাস খুব জোরে বইছে।",
+      "completed": false
+    },
+    {
+      "id": 226,
+      "category": "Weather & Environment",
+      "english": "It rained all night.",
+      "bangla": "সারা রাত বৃষ্টি হয়েছে।",
+      "completed": false
+    },
+    {
+      "id": 227,
+      "category": "Weather & Environment",
+      "english": "The roads are wet.",
+      "bangla": "রাস্তাগুলো ভেজা।",
+      "completed": false
+    },
+    {
+      "id": 228,
+      "category": "Weather & Environment",
+      "english": "Please close the window.",
+      "bangla": "দয়া করে জানালাটি বন্ধ করো।",
+      "completed": false
+    },
+    {
+      "id": 229,
+      "category": "Weather & Environment",
+      "english": "The sun is shining brightly.",
+      "bangla": "সূর্য উজ্জ্বলভাবে আলো দিচ্ছে।",
+      "completed": false
+    },
+    {
+      "id": 230,
+      "category": "Weather & Environment",
+      "english": "I love the fresh morning air.",
+      "bangla": "সকালের সতেজ বাতাস আমার ভালো লাগে।",
+      "completed": false
+    },
+    {
+      "id": 231,
+      "category": "Weather & Environment",
+      "english": "There is a lot of dust today.",
+      "bangla": "আজ অনেক ধুলাবালি।",
+      "completed": false
+    },
+    {
+      "id": 232,
+      "category": "Weather & Environment",
+      "english": "The weather is perfect for a walk.",
+      "bangla": "হাঁটার জন্য আবহাওয়া খুব সুন্দর।",
+      "completed": false
+    },
+    {
+      "id": 233,
+      "category": "Weather & Environment",
+      "english": "Don't go outside during the storm.",
+      "bangla": "ঝড়ের সময় বাইরে যেও না।",
+      "completed": false
+    },
+    {
+      "id": 234,
+      "category": "Weather & Environment",
+      "english": "The temperature is rising.",
+      "bangla": "তাপমাত্রা বাড়ছে।",
+      "completed": false
+    },
+    {
+      "id": 235,
+      "category": "Weather & Environment",
+      "english": "It may rain this afternoon.",
+      "bangla": "আজ বিকেলে বৃষ্টি হতে পারে।",
+      "completed": false
+    },
+    {
+      "id": 236,
+      "category": "Weather & Environment",
+      "english": "The river is overflowing.",
+      "bangla": "নদীর পানি উপচে পড়ছে।",
+      "completed": false
+    },
+    {
+      "id": 237,
+      "category": "Weather & Environment",
+      "english": "We should plant more trees.",
+      "bangla": "আমাদের আরও বেশি গাছ লাগানো উচিত।",
+      "completed": false
+    },
+    {
+      "id": 238,
+      "category": "Weather & Environment",
+      "english": "Please don't throw rubbish here.",
+      "bangla": "দয়া করে এখানে ময়লা ফেলবেন না।",
+      "completed": false
+    },
+    {
+      "id": 239,
+      "category": "Weather & Environment",
+      "english": "The air is polluted in this area.",
+      "bangla": "এই এলাকায় বাতাস দূষিত।",
+      "completed": false
+    },
+    {
+      "id": 240,
+      "category": "Weather & Environment",
+      "english": "We must protect the environment.",
+      "bangla": "আমাদের পরিবেশ রক্ষা করতে হবে।",
+      "completed": false
+    },
+    {
+      "id": 241,
+      "category": "Home & Household Tasks",
+      "english": "Please turn off the fan.",
+      "bangla": "দয়া করে ফ্যানটি বন্ধ করো।",
+      "completed": false
+    },
+    {
+      "id": 242,
+      "category": "Home & Household Tasks",
+      "english": "The light is not working.",
+      "bangla": "বাতিটি কাজ করছে না।",
+      "completed": false
+    },
+    {
+      "id": 243,
+      "category": "Home & Household Tasks",
+      "english": "The door is locked.",
+      "bangla": "দরজাটি তালাবদ্ধ।",
+      "completed": false
+    },
+    {
+      "id": 244,
+      "category": "Home & Household Tasks",
+      "english": "Where is the spare key?",
+      "bangla": "অতিরিক্ত চাবিটি কোথায়?",
+      "completed": false
+    },
+    {
+      "id": 245,
+      "category": "Home & Household Tasks",
+      "english": "The floor needs cleaning.",
+      "bangla": "মেঝেটি পরিষ্কার করা দরকার।",
+      "completed": false
+    },
+    {
+      "id": 246,
+      "category": "Home & Household Tasks",
+      "english": "Please arrange the furniture.",
+      "bangla": "দয়া করে আসবাবপত্রগুলো গুছিয়ে রাখো।",
+      "completed": false
+    },
+    {
+      "id": 247,
+      "category": "Home & Household Tasks",
+      "english": "The tap is leaking.",
+      "bangla": "পানির কল দিয়ে পানি পড়ছে।",
+      "completed": false
+    },
+    {
+      "id": 248,
+      "category": "Home & Household Tasks",
+      "english": "We need to fix the broken chair.",
+      "bangla": "আমাদের ভাঙা চেয়ারটি মেরামত করতে হবে।",
+      "completed": false
+    },
+    {
+      "id": 249,
+      "category": "Home & Household Tasks",
+      "english": "Put the clothes in the cupboard.",
+      "bangla": "কাপড়গুলো আলমারিতে রাখো।",
+      "completed": false
+    },
+    {
+      "id": 250,
+      "category": "Home & Household Tasks",
+      "english": "The washing machine is running.",
+      "bangla": "ওয়াশিং মেশিনটি চলছে।",
+      "completed": false
+    },
+    {
+      "id": 251,
+      "category": "Home & Household Tasks",
+      "english": "I need to wash these clothes.",
+      "bangla": "আমার এই কাপড়গুলো ধোয়া দরকার।",
+      "completed": false
+    },
+    {
+      "id": 252,
+      "category": "Home & Household Tasks",
+      "english": "Please open the curtains.",
+      "bangla": "দয়া করে পর্দাগুলো সরাও।",
+      "completed": false
+    },
+    {
+      "id": 253,
+      "category": "Home & Household Tasks",
+      "english": "The room needs more light.",
+      "bangla": "ঘরটিতে আরও আলো দরকার।",
+      "completed": false
+    },
+    {
+      "id": 254,
+      "category": "Home & Household Tasks",
+      "english": "Someone is knocking at the door.",
+      "bangla": "কেউ দরজায় কড়া নাড়ছে।",
+      "completed": false
+    },
+    {
+      "id": 255,
+      "category": "Home & Household Tasks",
+      "english": "Please keep your shoes outside.",
+      "bangla": "দয়া করে জুতাগুলো বাইরে রাখো।",
+      "completed": false
+    },
+    {
+      "id": 256,
+      "category": "Home & Household Tasks",
+      "english": "The electricity has gone out.",
+      "bangla": "বিদ্যুৎ চলে গেছে।",
+      "completed": false
+    },
+    {
+      "id": 257,
+      "category": "Home & Household Tasks",
+      "english": "We need to buy a new bulb.",
+      "bangla": "আমাদের একটি নতুন বাল্ব কিনতে হবে।",
+      "completed": false
+    },
+    {
+      "id": 258,
+      "category": "Home & Household Tasks",
+      "english": "Don't leave the tap running.",
+      "bangla": "পানির কল ছেড়ে রেখো না।",
+      "completed": false
+    },
+    {
+      "id": 259,
+      "category": "Home & Household Tasks",
+      "english": "The house is looking tidy.",
+      "bangla": "বাড়িটি পরিপাটি দেখাচ্ছে।",
+      "completed": false
+    },
+    {
+      "id": 260,
+      "category": "Home & Household Tasks",
+      "english": "Let's clean the balcony together.",
+      "bangla": "চলো একসঙ্গে বারান্দাটি পরিষ্কার করি।",
+      "completed": false
+    },
+    {
+      "id": 261,
+      "category": "Appointments & Public Services",
+      "english": "I have an appointment today.",
+      "bangla": "আজ আমার একটি অ্যাপয়েন্টমেন্ট আছে।",
+      "completed": false
+    },
+    {
+      "id": 262,
+      "category": "Appointments & Public Services",
+      "english": "What time does the office open?",
+      "bangla": "অফিস কয়টায় খোলে?",
+      "completed": false
+    },
+    {
+      "id": 263,
+      "category": "Appointments & Public Services",
+      "english": "The office is closed today.",
+      "bangla": "আজ অফিস বন্ধ।",
+      "completed": false
+    },
+    {
+      "id": 264,
+      "category": "Appointments & Public Services",
+      "english": "I need to submit this form.",
+      "bangla": "আমার এই ফর্মটি জমা দেওয়া দরকার।",
+      "completed": false
+    },
+    {
+      "id": 265,
+      "category": "Appointments & Public Services",
+      "english": "Please give me a token number.",
+      "bangla": "দয়া করে আমাকে একটি টোকেন নম্বর দিন।",
+      "completed": false
+    },
+    {
+      "id": 266,
+      "category": "Appointments & Public Services",
+      "english": "Where should I stand in the queue?",
+      "bangla": "আমাকে কোথায় লাইনে দাঁড়াতে হবে?",
+      "completed": false
+    },
+    {
+      "id": 267,
+      "category": "Appointments & Public Services",
+      "english": "How long will it take?",
+      "bangla": "কতক্ষণ সময় লাগবে?",
+      "completed": false
+    },
+    {
+      "id": 268,
+      "category": "Appointments & Public Services",
+      "english": "I have been waiting for an hour.",
+      "bangla": "আমি এক ঘণ্টা ধরে অপেক্ষা করছি।",
+      "completed": false
+    },
+    {
+      "id": 269,
+      "category": "Appointments & Public Services",
+      "english": "Please fill out this application.",
+      "bangla": "দয়া করে এই আবেদনপত্রটি পূরণ করুন।",
+      "completed": false
+    },
+    {
+      "id": 270,
+      "category": "Appointments & Public Services",
+      "english": "I need a photocopy of this document.",
+      "bangla": "এই নথিটির একটি ফটোকপি আমার দরকার।",
+      "completed": false
+    },
+    {
+      "id": 271,
+      "category": "Appointments & Public Services",
+      "english": "Where can I collect my certificate?",
+      "bangla": "আমি কোথা থেকে আমার সনদ সংগ্রহ করতে পারি?",
+      "completed": false
+    },
+    {
+      "id": 272,
+      "category": "Appointments & Public Services",
+      "english": "The service is temporarily unavailable.",
+      "bangla": "সেবাটি সাময়িকভাবে বন্ধ রয়েছে।",
+      "completed": false
+    },
+    {
+      "id": 273,
+      "category": "Appointments & Public Services",
+      "english": "Please check your application status.",
+      "bangla": "দয়া করে আপনার আবেদনের অবস্থা দেখুন।",
+      "completed": false
+    },
+    {
+      "id": 274,
+      "category": "Appointments & Public Services",
+      "english": "I forgot to bring my identity card.",
+      "bangla": "আমি আমার পরিচয়পত্র আনতে ভুলে গেছি।",
+      "completed": false
+    },
+    {
+      "id": 275,
+      "category": "Appointments & Public Services",
+      "english": "Can I reschedule the appointment?",
+      "bangla": "আমি কি অ্যাপয়েন্টমেন্টের সময় পরিবর্তন করতে পারি?",
+      "completed": false
+    },
+    {
+      "id": 276,
+      "category": "Appointments & Public Services",
+      "english": "Please wait for your turn.",
+      "bangla": "দয়া করে আপনার পালার জন্য অপেক্ষা করুন।",
+      "completed": false
+    },
+    {
+      "id": 277,
+      "category": "Appointments & Public Services",
+      "english": "I need some official information.",
+      "bangla": "আমার কিছু সরকারি তথ্য প্রয়োজন।",
+      "completed": false
+    },
+    {
+      "id": 278,
+      "category": "Appointments & Public Services",
+      "english": "Where is the nearest post office?",
+      "bangla": "নিকটতম ডাকঘর কোথায়?",
+      "completed": false
+    },
+    {
+      "id": 279,
+      "category": "Appointments & Public Services",
+      "english": "I want to send this parcel.",
+      "bangla": "আমি এই পার্সেলটি পাঠাতে চাই।",
+      "completed": false
+    },
+    {
+      "id": 280,
+      "category": "Appointments & Public Services",
+      "english": "Thank you for your assistance.",
+      "bangla": "আপনার সহযোগিতার জন্য ধন্যবাদ।",
+      "completed": false
+    },
+    {
+      "id": 281,
+      "category": "Directions & Places",
+      "english": "How can I get there?",
+      "bangla": "আমি সেখানে কীভাবে যেতে পারি?",
+      "completed": false
+    },
+    {
+      "id": 282,
+      "category": "Directions & Places",
+      "english": "Is this the right direction?",
+      "bangla": "এটি কি সঠিক দিক?",
+      "completed": false
+    },
+    {
+      "id": 283,
+      "category": "Directions & Places",
+      "english": "Go straight ahead.",
+      "bangla": "সোজা সামনে যাও।",
+      "completed": false
+    },
+    {
+      "id": 284,
+      "category": "Directions & Places",
+      "english": "Turn left at the next corner.",
+      "bangla": "পরের মোড়ে বামে ঘুরবে।",
+      "completed": false
+    },
+    {
+      "id": 285,
+      "category": "Directions & Places",
+      "english": "Turn right after the bridge.",
+      "bangla": "সেতুর পরে ডান দিকে ঘুরবে।",
+      "completed": false
+    },
+    {
+      "id": 286,
+      "category": "Directions & Places",
+      "english": "The building is on your left.",
+      "bangla": "ভবনটি তোমার বাম পাশে।",
+      "completed": false
+    },
+    {
+      "id": 287,
+      "category": "Directions & Places",
+      "english": "It is opposite the school.",
+      "bangla": "এটি স্কুলের বিপরীত পাশে।",
+      "completed": false
+    },
+    {
+      "id": 288,
+      "category": "Directions & Places",
+      "english": "The bank is next to the pharmacy.",
+      "bangla": "ব্যাংকটি ফার্মেসির পাশে।",
+      "completed": false
+    },
+    {
+      "id": 289,
+      "category": "Directions & Places",
+      "english": "I think we are lost.",
+      "bangla": "আমার মনে হয় আমরা পথ হারিয়েছি।",
+      "completed": false
+    },
+    {
+      "id": 290,
+      "category": "Directions & Places",
+      "english": "Can you show me the location?",
+      "bangla": "আপনি কি আমাকে জায়গাটি দেখাতে পারবেন?",
+      "completed": false
+    },
+    {
+      "id": 291,
+      "category": "Directions & Places",
+      "english": "The road is blocked.",
+      "bangla": "রাস্তাটি বন্ধ।",
+      "completed": false
+    },
+    {
+      "id": 292,
+      "category": "Directions & Places",
+      "english": "Take the second street on the right.",
+      "bangla": "ডান পাশের দ্বিতীয় রাস্তাটি ধরো।",
+      "completed": false
+    },
+    {
+      "id": 293,
+      "category": "Directions & Places",
+      "english": "We are almost there.",
+      "bangla": "আমরা প্রায় পৌঁছে গেছি।",
+      "completed": false
+    },
+    {
+      "id": 294,
+      "category": "Directions & Places",
+      "english": "This place is easy to find.",
+      "bangla": "এই জায়গাটি খুঁজে পাওয়া সহজ।",
+      "completed": false
+    },
+    {
+      "id": 295,
+      "category": "Directions & Places",
+      "english": "How far is the bus station?",
+      "bangla": "বাসস্ট্যান্ড কত দূরে?",
+      "completed": false
+    },
+    {
+      "id": 296,
+      "category": "Directions & Places",
+      "english": "The market is within walking distance.",
+      "bangla": "বাজারটি হেঁটে যাওয়ার মতো দূরত্বে।",
+      "completed": false
+    },
+    {
+      "id": 297,
+      "category": "Directions & Places",
+      "english": "Please wait near the main gate.",
+      "bangla": "দয়া করে প্রধান ফটকের কাছে অপেক্ষা করুন।",
+      "completed": false
+    },
+    {
+      "id": 298,
+      "category": "Directions & Places",
+      "english": "I have never visited this place before.",
+      "bangla": "আমি আগে কখনো এই জায়গায় আসিনি।",
+      "completed": false
+    },
+    {
+      "id": 299,
+      "category": "Directions & Places",
+      "english": "Let's take a different route.",
+      "bangla": "চলো অন্য একটি রাস্তা দিয়ে যাই।",
+      "completed": false
+    },
+    {
+      "id": 300,
+      "category": "Directions & Places",
+      "english": "Follow the signs on the road.",
+      "bangla": "রাস্তার নির্দেশনাগুলো অনুসরণ করো।",
+      "completed": false
+    },
+    {
+      "id": 301,
+      "category": "Money & Banking",
+      "english": "I need to withdraw some cash.",
+      "bangla": "আমার কিছু নগদ টাকা তুলতে হবে।",
+      "completed": false
+    },
+    {
+      "id": 302,
+      "category": "Money & Banking",
+      "english": "I want to deposit money into my account.",
+      "bangla": "আমি আমার অ্যাকাউন্টে টাকা জমা দিতে চাই।",
+      "completed": false
+    },
+    {
+      "id": 303,
+      "category": "Money & Banking",
+      "english": "What is my account balance?",
+      "bangla": "আমার অ্যাকাউন্টে কত টাকা আছে?",
+      "completed": false
+    },
+    {
+      "id": 304,
+      "category": "Money & Banking",
+      "english": "My card is not working.",
+      "bangla": "আমার কার্ডটি কাজ করছে না।",
+      "completed": false
+    },
+    {
+      "id": 305,
+      "category": "Money & Banking",
+      "english": "I forgot my ATM PIN.",
+      "bangla": "আমি আমার এটিএম পিন ভুলে গেছি।",
+      "completed": false
+    },
+    {
+      "id": 306,
+      "category": "Money & Banking",
+      "english": "Please give me a receipt.",
+      "bangla": "দয়া করে আমাকে একটি রসিদ দিন।",
+      "completed": false
+    },
+    {
+      "id": 307,
+      "category": "Money & Banking",
+      "english": "The payment was successful.",
+      "bangla": "পেমেন্ট সফল হয়েছে।",
+      "completed": false
+    },
+    {
+      "id": 308,
+      "category": "Money & Banking",
+      "english": "The transaction has failed.",
+      "bangla": "লেনদেনটি ব্যর্থ হয়েছে।",
+      "completed": false
+    },
+    {
+      "id": 309,
+      "category": "Money & Banking",
+      "english": "I need to pay the electricity bill.",
+      "bangla": "আমার বিদ্যুৎ বিল পরিশোধ করতে হবে।",
+      "completed": false
+    },
+    {
+      "id": 310,
+      "category": "Money & Banking",
+      "english": "Can I pay by card?",
+      "bangla": "আমি কি কার্ড দিয়ে পেমেন্ট করতে পারি?",
+      "completed": false
+    },
+    {
+      "id": 311,
+      "category": "Money & Banking",
+      "english": "I don't have enough cash.",
+      "bangla": "আমার কাছে পর্যাপ্ত নগদ টাকা নেই।",
+      "completed": false
+    },
+    {
+      "id": 312,
+      "category": "Money & Banking",
+      "english": "Please send me the money.",
+      "bangla": "দয়া করে আমাকে টাকাটা পাঠাও।",
+      "completed": false
+    },
+    {
+      "id": 313,
+      "category": "Money & Banking",
+      "english": "I received the payment.",
+      "bangla": "আমি পেমেন্টটি পেয়েছি।",
+      "completed": false
+    },
+    {
+      "id": 314,
+      "category": "Money & Banking",
+      "english": "The bank is crowded today.",
+      "bangla": "আজ ব্যাংকে অনেক ভিড়।",
+      "completed": false
+    },
+    {
+      "id": 315,
+      "category": "Money & Banking",
+      "english": "I need to update my account information.",
+      "bangla": "আমার অ্যাকাউন্টের তথ্য হালনাগাদ করতে হবে।",
+      "completed": false
+    },
+    {
+      "id": 316,
+      "category": "Money & Banking",
+      "english": "Keep your banking password private.",
+      "bangla": "তোমার ব্যাংকিং পাসওয়ার্ড গোপন রাখো।",
+      "completed": false
+    },
+    {
+      "id": 317,
+      "category": "Money & Banking",
+      "english": "Never share your OTP with anyone.",
+      "bangla": "কারও সঙ্গে কখনো তোমার ওটিপি শেয়ার করবে না।",
+      "completed": false
+    },
+    {
+      "id": 318,
+      "category": "Money & Banking",
+      "english": "I want to open a savings account.",
+      "bangla": "আমি একটি সঞ্চয়ী অ্যাকাউন্ট খুলতে চাই।",
+      "completed": false
+    },
+    {
+      "id": 319,
+      "category": "Money & Banking",
+      "english": "The money has been transferred.",
+      "bangla": "টাকাটি স্থানান্তর করা হয়েছে।",
+      "completed": false
+    },
+    {
+      "id": 320,
+      "category": "Money & Banking",
+      "english": "I need to check my bank statement.",
+      "bangla": "আমার ব্যাংক স্টেটমেন্ট পরীক্ষা করা দরকার।",
+      "completed": false
+    },
+    {
+      "id": 321,
+      "category": "Emergencies & Safety",
+      "english": "Help me, please!",
+      "bangla": "দয়া করে আমাকে সাহায্য করুন!",
+      "completed": false
+    },
+    {
+      "id": 322,
+      "category": "Emergencies & Safety",
+      "english": "There is a fire in the building.",
+      "bangla": "ভবনটিতে আগুন লেগেছে।",
+      "completed": false
+    },
+    {
+      "id": 323,
+      "category": "Emergencies & Safety",
+      "english": "Call the police immediately.",
+      "bangla": "দ্রুত পুলিশ ডাকো।",
+      "completed": false
+    },
+    {
+      "id": 324,
+      "category": "Emergencies & Safety",
+      "english": "Stay away from the broken glass.",
+      "bangla": "ভাঙা কাচ থেকে দূরে থাকো।",
+      "completed": false
+    },
+    {
+      "id": 325,
+      "category": "Emergencies & Safety",
+      "english": "Be careful while crossing the road.",
+      "bangla": "রাস্তা পার হওয়ার সময় সাবধান হও।",
+      "completed": false
+    },
+    {
+      "id": 326,
+      "category": "Emergencies & Safety",
+      "english": "Don't touch that wire.",
+      "bangla": "ওই তারটি স্পর্শ করো না।",
+      "completed": false
+    },
+    {
+      "id": 327,
+      "category": "Emergencies & Safety",
+      "english": "Someone has lost their bag.",
+      "bangla": "কেউ তার ব্যাগ হারিয়েছে।",
+      "completed": false
+    },
+    {
+      "id": 328,
+      "category": "Emergencies & Safety",
+      "english": "I can't find my wallet.",
+      "bangla": "আমি আমার মানিব্যাগ খুঁজে পাচ্ছি না।",
+      "completed": false
+    },
+    {
+      "id": 329,
+      "category": "Emergencies & Safety",
+      "english": "Please keep the emergency exit clear.",
+      "bangla": "দয়া করে জরুরি বের হওয়ার পথটি খালি রাখুন।",
+      "completed": false
+    },
+    {
+      "id": 330,
+      "category": "Emergencies & Safety",
+      "english": "We need to leave this place.",
+      "bangla": "আমাদের এই জায়গাটি ছেড়ে যেতে হবে।",
+      "completed": false
+    },
+    {
+      "id": 331,
+      "category": "Emergencies & Safety",
+      "english": "Is everyone safe?",
+      "bangla": "সবাই কি নিরাপদে আছে?",
+      "completed": false
+    },
+    {
+      "id": 332,
+      "category": "Emergencies & Safety",
+      "english": "Don't panic.",
+      "bangla": "আতঙ্কিত হয়ো না।",
+      "completed": false
+    },
+    {
+      "id": 333,
+      "category": "Emergencies & Safety",
+      "english": "Stay calm and follow the instructions.",
+      "bangla": "শান্ত থাকো এবং নির্দেশনাগুলো অনুসরণ করো।",
+      "completed": false
+    },
+    {
+      "id": 334,
+      "category": "Emergencies & Safety",
+      "english": "The road is slippery.",
+      "bangla": "রাস্তাটি পিচ্ছিল।",
+      "completed": false
+    },
+    {
+      "id": 335,
+      "category": "Emergencies & Safety",
+      "english": "I need immediate help.",
+      "bangla": "আমার জরুরি সাহায্য প্রয়োজন।",
+      "completed": false
+    },
+    {
+      "id": 336,
+      "category": "Emergencies & Safety",
+      "english": "There has been an accident.",
+      "bangla": "একটি দুর্ঘটনা ঘটেছে।",
+      "completed": false
+    },
+    {
+      "id": 337,
+      "category": "Emergencies & Safety",
+      "english": "Please don't crowd around.",
+      "bangla": "দয়া করে এখানে ভিড় করবেন না।",
+      "completed": false
+    },
+    {
+      "id": 338,
+      "category": "Emergencies & Safety",
+      "english": "Keep a safe distance.",
+      "bangla": "নিরাপদ দূরত্ব বজায় রাখো।",
+      "completed": false
+    },
+    {
+      "id": 339,
+      "category": "Emergencies & Safety",
+      "english": "Make sure the door is secure.",
+      "bangla": "দরজাটি ভালোভাবে নিরাপদ করা আছে কি না নিশ্চিত করো।",
+      "completed": false
+    },
+    {
+      "id": 340,
+      "category": "Emergencies & Safety",
+      "english": "Safety should always come first.",
+      "bangla": "নিরাপত্তাকে সবসময় প্রথমে গুরুত্ব দেওয়া উচিত।",
+      "completed": false
+    },
+    {
+      "id": 341,
+      "category": "Hobbies & Free Time",
+      "english": "I enjoy reading books.",
+      "bangla": "আমি বই পড়তে পছন্দ করি।",
+      "completed": false
+    },
+    {
+      "id": 342,
+      "category": "Hobbies & Free Time",
+      "english": "Photography is my favourite hobby.",
+      "bangla": "ফটোগ্রাফি আমার প্রিয় শখ।",
+      "completed": false
+    },
+    {
+      "id": 343,
+      "category": "Hobbies & Free Time",
+      "english": "I like listening to music.",
+      "bangla": "আমি গান শুনতে পছন্দ করি।",
+      "completed": false
+    },
+    {
+      "id": 344,
+      "category": "Hobbies & Free Time",
+      "english": "Do you play any musical instruments?",
+      "bangla": "তুমি কি কোনো বাদ্যযন্ত্র বাজাও?",
+      "completed": false
+    },
+    {
+      "id": 345,
+      "category": "Hobbies & Free Time",
+      "english": "I want to learn how to draw.",
+      "bangla": "আমি ছবি আঁকা শিখতে চাই।",
+      "completed": false
+    },
+    {
+      "id": 346,
+      "category": "Hobbies & Free Time",
+      "english": "Gardening makes me happy.",
+      "bangla": "বাগান করা আমাকে আনন্দ দেয়।",
+      "completed": false
+    },
+    {
+      "id": 347,
+      "category": "Hobbies & Free Time",
+      "english": "I usually spend my free time outdoors.",
+      "bangla": "আমি সাধারণত অবসর সময় বাইরে কাটাই।",
+      "completed": false
+    },
+    {
+      "id": 348,
+      "category": "Hobbies & Free Time",
+      "english": "Let's play a board game.",
+      "bangla": "চলো একটি বোর্ড গেম খেলি।",
+      "completed": false
+    },
+    {
+      "id": 349,
+      "category": "Hobbies & Free Time",
+      "english": "I am interested in learning new skills.",
+      "bangla": "আমি নতুন দক্ষতা শিখতে আগ্রহী।",
+      "completed": false
+    },
+    {
+      "id": 350,
+      "category": "Hobbies & Free Time",
+      "english": "This book is really interesting.",
+      "bangla": "এই বইটি সত্যিই আকর্ষণীয়।",
+      "completed": false
+    },
+    {
+      "id": 351,
+      "category": "Hobbies & Free Time",
+      "english": "I watch documentaries in my spare time.",
+      "bangla": "অবসর সময়ে আমি তথ্যচিত্র দেখি।",
+      "completed": false
+    },
+    {
+      "id": 352,
+      "category": "Hobbies & Free Time",
+      "english": "I want to try something different.",
+      "bangla": "আমি ভিন্ন কিছু চেষ্টা করতে চাই।",
+      "completed": false
+    },
+    {
+      "id": 353,
+      "category": "Hobbies & Free Time",
+      "english": "Painting helps me relax.",
+      "bangla": "ছবি আঁকা আমাকে মানসিকভাবে শান্ত করে।",
+      "completed": false
+    },
+    {
+      "id": 354,
+      "category": "Hobbies & Free Time",
+      "english": "I have started learning guitar.",
+      "bangla": "আমি গিটার শেখা শুরু করেছি।",
+      "completed": false
+    },
+    {
+      "id": 355,
+      "category": "Hobbies & Free Time",
+      "english": "We should spend some time outside.",
+      "bangla": "আমাদের কিছু সময় বাইরে কাটানো উচিত।",
+      "completed": false
+    },
+    {
+      "id": 356,
+      "category": "Hobbies & Free Time",
+      "english": "I love exploring new ideas.",
+      "bangla": "নতুন ধারণা নিয়ে অনুসন্ধান করতে আমার ভালো লাগে।",
+      "completed": false
+    },
+    {
+      "id": 357,
+      "category": "Hobbies & Free Time",
+      "english": "This activity is enjoyable.",
+      "bangla": "এই কাজটি উপভোগ্য।",
+      "completed": false
+    },
+    {
+      "id": 358,
+      "category": "Hobbies & Free Time",
+      "english": "I need a break from my routine.",
+      "bangla": "আমার প্রতিদিনের রুটিন থেকে একটু বিরতি দরকার।",
+      "completed": false
+    },
+    {
+      "id": 359,
+      "category": "Hobbies & Free Time",
+      "english": "What do you do for fun?",
+      "bangla": "আনন্দের জন্য তুমি কী করো?",
+      "completed": false
+    },
+    {
+      "id": 360,
+      "category": "Hobbies & Free Time",
+      "english": "Everyone needs some personal time.",
+      "bangla": "সবারই নিজের জন্য কিছু সময় প্রয়োজন।",
+      "completed": false
+    },
+    {
+      "id": 361,
+      "category": "Plans, Decisions & Arrangements",
+      "english": "What are your plans for tomorrow?",
+      "bangla": "আগামীকালের জন্য তোমার পরিকল্পনা কী?",
+      "completed": false
+    },
+    {
+      "id": 362,
+      "category": "Plans, Decisions & Arrangements",
+      "english": "I haven't decided yet.",
+      "bangla": "আমি এখনো সিদ্ধান্ত নিইনি।",
+      "completed": false
+    },
+    {
+      "id": 363,
+      "category": "Plans, Decisions & Arrangements",
+      "english": "Let me think about it.",
+      "bangla": "আমাকে বিষয়টি নিয়ে ভাবতে দাও।",
+      "completed": false
+    },
+    {
+      "id": 364,
+      "category": "Plans, Decisions & Arrangements",
+      "english": "We need to make a decision.",
+      "bangla": "আমাদের একটি সিদ্ধান্ত নিতে হবে।",
+      "completed": false
+    },
+    {
+      "id": 365,
+      "category": "Plans, Decisions & Arrangements",
+      "english": "I agree with your suggestion.",
+      "bangla": "আমি তোমার পরামর্শের সঙ্গে একমত।",
+      "completed": false
+    },
+    {
+      "id": 366,
+      "category": "Plans, Decisions & Arrangements",
+      "english": "I don't think that is a good idea.",
+      "bangla": "আমার মনে হয় না এটি ভালো ধারণা।",
+      "completed": false
+    },
+    {
+      "id": 367,
+      "category": "Plans, Decisions & Arrangements",
+      "english": "Let's discuss this later.",
+      "bangla": "চলো বিষয়টি পরে আলোচনা করি।",
+      "completed": false
+    },
+    {
+      "id": 368,
+      "category": "Plans, Decisions & Arrangements",
+      "english": "I will let you know soon.",
+      "bangla": "আমি তোমাকে শিগগিরই জানাব।",
+      "completed": false
+    },
+    {
+      "id": 369,
+      "category": "Plans, Decisions & Arrangements",
+      "english": "We have enough time.",
+      "bangla": "আমাদের যথেষ্ট সময় আছে।",
+      "completed": false
+    },
+    {
+      "id": 370,
+      "category": "Plans, Decisions & Arrangements",
+      "english": "Don't make a decision in a hurry.",
+      "bangla": "তাড়াহুড়ো করে সিদ্ধান্ত নিয়ো না।",
+      "completed": false
+    },
+    {
+      "id": 371,
+      "category": "Plans, Decisions & Arrangements",
+      "english": "I need to change my plans.",
+      "bangla": "আমার পরিকল্পনা পরিবর্তন করতে হবে।",
+      "completed": false
+    },
+    {
+      "id": 372,
+      "category": "Plans, Decisions & Arrangements",
+      "english": "Everything is going according to plan.",
+      "bangla": "সবকিছু পরিকল্পনা অনুযায়ী চলছে।",
+      "completed": false
+    },
+    {
+      "id": 373,
+      "category": "Plans, Decisions & Arrangements",
+      "english": "Let's set a date for the meeting.",
+      "bangla": "চলো মিটিংয়ের একটি তারিখ ঠিক করি।",
+      "completed": false
+    },
+    {
+      "id": 374,
+      "category": "Plans, Decisions & Arrangements",
+      "english": "I am available this weekend.",
+      "bangla": "এই সপ্তাহান্তে আমি সময় দিতে পারব।",
+      "completed": false
+    },
+    {
+      "id": 375,
+      "category": "Plans, Decisions & Arrangements",
+      "english": "That sounds like a good plan.",
+      "bangla": "পরিকল্পনাটি ভালো মনে হচ্ছে।",
+      "completed": false
+    },
+    {
+      "id": 376,
+      "category": "Plans, Decisions & Arrangements",
+      "english": "We should prepare in advance.",
+      "bangla": "আমাদের আগে থেকেই প্রস্তুত হওয়া উচিত।",
+      "completed": false
+    },
+    {
+      "id": 377,
+      "category": "Plans, Decisions & Arrangements",
+      "english": "Please confirm your availability.",
+      "bangla": "দয়া করে তোমার সময় দেওয়ার বিষয়টি নিশ্চিত করো।",
+      "completed": false
+    },
+    {
+      "id": 378,
+      "category": "Plans, Decisions & Arrangements",
+      "english": "Something unexpected happened.",
+      "bangla": "অপ্রত্যাশিত কিছু একটা ঘটেছে।",
+      "completed": false
+    },
+    {
+      "id": 379,
+      "category": "Plans, Decisions & Arrangements",
+      "english": "We can try again next week.",
+      "bangla": "আমরা আগামী সপ্তাহে আবার চেষ্টা করতে পারি।",
+      "completed": false
+    },
+    {
+      "id": 380,
+      "category": "Plans, Decisions & Arrangements",
+      "english": "I hope everything works out.",
+      "bangla": "আশা করি সবকিছু ঠিকভাবে হবে।",
+      "completed": false
+    },
+    {
+      "id": 381,
+      "category": "Opinions, Requests & Polite Communication",
+      "english": "What do you think about this?",
+      "bangla": "এ বিষয়ে তোমার কী মতামত?",
+      "completed": false
+    },
+    {
+      "id": 382,
+      "category": "Opinions, Requests & Polite Communication",
+      "english": "In my opinion, this is better.",
+      "bangla": "আমার মতে, এটি আরও ভালো।",
+      "completed": false
+    },
+    {
+      "id": 383,
+      "category": "Opinions, Requests & Polite Communication",
+      "english": "Could you explain that again?",
+      "bangla": "আপনি কি বিষয়টি আবার বুঝিয়ে বলতে পারবেন?",
+      "completed": false
+    },
+    {
+      "id": 384,
+      "category": "Opinions, Requests & Polite Communication",
+      "english": "Please speak a little louder.",
+      "bangla": "দয়া করে একটু জোরে কথা বলুন।",
+      "completed": false
+    },
+    {
+      "id": 385,
+      "category": "Opinions, Requests & Polite Communication",
+      "english": "I didn't catch the last part.",
+      "bangla": "শেষের অংশটি আমি বুঝতে পারিনি।",
+      "completed": false
+    },
+    {
+      "id": 386,
+      "category": "Opinions, Requests & Polite Communication",
+      "english": "Would you mind helping me?",
+      "bangla": "আমাকে সাহায্য করলে কি আপনার অসুবিধা হবে?",
+      "completed": false
+    },
+    {
+      "id": 387,
+      "category": "Opinions, Requests & Polite Communication",
+      "english": "That's a reasonable point.",
+      "bangla": "এটি একটি যুক্তিসংগত কথা।",
+      "completed": false
+    },
+    {
+      "id": 388,
+      "category": "Opinions, Requests & Polite Communication",
+      "english": "I see what you mean.",
+      "bangla": "তুমি কী বোঝাতে চাচ্ছ তা বুঝতে পারছি।",
+      "completed": false
+    },
+    {
+      "id": 389,
+      "category": "Opinions, Requests & Polite Communication",
+      "english": "I completely understand your concern.",
+      "bangla": "তোমার উদ্বেগের বিষয়টি আমি পুরোপুরি বুঝতে পারছি।",
+      "completed": false
+    },
+    {
+      "id": 390,
+      "category": "Opinions, Requests & Polite Communication",
+      "english": "Please give me a moment.",
+      "bangla": "দয়া করে আমাকে একটু সময় দিন।",
+      "completed": false
+    },
+    {
+      "id": 391,
+      "category": "Opinions, Requests & Polite Communication",
+      "english": "I would appreciate your feedback.",
+      "bangla": "আপনার মতামত পেলে আমি কৃতজ্ঞ থাকব।",
+      "completed": false
+    },
+    {
+      "id": 392,
+      "category": "Opinions, Requests & Polite Communication",
+      "english": "That is not what I meant.",
+      "bangla": "আমি আসলে সেটা বোঝাতে চাইনি।",
+      "completed": false
+    },
+    {
+      "id": 393,
+      "category": "Opinions, Requests & Polite Communication",
+      "english": "Let me clarify my point.",
+      "bangla": "আমাকে আমার কথাটি পরিষ্কার করতে দাও।",
+      "completed": false
+    },
+    {
+      "id": 394,
+      "category": "Opinions, Requests & Polite Communication",
+      "english": "You are absolutely right.",
+      "bangla": "তুমি সম্পূর্ণ সঠিক।",
+      "completed": false
+    },
+    {
+      "id": 395,
+      "category": "Opinions, Requests & Polite Communication",
+      "english": "I respectfully disagree with you.",
+      "bangla": "আমি সম্মানের সঙ্গে তোমার মতের বিরোধিতা করছি।",
+      "completed": false
+    },
+    {
+      "id": 396,
+      "category": "Opinions, Requests & Polite Communication",
+      "english": "Could you please repeat the question?",
+      "bangla": "আপনি কি দয়া করে প্রশ্নটি আবার বলতে পারবেন?",
+      "completed": false
+    },
+    {
+      "id": 397,
+      "category": "Opinions, Requests & Polite Communication",
+      "english": "Thank you for being honest.",
+      "bangla": "সৎ থাকার জন্য তোমাকে ধন্যবাদ।",
+      "completed": false
+    },
+    {
+      "id": 398,
+      "category": "Opinions, Requests & Polite Communication",
+      "english": "I appreciate your patience.",
+      "bangla": "আপনার ধৈর্যের জন্য আমি কৃতজ্ঞ।",
+      "completed": false
+    },
+    {
+      "id": 399,
+      "category": "Opinions, Requests & Polite Communication",
+      "english": "Please let me finish speaking.",
+      "bangla": "দয়া করে আমাকে কথা শেষ করতে দিন।",
+      "completed": false
+    },
+    {
+      "id": 400,
+      "category": "Opinions, Requests & Polite Communication",
+      "english": "It was nice talking to you.",
+      "bangla": "তোমার সঙ্গে কথা বলে ভালো লাগল।",
+      "completed": false
+    }
+  ]
+}

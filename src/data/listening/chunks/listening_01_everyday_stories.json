@@ -1,0 +1,945 @@
+{
+  "schemaVersion": 1,
+  "datasetId": "orvy-listening-chunk-01",
+  "name": "ORVY Listening Core — Everyday, Greetings, Q&A, Stories, Travel & Education",
+  "version": "1.0.0",
+  "exportedAt": "2026-12-05T00:00:00.000Z",
+  "exercises": [
+    {
+      "id": "listen-daily-conv-01",
+      "title": "Ordering Tea and Snacks at a Local Cafe",
+      "banglaTitle": "স্থানীয় ক্যাফেতে চা ও নাশতা অর্ডার করা",
+      "categorySlug": "daily-conversations",
+      "difficulty": "beginner",
+      "cefrLevel": "A1",
+      "primaryMode": "listen_and_understand",
+      "recommendedRate": 0.8,
+      "estimatedMinutes": 3,
+      "summaryEnglish": "A short, friendly order between a customer and a server at a neighborhood tea shop.",
+      "summaryBangla": "পাড়ার চায়ের দোকানে একজন ক্রেতা ও বিক্রেতার মধ্যে সহজ ও ভদ্র কথোপকথন।",
+      "scriptLines": [
+        {
+          "id": "l1",
+          "speaker": "Server",
+          "english": "Good afternoon! What can I get for you today?",
+          "bangla": "শুভ অপরাহ্ণ! আজ আপনার জন্য কী আনতে পারি?"
+        },
+        {
+          "id": "l2",
+          "speaker": "Customer",
+          "english": "Hi. I would like one cup of hot ginger tea with less sugar, please.",
+          "bangla": "হ্যালো। অনুগ্রহ করে কম চিনি দিয়ে এক কাপ গরম আদা চা দেবেন।"
+        },
+        {
+          "id": "l3",
+          "speaker": "Server",
+          "english": "Certainly. Would you also like some fresh samosas or toast?",
+          "bangla": "অবশ্যই। সাথে কি গরম শিঙাড়া বা টোস্ট নেবেন?"
+        },
+        {
+          "id": "l4",
+          "speaker": "Customer",
+          "english": "Two vegetable samosas, please. How much is the total?",
+          "bangla": "দুটি সবজি শিঙাড়া দিন। মোট কত টাকা হলো?"
+        },
+        {
+          "id": "l5",
+          "speaker": "Server",
+          "english": "That comes to sixty taka. Please take a seat by the window.",
+          "bangla": "মোট ষাট টাকা হয়েছে। অনুগ্রহ করে জানালার পাশে বসুন।"
+        }
+      ],
+      "importantVocabulary": [
+        {
+          "word": "certainly",
+          "partOfSpeech": "adverb",
+          "banglaMeaning": "অবশ্যই বা নিশ্চয়ই",
+          "banglaPronunciation": "সার্টেইনলি",
+          "contextNote": "ভদ্রভাবে সম্মতি জানাতে ব্যবহৃত হয়।"
+        },
+        {
+          "word": "ginger",
+          "partOfSpeech": "noun",
+          "banglaMeaning": "আদা",
+          "banglaPronunciation": "জিনজার",
+          "contextNote": "চায়ে স্বাদ বাড়ানোর পরিচিত মসলা।"
+        },
+        {
+          "word": "fresh",
+          "partOfSpeech": "adjective",
+          "banglaMeaning": "টাটকা বা সতেজ",
+          "banglaPronunciation": "ফ্রেশ",
+          "contextNote": "সদ্য তৈরি হওয়া খাবার বোঝাতে।"
+        },
+        {
+          "word": "total",
+          "partOfSpeech": "noun",
+          "banglaMeaning": "সর্বমোট হিসাব",
+          "banglaPronunciation": "টোটাল",
+          "contextNote": "সব আইটেমের দাম যোগ করে মোট পরিমাণ।"
+        },
+        {
+          "word": "seat",
+          "partOfSpeech": "noun",
+          "banglaMeaning": "বসার আসন",
+          "banglaPronunciation": "সিট",
+          "contextNote": "বসার জায়গা।"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "multiple_choice",
+          "practiceMode": "listen_and_understand",
+          "prompt": "How does the customer want the ginger tea prepared?",
+          "options": [
+            "Cold with extra milk",
+            "Hot with less sugar",
+            "Iced with honey",
+            "Without any water"
+          ],
+          "correctAnswer": "Hot with less sugar",
+          "explanationBangla": "ক্রেতা দ্বিতীয় লাইনে বলেছেন—'one cup of hot ginger tea with less sugar' (কম চিনি দিয়ে গরম আদা চা)।"
+        },
+        {
+          "id": "q2",
+          "type": "true_false",
+          "practiceMode": "listen_and_understand",
+          "prompt": "True or False: The customer ordered toast along with the tea.",
+          "options": ["True", "False"],
+          "correctAnswer": "False",
+          "explanationBangla": "বিক্রেতা টোস্টের কথা জিজ্ঞেস করলেও ক্রেতা দুটি সবজি শিঙাড়া ('Two vegetable samosas') অর্ডার করেছেন।"
+        },
+        {
+          "id": "q3",
+          "type": "fill_blank",
+          "practiceMode": "listen_and_fill_blank",
+          "audioText": "I would like one cup of hot ginger tea with less sugar, please.",
+          "prompt": "I would like one cup of hot ginger tea with _____ sugar, please.",
+          "correctAnswer": "less",
+          "acceptableAnswers": ["less"],
+          "explanationBangla": "বাক্যটিতে শূন্যস্থানে 'less' (কম) শব্দটি শোনা যায়।"
+        },
+        {
+          "id": "q4",
+          "type": "sentence_transcription",
+          "practiceMode": "listen_and_type",
+          "audioText": "Please take a seat by the window.",
+          "prompt": "Listen to the sentence and type what you hear.",
+          "correctAnswer": "Please take a seat by the window.",
+          "acceptableAnswers": ["Please take a seat by the window"],
+          "explanationBangla": "সঠিক বাক্যটি হলো: 'Please take a seat by the window.' (অনুগ্রহ করে জানালার পাশে বসুন।)।"
+        },
+        {
+          "id": "q5",
+          "type": "meaning_identification",
+          "practiceMode": "listen_and_identify",
+          "audioText": "How much is the total?",
+          "prompt": "What is the speaker asking in this sentence?",
+          "options": [
+            "Where is the bathroom?",
+            "What is the combined price to pay?",
+            "When does the cafe close?",
+            "Who made the tea?"
+          ],
+          "correctAnswer": "What is the combined price to pay?",
+          "explanationBangla": "'How much is the total?' দিয়ে মোট দাম কত হয়েছে তা জানতে চাওয়া হয়।"
+        }
+      ],
+      "tags": ["cafe", "food", "ordering", "beginner"]
+    },
+    {
+      "id": "listen-everyday-01",
+      "title": "Asking About Bus Routes and Timing",
+      "banglaTitle": "বাসের রুট ও সময়সূচি জিজ্ঞাসা করা",
+      "categorySlug": "everyday-english",
+      "difficulty": "beginner",
+      "cefrLevel": "A1",
+      "primaryMode": "listen_and_choose",
+      "recommendedRate": 0.8,
+      "estimatedMinutes": 3,
+      "summaryEnglish": "Short spoken sentences for asking where a city bus stops and when the next bus arrives.",
+      "summaryBangla": "শহরের বাস কোথায় থামে এবং পরবর্তী বাস কখন আসবে তা জানার সহজ বাক্যসমূহ।",
+      "scriptLines": [
+        {
+          "id": "l1",
+          "speaker": "Traveler",
+          "english": "Excuse me, does this bus stop near the central library?",
+          "bangla": "মাফ করবেন, এই বাসটি কি কেন্দ্রীয় গ্রন্থাগারের কাছে থামে?"
+        },
+        {
+          "id": "l2",
+          "speaker": "Commuter",
+          "english": "Yes, it stops right across the main street from the library gate.",
+          "bangla": "হ্যাঁ, এটি গ্রন্থাগারের গেটের ঠিক বিপরীত পাশের মূল রাস্তায় থামে।"
+        },
+        {
+          "id": "l3",
+          "speaker": "Traveler",
+          "english": "Thank you. How often do buses leave from this stop?",
+          "bangla": "ধন্যবাদ। এই স্টপ থেকে কতক্ষণ পরপর বাস ছাড়ে?"
+        },
+        {
+          "id": "l4",
+          "speaker": "Commuter",
+          "english": "A bus usually arrives every fifteen minutes during the morning.",
+          "bangla": "সকালের দিকে সাধারণত প্রতি পনেরো মিনিট পরপর একটি বাস আসে।"
+        }
+      ],
+      "importantVocabulary": [
+        {
+          "word": "excuse",
+          "partOfSpeech": "verb",
+          "banglaMeaning": "মাফ করা বা দৃষ্টি আকর্ষণ করা",
+          "banglaPronunciation": "এক্সকিউজ",
+          "contextNote": "'Excuse me' বলে ভদ্রভাবে কথা শুরু করা হয়।"
+        },
+        {
+          "word": "across",
+          "partOfSpeech": "preposition",
+          "banglaMeaning": "ওপারে বা বিপরীত পাশে",
+          "banglaPronunciation": "অ্যাক্রস",
+          "contextNote": "রাস্তার অন্য পাশ বোঝাতে ব্যবহৃত হয়।"
+        },
+        {
+          "word": "arrives",
+          "partOfSpeech": "verb",
+          "banglaMeaning": "এসে পৌঁছায়",
+          "banglaPronunciation": "অ্যারাইভস",
+          "contextNote": "গাড়ি বা বাস নির্দিষ্ট স্থানে আসা।"
+        },
+        {
+          "word": "usually",
+          "partOfSpeech": "adverb",
+          "banglaMeaning": "সাধারণত",
+          "banglaPronunciation": "ইউজুয়ালি",
+          "contextNote": "বেশিরভাগ সময় যা ঘটে।"
+        },
+        {
+          "word": "during",
+          "partOfSpeech": "preposition",
+          "banglaMeaning": "চলাকালীন বা সময়ে",
+          "banglaPronunciation": "ডিউরিং",
+          "contextNote": "একটি নির্দিষ্ট সময়ব্যাপী বোঝাতে।"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "multiple_choice",
+          "practiceMode": "listen_and_choose",
+          "audioText": "Yes, it stops right across the main street from the library gate.",
+          "prompt": "Listen to the spoken sentence and choose where the bus stops.",
+          "options": [
+            "Inside the train station",
+            "Across the main street from the library gate",
+            "Behind the hospital park",
+            "Two miles past the airport"
+          ],
+          "correctAnswer": "Across the main street from the library gate",
+          "explanationBangla": "বাক্যে শোনা যায় যে বাসটি গ্রন্থাগারের গেটের বিপরীত পাশের মূল রাস্তায় ('across the main street from the library gate') থামে।"
+        },
+        {
+          "id": "q2",
+          "type": "fill_blank",
+          "practiceMode": "listen_and_fill_blank",
+          "audioText": "A bus usually arrives every fifteen minutes during the morning.",
+          "prompt": "A bus usually _____ every fifteen minutes during the morning.",
+          "correctAnswer": "arrives",
+          "acceptableAnswers": ["arrives"],
+          "explanationBangla": "বাক্যটিতে ক্রিয়াপদটি হলো 'arrives' (এসে পৌঁছায়)।"
+        },
+        {
+          "id": "q3",
+          "type": "true_false",
+          "practiceMode": "listen_and_choose",
+          "audioText": "Excuse me, does this bus stop near the central library?",
+          "prompt": "True or False: The traveler is asking whether the bus stops near the central library.",
+          "options": ["True", "False"],
+          "correctAnswer": "True",
+          "explanationBangla": "ভ্রমণকারী ঠিক এটিই জিজ্ঞাসা করছেন যে বাসটি কেন্দ্রীয় গ্রন্থাগারের কাছে থামে কি না।"
+        },
+        {
+          "id": "q4",
+          "type": "sentence_transcription",
+          "practiceMode": "listen_and_type",
+          "audioText": "How often do buses leave from this stop?",
+          "prompt": "Listen carefully and type the exact question.",
+          "correctAnswer": "How often do buses leave from this stop?",
+          "acceptableAnswers": ["How often do buses leave from this stop"],
+          "explanationBangla": "সঠিক প্রশ্নটি হলো: 'How often do buses leave from this stop?'"
+        },
+        {
+          "id": "q5",
+          "type": "meaning_identification",
+          "practiceMode": "listen_and_identify",
+          "audioText": "every fifteen minutes",
+          "prompt": "What does 'every fifteen minutes' tell you about the schedule?",
+          "options": [
+            "There are only fifteen seats on the bus",
+            "The bus comes four times each hour on a regular schedule",
+            "The ticket costs fifteen taka",
+            "The bus stops for fifteen hours"
+          ],
+          "correctAnswer": "The bus comes four times each hour on a regular schedule",
+          "explanationBangla": "'Every fifteen minutes' মানে প্রতি ১৫ মিনিট পরপর (অর্থাৎ ঘণ্টায় চারবার) নিয়মিত বাস আসে।"
+        }
+      ],
+      "tags": ["transport", "bus", "directions", "beginner"]
+    },
+    {
+      "id": "listen-greetings-01",
+      "title": "Introducing Yourself at a New Study Group",
+      "banglaTitle": "নতুন স্টাডি গ্রুপে নিজের পরিচয় দেওয়া",
+      "categorySlug": "greetings-and-introductions",
+      "difficulty": "beginner",
+      "cefrLevel": "A1",
+      "primaryMode": "listen_and_identify",
+      "recommendedRate": 0.8,
+      "estimatedMinutes": 3,
+      "summaryEnglish": "Warm, polite phrases for meeting classmates for the first time.",
+      "summaryBangla": "প্রথমবার সহপাঠীদের সাথে দেখা হলে ভদ্রভাবে অভিবাদন ও পরিচয় বিনিময়ের বাক্য।",
+      "scriptLines": [
+        {
+          "id": "l1",
+          "speaker": "Rafi",
+          "english": "Hello! I am Rafi. Is this seat free?",
+          "bangla": "হ্যালো! আমি রাফি। এই আসনটি কি খালি আছে?"
+        },
+        {
+          "id": "l2",
+          "speaker": "Samira",
+          "english": "Hi Rafi, nice to meet you. Yes, please sit down. My name is Samira.",
+          "bangla": "হাই রাফি, আপনার সাথে পরিচিত হয়ে ভালো লাগল। হ্যাঁ, বসুন। আমার নাম সামিরা।"
+        },
+        {
+          "id": "l3",
+          "speaker": "Rafi",
+          "english": "Nice to meet you too, Samira. What subject are you focusing on this term?",
+          "bangla": "আপনার সাথে পরিচিত হয়েও ভালো লাগল, সামিরা। এই টার্মে আপনি কোন বিষয়ে বেশি মনোযোগ দিচ্ছেন?"
+        },
+        {
+          "id": "l4",
+          "speaker": "Samira",
+          "english": "I am practicing spoken English and basic web design. How about you?",
+          "bangla": "আমি স্পোকেন ইংলিশ আর প্রাথমিক ওয়েব ডিজাইন অনুশীলন করছি। আর আপনি?"
+        }
+      ],
+      "importantVocabulary": [
+        {
+          "word": "seat",
+          "partOfSpeech": "noun",
+          "banglaMeaning": "বসার জায়গা",
+          "banglaPronunciation": "সিট",
+          "contextNote": "চেয়ার বা বসার স্থান।"
+        },
+        {
+          "word": "meet",
+          "partOfSpeech": "verb",
+          "banglaMeaning": "সাক্ষাৎ বা পরিচিত হওয়া",
+          "banglaPronunciation": "মিট",
+          "contextNote": "'Nice to meet you' অর্থ দেখা/পরিচয় হয়ে ভালো লাগল।"
+        },
+        {
+          "word": "subject",
+          "partOfSpeech": "noun",
+          "banglaMeaning": "পড়ার বিষয়",
+          "banglaPronunciation": "সাবজেক্ট",
+          "contextNote": "পড়াশোনা বা আলোচনার নির্দিষ্ট শাখা।"
+        },
+        {
+          "word": "focusing",
+          "partOfSpeech": "verb",
+          "banglaMeaning": "মনোযোগ দেওয়া",
+          "banglaPronunciation": "ফোকাসিং",
+          "contextNote": "বিশেষ গুরুত্ব দিয়ে কোনো কিছু শেখা।"
+        },
+        {
+          "word": "practicing",
+          "partOfSpeech": "verb",
+          "banglaMeaning": "অনুশীলন করা",
+          "banglaPronunciation": "প্র্যাকটিসিং",
+          "contextNote": "দক্ষতা বাড়াতে বারবার চর্চা করা।"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "meaning_identification",
+          "practiceMode": "listen_and_identify",
+          "audioText": "Is this seat free?",
+          "prompt": "Why does Rafi say 'Is this seat free?'",
+          "options": [
+            "He is asking if the chair costs money",
+            "He is politely asking if nobody is sitting there",
+            "He wants to leave the building",
+            "He is looking for his textbook"
+          ],
+          "correctAnswer": "He is politely asking if nobody is sitting there",
+          "explanationBangla": "'Is this seat free?' মানে আসনটি খালি আছে কি না তা ভদ্রভাবে জিজ্ঞেস করা।"
+        },
+        {
+          "id": "q2",
+          "type": "multiple_choice",
+          "practiceMode": "listen_and_choose",
+          "audioText": "I am practicing spoken English and basic web design.",
+          "prompt": "What two skills is Samira practicing?",
+          "options": [
+            "Cooking and photography",
+            "Spoken English and basic web design",
+            "Chemistry and driving",
+            "Accounting and music"
+          ],
+          "correctAnswer": "Spoken English and basic web design",
+          "explanationBangla": "সামিরা স্পষ্ট বলেছেন তিনি স্পোকেন ইংলিশ ও প্রাথমিক ওয়েব ডিজাইন অনুশীলন করছেন।"
+        },
+        {
+          "id": "q3",
+          "type": "fill_blank",
+          "practiceMode": "listen_and_fill_blank",
+          "audioText": "Hi Rafi, nice to meet you.",
+          "prompt": "Hi Rafi, _____ to meet you.",
+          "correctAnswer": "nice",
+          "acceptableAnswers": ["nice", "glad", "good"],
+          "explanationBangla": "পরিচিত হওয়ার প্রচলিত ভদ্র অভিবাদন হলো 'nice to meet you'।"
+        },
+        {
+          "id": "q4",
+          "type": "sentence_transcription",
+          "practiceMode": "listen_and_type",
+          "audioText": "My name is Samira.",
+          "prompt": "Type the short introduction sentence you hear.",
+          "correctAnswer": "My name is Samira.",
+          "acceptableAnswers": ["My name is Samira"],
+          "explanationBangla": "সঠিক বাক্যটি হলো: 'My name is Samira.'"
+        },
+        {
+          "id": "q5",
+          "type": "true_false",
+          "practiceMode": "listen_and_understand",
+          "prompt": "True or False: Samira and Rafi have known each other for five years.",
+          "options": ["True", "False"],
+          "correctAnswer": "False",
+          "explanationBangla": "তাঁরা একে অপরের নাম বলছেন এবং 'Nice to meet you' বলছেন—অর্থাৎ আজই প্রথম পরিচিত হলেন।"
+        }
+      ],
+      "tags": ["greetings", "introductions", "study-group", "beginner"]
+    },
+    {
+      "id": "listen-qa-01",
+      "title": "Common Everyday Questions at a Library Desk",
+      "banglaTitle": "লাইব্রেরি ডেস্কে প্রচলিত প্রশ্ন ও উত্তর",
+      "categorySlug": "questions-and-answers",
+      "difficulty": "elementary",
+      "cefrLevel": "A2",
+      "primaryMode": "listen_and_choose",
+      "recommendedRate": 0.85,
+      "estimatedMinutes": 3,
+      "summaryEnglish": "Clear question-and-answer pairs about borrowing books, closing hours, and silent reading rooms.",
+      "summaryBangla": "বই ধার নেওয়া, লাইব্রেরি বন্ধের সময় ও নীরব পাঠকক্ষ সম্পর্কে সাধারণ প্রশ্ন ও উত্তর।",
+      "scriptLines": [
+        {
+          "id": "l1",
+          "speaker": "Visitor",
+          "english": "Could you tell me what time the library closes tonight?",
+          "bangla": "আজ রাতে লাইব্রেরি কয়টায় বন্ধ হয় একটু বলবেন কি?"
+        },
+        {
+          "id": "l2",
+          "speaker": "Librarian",
+          "english": "We stay open until nine o'clock on weekdays and six on Saturdays.",
+          "bangla": "সপ্তাহের সাধারণ দিনগুলোতে রাত নয়টা পর্যন্ত এবং শনিবার সন্ধ্যা ছয়টা পর্যন্ত খোলা থাকে।"
+        },
+        {
+          "id": "l3",
+          "speaker": "Visitor",
+          "english": "How many books can I borrow with a student card?",
+          "bangla": "স্টুডেন্ট কার্ড দিয়ে আমি একসাথে কয়টি বই ধার নিতে পারি?"
+        },
+        {
+          "id": "l4",
+          "speaker": "Librarian",
+          "english": "You may borrow up to four books for two weeks at a time.",
+          "bangla": "আপনি একবারে দুই সপ্তাহের জন্য সর্বোচ্চ চারটি বই ধার নিতে পারবেন।"
+        }
+      ],
+      "importantVocabulary": [
+        {
+          "word": "weekdays",
+          "partOfSpeech": "noun",
+          "banglaMeaning": "কর্মদিবস বা সপ্তাহের সাধারণ দিন",
+          "banglaPronunciation": "উইকডেজ",
+          "contextNote": "সাপ্তাহিক ছুটির দিন বাদে অন্যান্য দিন।"
+        },
+        {
+          "word": "borrow",
+          "partOfSpeech": "verb",
+          "banglaMeaning": "ধার নেওয়া",
+          "banglaPronunciation": "বরো",
+          "contextNote": "নির্দিষ্ট সময়ের পর ফেরত দেয়ার শর্তে বই নেওয়া।"
+        },
+        {
+          "word": "until",
+          "partOfSpeech": "preposition",
+          "banglaMeaning": "পর্যন্ত",
+          "banglaPronunciation": "আনটিল",
+          "contextNote": "কোনো নির্দিষ্ট সময়সীমা পর্যন্ত চালু থাকা।"
+        },
+        {
+          "word": "student",
+          "partOfSpeech": "noun",
+          "banglaMeaning": "শিক্ষার্থী",
+          "banglaPronunciation": "স্টুডেন্ট",
+          "contextNote": "ছাত্র বা ছাত্রী।"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "multiple_choice",
+          "practiceMode": "listen_and_choose",
+          "audioText": "You may borrow up to four books for two weeks at a time.",
+          "prompt": "How many books can a student borrow at once?",
+          "options": ["Two books", "Four books", "Six books", "Nine books"],
+          "correctAnswer": "Four books",
+          "explanationBangla": "বাক্যে স্পষ্ট বলা হয়েছে 'up to four books' (সর্বোচ্চ চারটি বই)।"
+        },
+        {
+          "id": "q2",
+          "type": "fill_blank",
+          "practiceMode": "listen_and_fill_blank",
+          "audioText": "We stay open until nine o'clock on weekdays and six on Saturdays.",
+          "prompt": "We stay open _____ nine o'clock on weekdays and six on Saturdays.",
+          "correctAnswer": "until",
+          "acceptableAnswers": ["until", "till"],
+          "explanationBangla": "সময়ের সীমা বোঝাতে এখানে 'until' (পর্যন্ত) ব্যবহৃত হয়েছে।"
+        },
+        {
+          "id": "q3",
+          "type": "sentence_transcription",
+          "practiceMode": "listen_and_type",
+          "audioText": "How many books can I borrow with a student card?",
+          "prompt": "Listen to the question and write it down.",
+          "correctAnswer": "How many books can I borrow with a student card?",
+          "acceptableAnswers": ["How many books can I borrow with a student card"],
+          "explanationBangla": "সঠিক প্রশ্নটি হলো: 'How many books can I borrow with a student card?'"
+        },
+        {
+          "id": "q4",
+          "type": "short_answer",
+          "practiceMode": "listen_and_understand",
+          "prompt": "What time does the library close on Saturdays?",
+          "correctAnswer": "Six o'clock",
+          "acceptableAnswers": ["six", "six o'clock", "6", "6 o'clock", "6 pm"],
+          "keywords": ["six", "6"],
+          "explanationBangla": "দ্বিতীয় লাইনে লাইব্রেরিয়ান বলেছেন শনিবার ছয়টায় ('six on Saturdays') বন্ধ হয়।"
+        },
+        {
+          "id": "q5",
+          "type": "meaning_identification",
+          "practiceMode": "listen_and_identify",
+          "audioText": "for two weeks at a time",
+          "prompt": "What does 'for two weeks at a time' mean here?",
+          "options": [
+            "You can keep borrowed books for fourteen days per checkout",
+            "The library is closed for two weeks",
+            "You must read two books every hour",
+            "Students only visit twice a year"
+          ],
+          "correctAnswer": "You can keep borrowed books for fourteen days per checkout",
+          "explanationBangla": "'For two weeks at a time' অর্থ প্রতিবার ধার নেওয়ার পর ১৪ দিন (দুই সপ্তাহ) বই রাখা যায়।"
+        }
+      ],
+      "tags": ["library", "questions", "daily-help", "elementary"]
+    },
+    {
+      "id": "listen-stories-01",
+      "title": "The Lost Notebook Before Final Exams",
+      "banglaTitle": "চূড়ান্ত পরীক্ষার আগে হারিয়ে যাওয়া নোটখাতা",
+      "categorySlug": "short-stories",
+      "difficulty": "elementary",
+      "cefrLevel": "A2",
+      "primaryMode": "listen_and_understand",
+      "recommendedRate": 0.85,
+      "estimatedMinutes": 4,
+      "summaryEnglish": "A short story about staying calm and receiving honest help from a classmate.",
+      "summaryBangla": "পরীক্ষার আগে নোটখাতা হারিয়ে শান্ত থাকা এবং এক সহপাঠীর সততায় তা ফিরে পাওয়ার ছোট গল্প।",
+      "scriptLines": [
+        {
+          "id": "l1",
+          "speaker": "Narrator",
+          "english": "Two days before her history exam, Mitu could not find her blue study notebook anywhere.",
+          "bangla": "ইতিহাস পরীক্ষার দুই দিন আগে মিতু কোথাও তার নীল রঙের পড়ার খাতাটি খুঁজে পাচ্ছিল না।"
+        },
+        {
+          "id": "l2",
+          "speaker": "Narrator",
+          "english": "She searched her desk, checked every pocket of her bag, and retraced her walk from the campus cafeteria.",
+          "bangla": "সে তার ডেস্ক খুঁজল, ব্যাগের প্রতিটি পকেট পরীক্ষা করল এবং ক্যাম্পাসের ক্যাফেটেরিয়া থেকে আসার পথ আবার ঘুরে দেখল।"
+        },
+        {
+          "id": "l3",
+          "speaker": "Narrator",
+          "english": "Just as she felt ready to panic, her phone buzzed with a photo from her classmate Farhan.",
+          "bangla": "সে যখন প্রায় ঘাবড়ে যাচ্ছিল, ঠিক তখনই তার সহপাঠী ফারহানের পাঠানো একটি ছবিসহ ফোনে বার্তা এল।"
+        },
+        {
+          "id": "l4",
+          "speaker": "Narrator",
+          "english": "Farhan had spotted the notebook beside the water cooler and kept it safe in his locker until afternoon.",
+          "bangla": "ফারহান পানির কুলারের পাশে খাতাটি দেখতে পেয়ে বিকেল পর্যন্ত নিজের লকারে নিরাপদে রেখে দিয়েছিল।"
+        }
+      ],
+      "importantVocabulary": [
+        {
+          "word": "searched",
+          "partOfSpeech": "verb",
+          "banglaMeaning": "খুঁজে দেখল",
+          "banglaPronunciation": "সার্চড",
+          "contextNote": "হারানো কিছু মনোযোগ দিয়ে খোঁজা।"
+        },
+        {
+          "word": "retraced",
+          "partOfSpeech": "verb",
+          "banglaMeaning": "আগের পথে ফিরে গিয়ে দেখা",
+          "banglaPronunciation": "রিট্রেসড",
+          "contextNote": "যে পথে এসেছিল সে পথেই আবার খোঁজা।"
+        },
+        {
+          "word": "panic",
+          "partOfSpeech": "verb",
+          "banglaMeaning": "আতঙ্কিত বা ঘাবড়ে যাওয়া",
+          "banglaPronunciation": "প্যানিক",
+          "contextNote": "হঠাৎ দুশ্চিন্তায় অস্থির হয়ে পড়া।"
+        },
+        {
+          "word": "spotted",
+          "partOfSpeech": "verb",
+          "banglaMeaning": "চোখে পড়া বা দেখতে পাওয়া",
+          "banglaPronunciation": "স্পটেড",
+          "contextNote": "হঠাৎ কোনো জিনিস লক্ষ করা।"
+        },
+        {
+          "word": "safe",
+          "partOfSpeech": "adjective",
+          "banglaMeaning": "নিরাপদ",
+          "banglaPronunciation": "সেইফ",
+          "contextNote": "ক্ষতি বা হারানোর ভয় ছাড়া সুরক্ষিত।"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "multiple_choice",
+          "practiceMode": "listen_and_understand",
+          "prompt": "Which subject was Mitu preparing for?",
+          "options": ["Biology", "History", "Physics", "Economics"],
+          "correctAnswer": "History",
+          "explanationBangla": "প্রথম বাক্যে বলা হয়েছে—'Two days before her history exam' (ইতিহাস পরীক্ষার দুই দিন আগে)।"
+        },
+        {
+          "id": "q2",
+          "type": "true_false",
+          "practiceMode": "listen_and_understand",
+          "prompt": "True or False: Farhan left the notebook outside in the rain.",
+          "options": ["True", "False"],
+          "correctAnswer": "False",
+          "explanationBangla": "শেষ বাক্যে বলা হয়েছে ফারহান খাতাটি নিজের লকারে নিরাপদে ('kept it safe in his locker') রেখেছিল।"
+        },
+        {
+          "id": "q3",
+          "type": "fill_blank",
+          "practiceMode": "listen_and_fill_blank",
+          "audioText": "Farhan had spotted the notebook beside the water cooler and kept it safe in his locker until afternoon.",
+          "prompt": "Farhan had spotted the notebook beside the water _____.",
+          "correctAnswer": "cooler",
+          "acceptableAnswers": ["cooler"],
+          "explanationBangla": "বাক্যটিতে 'water cooler'-এর পাশে খাতাটি পাওয়ার কথা বলা হয়েছে।"
+        },
+        {
+          "id": "q4",
+          "type": "short_answer",
+          "practiceMode": "listen_and_understand",
+          "prompt": "What color was Mitu's study notebook?",
+          "correctAnswer": "Blue",
+          "acceptableAnswers": ["blue", "blue color"],
+          "keywords": ["blue"],
+          "explanationBangla": "প্রথম বাক্যে নোটখাতাটির রঙ নীল ('blue study notebook') বলা হয়েছে।"
+        },
+        {
+          "id": "q5",
+          "type": "sentence_transcription",
+          "practiceMode": "listen_and_type",
+          "audioText": "Her phone buzzed with a photo from her classmate Farhan.",
+          "prompt": "Listen and transcribe the sentence accurately.",
+          "correctAnswer": "Her phone buzzed with a photo from her classmate Farhan.",
+          "acceptableAnswers": ["Her phone buzzed with a photo from her classmate Farhan"],
+          "explanationBangla": "সঠিক বাক্য: 'Her phone buzzed with a photo from her classmate Farhan.'"
+        }
+      ],
+      "tags": ["story", "student-life", "honesty", "elementary"]
+    },
+    {
+      "id": "listen-travel-01",
+      "title": "Comparing Train Tickets and Luggage Rules",
+      "banglaTitle": "ট্রেনের টিকিট ও লাগেজের নিয়ম সম্পর্কে জানা",
+      "categorySlug": "travel-and-shopping",
+      "difficulty": "elementary",
+      "cefrLevel": "A2",
+      "primaryMode": "listen_and_fill_blank",
+      "recommendedRate": 0.85,
+      "estimatedMinutes": 4,
+      "summaryEnglish": "Buying a return ticket at a railway counter and confirming boarding platform details.",
+      "summaryBangla": "রেলস্টেশনের কাউন্টারে যাওয়া-আসার টিকিট কেনা ও প্ল্যাটফর্মের তথ্য নিশ্চিত করা।",
+      "scriptLines": [
+        {
+          "id": "l1",
+          "speaker": "Passenger",
+          "english": "Hello. Could I buy a return ticket to Sylhet for Friday morning?",
+          "bangla": "হ্যালো। শুক্রবার সকালের জন্য সিলেটের একটি যাওয়া-আসার টিকিট নিতে পারি?"
+        },
+        {
+          "id": "l2",
+          "speaker": "Agent",
+          "english": "Sure. Do you prefer a window seat in the quiet carriage?",
+          "bangla": "অবশ্যই। আপনি কি নীরব কোচে জানালার পাশের আসন পছন্দ করবেন?"
+        },
+        {
+          "id": "l3",
+          "speaker": "Passenger",
+          "english": "Yes, please. Also, is there an extra fee for a medium suitcase?",
+          "bangla": "হ্যাঁ, অনুগ্রহ করে। আরেকটি কথা, মাঝারি আকারের স্যুটকেসের জন্য কি বাড়তি ফি দিতে হয়?"
+        },
+        {
+          "id": "l4",
+          "speaker": "Agent",
+          "english": "One medium bag is free. The train departs from platform four at seven thirty.",
+          "bangla": "একটি মাঝারি ব্যাগ সম্পূর্ণ ফ্রি। ট্রেনটি চার নম্বর প্ল্যাটফর্ম থেকে সকাল সাতটা ত্রিশ মিনিটে ছাড়বে।"
+        }
+      ],
+      "importantVocabulary": [
+        {
+          "word": "return",
+          "partOfSpeech": "adjective",
+          "banglaMeaning": "যাওয়া ও ফেরত আসার",
+          "banglaPronunciation": "রিটার্ন",
+          "contextNote": "একমুখী নয়, যাওয়া-আসা উভয় পথের টিকিট।"
+        },
+        {
+          "word": "prefer",
+          "partOfSpeech": "verb",
+          "banglaMeaning": "অধিকতর পছন্দ করা",
+          "banglaPronunciation": "প্রিফার",
+          "contextNote": "বিকল্পের মধ্য থেকে পছন্দেরটি বেছে নেওয়া।"
+        },
+        {
+          "word": "extra",
+          "partOfSpeech": "adjective",
+          "banglaMeaning": "অতিরিক্ত বা বাড়তি",
+          "banglaPronunciation": "এক্সট্রা",
+          "contextNote": "মূল ভাড়ার বাইরে আলাদা।"
+        },
+        {
+          "word": "departs",
+          "partOfSpeech": "verb",
+          "banglaMeaning": "ছেড়ে যায় বা যাত্রা শুরু করে",
+          "banglaPronunciation": "ডিপার্টস",
+          "contextNote": "ট্রেন বা ফ্লাইট স্টেশন ত্যাগ করা।"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "fill_blank",
+          "practiceMode": "listen_and_fill_blank",
+          "audioText": "The train departs from platform four at seven thirty.",
+          "prompt": "The train _____ from platform four at seven thirty.",
+          "correctAnswer": "departs",
+          "acceptableAnswers": ["departs", "leaves"],
+          "explanationBangla": "বাক্যে 'departs' (যাত্রা শুরু করে / ছেড়ে যায়) ব্যবহৃত হয়েছে।"
+        },
+        {
+          "id": "q2",
+          "type": "multiple_choice",
+          "practiceMode": "listen_and_choose",
+          "audioText": "One medium bag is free. The train departs from platform four at seven thirty.",
+          "prompt": "What does the ticket agent say about one medium suitcase?",
+          "options": [
+            "It costs fifty taka extra",
+            "It is not allowed on Friday trains",
+            "It is free with no extra charge",
+            "It must travel on a later train"
+          ],
+          "correctAnswer": "It is free with no extra charge",
+          "explanationBangla": "এজেন্ট পরিষ্কার বলেছেন—'One medium bag is free' (একটি মাঝারি ব্যাগ ফ্রি)।"
+        },
+        {
+          "id": "q3",
+          "type": "sentence_transcription",
+          "practiceMode": "listen_and_type",
+          "audioText": "Do you prefer a window seat in the quiet carriage?",
+          "prompt": "Listen to the agent's question and type it accurately.",
+          "correctAnswer": "Do you prefer a window seat in the quiet carriage?",
+          "acceptableAnswers": ["Do you prefer a window seat in the quiet carriage"],
+          "explanationBangla": "সঠিক প্রশ্নটি হলো: 'Do you prefer a window seat in the quiet carriage?'"
+        },
+        {
+          "id": "q4",
+          "type": "meaning_identification",
+          "practiceMode": "listen_and_identify",
+          "audioText": "a return ticket",
+          "prompt": "What kind of ticket is 'a return ticket'?",
+          "options": [
+            "A ticket for traveling both to the destination and back",
+            "A damaged paper ticket",
+            "A ticket only for luggage",
+            "A free pass for bus drivers"
+          ],
+          "correctAnswer": "A ticket for traveling both to the destination and back",
+          "explanationBangla": "'Return ticket' বলতে গন্তব্যে যাওয়া এবং সেখান থেকে ফিরে আসার উভয় টিকিট বোঝায়।"
+        },
+        {
+          "id": "q5",
+          "type": "short_answer",
+          "practiceMode": "listen_and_understand",
+          "prompt": "Which platform does the train depart from?",
+          "correctAnswer": "Platform four",
+          "acceptableAnswers": ["platform four", "platform 4", "four", "4"],
+          "keywords": ["four", "4"],
+          "explanationBangla": "শেষ লাইনে বলা হয়েছে ট্রেনটি ৪ নম্বর প্ল্যাটফর্ম ('platform four') থেকে ছাড়বে।"
+        }
+      ],
+      "tags": ["travel", "tickets", "train", "elementary"]
+    },
+    {
+      "id": "listen-edu-conv-01",
+      "title": "Planning a Weekly Study Schedule with a Mentor",
+      "banglaTitle": "মেন্টরের সাথে সাপ্তাহিক পড়ার রুটিন পরিকল্পনা",
+      "categorySlug": "educational-conversations",
+      "difficulty": "elementary",
+      "cefrLevel": "A2",
+      "primaryMode": "listen_and_understand",
+      "recommendedRate": 0.85,
+      "estimatedMinutes": 4,
+      "summaryEnglish": "A student and mentor break down listening, reading, and speaking goals across five weekdays.",
+      "summaryBangla": "একজন শিক্ষার্থী ও মেন্টর কীভাবে সপ্তাহের পাঁচ দিনে শোনা, পড়া ও বলার অনুশীলন ভাগ করে নেন।",
+      "scriptLines": [
+        {
+          "id": "l1",
+          "speaker": "Student",
+          "english": "I want to improve my English listening, yet I feel overwhelmed after college classes.",
+          "bangla": "আমি ইংরেজি শোনার দক্ষতা বাড়াতে চাই, কিন্তু কলেজের ক্লাসের পর খুব ক্লান্ত ও চাপে থাকি।"
+        },
+        {
+          "id": "l2",
+          "speaker": "Mentor",
+          "english": "Start with just fifteen minutes every evening instead of waiting for a free weekend.",
+          "bangla": "ফ্রি সাপ্তাহিক ছুটির অপেক্ষায় না থেকে প্রতিদিন সন্ধ্যায় মাত্র পনেরো মিনিট দিয়ে শুরু করুন।"
+        },
+        {
+          "id": "l3",
+          "speaker": "Student",
+          "english": "Should I listen to long news shows or short everyday dialogues first?",
+          "bangla": "আমার কি প্রথমে দীর্ঘ সংবাদ অনুষ্ঠান শোনা উচিত নাকি ছোট দৈনন্দিন সংলাপ?"
+        },
+        {
+          "id": "l4",
+          "speaker": "Mentor",
+          "english": "Choose short dialogues you can replay twice. Write down three new expressions in your notebook afterward.",
+          "bangla": "দুবার করে শুনতে পারবেন এমন ছোট সংলাপ বেছে নিন। এরপর আপনার নোটখাতায় তিনটি নতুন অভিব্যক্তি লিখে রাখুন।"
+        }
+      ],
+      "importantVocabulary": [
+        {
+          "word": "overwhelmed",
+          "partOfSpeech": "adjective",
+          "banglaMeaning": "অতিরিক্ত চাপে দিশেহারা",
+          "banglaPronunciation": "ওভারহোয়েলমড",
+          "contextNote": "কাজের ভারে ক্লান্ত ও অসহায় বোধ করা।"
+        },
+        {
+          "word": "instead",
+          "partOfSpeech": "adverb",
+          "banglaMeaning": "পরিবর্তে",
+          "banglaPronunciation": "ইনস্টেড",
+          "contextNote": "একটির বদলে অন্য কিছু করা।"
+        },
+        {
+          "word": "dialogues",
+          "partOfSpeech": "noun",
+          "banglaMeaning": "কথোপকথন বা সংলাপ",
+          "banglaPronunciation": "ডায়ালগস",
+          "contextNote": "দুই বা ততোধিক মানুষের কথা বলা।"
+        },
+        {
+          "word": "expressions",
+          "partOfSpeech": "noun",
+          "banglaMeaning": "বাক্যাংশ বা প্রকাশভঙ্গি",
+          "banglaPronunciation": "এক্সপ্রেশনস",
+          "contextNote": "দৈনন্দিন ব্যবহারের স্বাভাবিক শব্দগুচ্ছ।"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "multiple_choice",
+          "practiceMode": "listen_and_understand",
+          "prompt": "How much daily practice time does the mentor recommend?",
+          "options": [
+            "Two hours every midnight",
+            "Fifteen minutes every evening",
+            "Five hours only on Sundays",
+            "Ten minutes once a month"
+          ],
+          "correctAnswer": "Fifteen minutes every evening",
+          "explanationBangla": "দ্বিতীয় লাইনে মেন্টর বলেছেন প্রতিদিন সন্ধ্যায় মাত্র ১৫ মিনিট ('fifteen minutes every evening') দিয়ে শুরু করতে।"
+        },
+        {
+          "id": "q2",
+          "type": "true_false",
+          "practiceMode": "listen_and_understand",
+          "prompt": "True or False: The mentor advises starting with long two-hour news broadcasts.",
+          "options": ["True", "False"],
+          "correctAnswer": "False",
+          "explanationBangla": "মেন্টর প্রথমে ছোট সংলাপ বেছে নিতে বলেছেন যা দুবার শোনা যায়।"
+        },
+        {
+          "id": "q3",
+          "type": "fill_blank",
+          "practiceMode": "listen_and_fill_blank",
+          "audioText": "Write down three new expressions in your notebook afterward.",
+          "prompt": "Write down three new _____ in your notebook afterward.",
+          "correctAnswer": "expressions",
+          "acceptableAnswers": ["expressions", "phrases"],
+          "explanationBangla": "শূন্যস্থানে সঠিক শব্দটি হলো 'expressions'।"
+        },
+        {
+          "id": "q4",
+          "type": "meaning_identification",
+          "practiceMode": "listen_and_identify",
+          "audioText": "I feel overwhelmed after college classes.",
+          "prompt": "How is the student feeling in this sentence?",
+          "options": [
+            "Completely bored with nothing to do",
+            "Overloaded with too much work and mental pressure",
+            "Excited about summer travel",
+            "Hungry before breakfast"
+          ],
+          "correctAnswer": "Overloaded with too much work and mental pressure",
+          "explanationBangla": "'Overwhelmed' মানে অতিরিক্ত কাজ বা চাপের কারণে মানসিকভাবে ভারাক্রান্ত হওয়া।"
+        },
+        {
+          "id": "q5",
+          "type": "sentence_transcription",
+          "practiceMode": "listen_and_type",
+          "audioText": "Choose short dialogues you can replay twice.",
+          "prompt": "Type the mentor's advice sentence accurately.",
+          "correctAnswer": "Choose short dialogues you can replay twice.",
+          "acceptableAnswers": ["Choose short dialogues you can replay twice"],
+          "explanationBangla": "সঠিক বাক্যটি হলো: 'Choose short dialogues you can replay twice.'"
+        }
+      ],
+      "tags": ["study-habits", "mentor", "listening-tips", "elementary"]
+    }
+  ]
+}

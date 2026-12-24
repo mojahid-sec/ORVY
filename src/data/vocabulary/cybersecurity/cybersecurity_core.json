@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "datasetId": "orvy-cybersecurity-starter-v1",
+  "name": "Cybersecurity & Defense Core",
+  "version": "1.0.0",
+  "sourceName": "ORVY Starter Vocabulary Pack",
+  "sourceLicense": "CC0-1.0",
+  "exportedAt": "2026-12-05T00:00:00.000Z",
+  "words": [
+    {
+      "headword": "Encryption",
+      "pronunciation": "en-krip-shuhn",
+      "phoneticUk": "/ɪnˈkrɪp.ʃən/",
+      "phoneticUs": "/ɪnˈkrɪp.ʃən/",
+      "difficulty": "intermediate",
+      "cefrLevel": "B2",
+      "categorySlugs": ["cybersecurity", "networking", "database", "nouns"],
+      "tags": ["privacy", "cryptography"],
+      "verificationStatus": "needs_review",
+      "meanings": [
+        {
+          "partOfSpeech": "noun",
+          "definition": "The process of converting readable information into encoded text so only authorized parties can decode it.",
+          "banglaMeanings": ["গোপন সংকেতায়ন", "এনক্রিপশন", "তথ্য সুরক্ষিত করা"],
+          "synonyms": ["encoding", "ciphering"],
+          "antonyms": ["decryption"],
+          "register": "technical",
+          "verificationStatus": "needs_review",
+          "examples": [
+            {
+              "sentence": "End-to-end encryption protects private messages during transit.",
+              "banglaTranslation": "এন্ড-টু-এন্ড এনক্রিপশন আদান-প্রদানের সময় ব্যক্তিগত বার্তা সুরক্ষিত রাখে।"
+            }
+          ]
+        }
+      ],
+      "forms": [
+        { "form": "encrypt", "formType": "verb_form" },
+        { "form": "encrypted", "formType": "adjective_form" }
+      ]
+    },
+    {
+      "headword": "Vulnerability",
+      "pronunciation": "vuhl-nuh-ruh-bil-i-tee",
+      "phoneticUk": "/ˌvʌl.nər.əˈbɪl.ə.ti/",
+      "phoneticUs": "/ˌvʌl.nɚ.əˈbɪl.ə.t̬i/",
+      "difficulty": "upper_intermediate",
+      "cefrLevel": "C1",
+      "categorySlugs": ["cybersecurity", "software-engineering", "nouns"],
+      "tags": ["risk", "audit"],
+      "verificationStatus": "needs_review",
+      "meanings": [
+        {
+          "partOfSpeech": "noun",
+          "definition": "A weakness in a system, software, or process that can be exploited to compromise security.",
+          "banglaMeanings": ["দুর্বলতা", "নিরাপত্তা ত্রুটি"],
+          "synonyms": ["weakness", "flaw", "exposure"],
+          "antonyms": ["strength", "immunity"],
+          "register": "technical",
+          "verificationStatus": "needs_review",
+          "examples": [
+            {
+              "sentence": "Regular updates patch known security vulnerabilities promptly.",
+              "banglaTranslation": "নিয়মিত আপডেট জানা নিরাপত্তা ত্রুটিগুলো দ্রুত সমাধান করে।"
+            }
+          ]
+        }
+      ],
+      "forms": [
+        { "form": "vulnerabilities", "formType": "plural" },
+        { "form": "vulnerable", "formType": "adjective_form" }
+      ]
+    },
+    {
+      "headword": "Authenticate",
+      "pronunciation": "aw-then-ti-kayt",
+      "phoneticUk": "/ɔːˈθen.tɪ.keɪt/",
+      "phoneticUs": "/ɑːˈθen.t̬ɪ.keɪt/",
+      "difficulty": "intermediate",
+      "cefrLevel": "B2",
+      "categorySlugs": ["cybersecurity", "web-development", "verbs"],
+      "tags": ["identity", "security"],
+      "verificationStatus": "needs_review",
+      "meanings": [
+        {
+          "partOfSpeech": "verb",
+          "definition": "To prove or verify that a user, device, or document is genuine and authorized.",
+          "banglaMeanings": ["সত্যতা যাচাই করা", "পরিচয় নিশ্চিত করা"],
+          "synonyms": ["verify", "validate", "confirm"],
+          "antonyms": ["falsify"],
+          "register": "technical",
+          "verificationStatus": "needs_review",
+          "examples": [
+            {
+              "sentence": "Two-factor codes help authenticate user logins securely.",
+              "banglaTranslation": "টু-ফ্যাক্টর কোড ব্যবহারকারীর লগইন নিরাপদে যাচাই করতে সাহায্য করে।"
+            }
+          ]
+        }
+      ],
+      "forms": [
+        { "form": "authenticates", "formType": "third_person_singular" },
+        { "form": "authenticated", "formType": "past" },
+        { "form": "authenticated", "formType": "past_participle" },
+        { "form": "authenticating", "formType": "present_participle" },
+        { "form": "authentication", "formType": "noun_form" }
+      ]
+    },
+    {
+      "headword": "Firewall",
+      "pronunciation": "fyr-wawl",
+      "phoneticUk": "/ˈfaɪə.wɔːl/",
+      "phoneticUs": "/ˈfaɪr.wɑːl/",
+      "difficulty": "elementary",
+      "cefrLevel": "B1",
+      "categorySlugs": ["cybersecurity", "networking", "nouns"],
+      "tags": ["defense", "network"],
+      "verificationStatus": "needs_review",
+      "meanings": [
+        {
+          "partOfSpeech": "noun",
+          "definition": "A network security system that monitors and filters incoming and outgoing traffic based on predefined rules.",
+          "banglaMeanings": ["নিরাপত্তা প্রাচীর", "ফায়ারওয়াল", "অবৈধ সংযোগ প্রতিরোধ ব্যবস্থা"],
+          "synonyms": ["filter", "security barrier"],
+          "antonyms": [],
+          "register": "technical",
+          "verificationStatus": "needs_review",
+          "examples": [
+            {
+              "sentence": "The firewall blocked unauthorized connections to internal ports.",
+              "banglaTranslation": "ফায়ারওয়াল অভ্যন্তরীণ পোর্টে অননুমোদিত সংযোগগুলো আটকে দিয়েছে।"
+            }
+          ]
+        }
+      ],
+      "forms": [
+        { "form": "firewalls", "formType": "plural" }
+      ]
+    }
+  ]
+}

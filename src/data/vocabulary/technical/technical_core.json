@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "datasetId": "orvy-technical-starter-v1",
+  "name": "Technical English & Systems Core",
+  "version": "1.0.0",
+  "sourceName": "ORVY Starter Vocabulary Pack",
+  "sourceLicense": "CC0-1.0",
+  "exportedAt": "2026-12-05T00:00:00.000Z",
+  "words": [
+    {
+      "headword": "Latency",
+      "pronunciation": "lay-tuhn-see",
+      "phoneticUk": "/ˈleɪ.tən.si/",
+      "phoneticUs": "/ˈleɪ.tən.si/",
+      "difficulty": "intermediate",
+      "cefrLevel": "B2",
+      "categorySlugs": ["computer-fundamentals", "networking", "web-development", "nouns"],
+      "tags": ["performance", "systems"],
+      "verificationStatus": "needs_review",
+      "meanings": [
+        {
+          "partOfSpeech": "noun",
+          "definition": "The delay before a transfer of data begins following an instruction for its transfer.",
+          "banglaMeanings": ["বিলম্বকাল", "তথ্য আদান-প্রদানে বিলম্ব"],
+          "synonyms": ["delay", "lag", "response time"],
+          "antonyms": ["immediacy"],
+          "register": "technical",
+          "verificationStatus": "needs_review",
+          "examples": [
+            {
+              "sentence": "Caching static files locally helps reduce network latency.",
+              "banglaTranslation": "স্থানীয়ভাবে স্ট্যাটিক ফাইল সংরক্ষণ করলে নেটওয়ার্কের বিলম্ব কমে।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "headword": "Database",
+      "pronunciation": "day-tuh-bays",
+      "phoneticUk": "/ˈdeɪ.tə.beɪs/",
+      "phoneticUs": "/ˈdeɪ.t̬ə.beɪs/",
+      "difficulty": "elementary",
+      "cefrLevel": "B1",
+      "categorySlugs": ["database", "computer-fundamentals", "software-engineering", "nouns"],
+      "tags": ["storage", "schema"],
+      "verificationStatus": "needs_review",
+      "meanings": [
+        {
+          "partOfSpeech": "noun",
+          "definition": "A structured collection of data stored electronically in a computer system for fast retrieval and management.",
+          "banglaMeanings": ["তথ্যভাণ্ডার", "ডেটাবেস", "সংরক্ষিত তথ্যের সুশৃঙ্খল ভাণ্ডার"],
+          "synonyms": ["data store", "repository"],
+          "antonyms": [],
+          "register": "technical",
+          "verificationStatus": "needs_review",
+          "examples": [
+            {
+              "sentence": "Indexed columns make database searches much faster.",
+              "banglaTranslation": "ইনডেক্স করা কলামগুলো ডেটাবেসে অনুসন্ধান অনেক দ্রুত করে।"
+            }
+          ]
+        }
+      ],
+      "forms": [
+        { "form": "databases", "formType": "plural" }
+      ]
+    },
+    {
+      "headword": "Kernel",
+      "pronunciation": "kur-nuhl",
+      "phoneticUk": "/ˈkɜː.nəl/",
+      "phoneticUs": "/ˈkɝː.nəl/",
+      "difficulty": "upper_intermediate",
+      "cefrLevel": "C1",
+      "categorySlugs": ["operating-systems", "linux", "computer-fundamentals", "nouns"],
+      "tags": ["os", "architecture"],
+      "verificationStatus": "needs_review",
+      "meanings": [
+        {
+          "partOfSpeech": "noun",
+          "definition": "The core component of an operating system that manages hardware resources, memory, and system processes.",
+          "banglaMeanings": ["অপারেটিং সিস্টেমের মূল অংশ", "কার্নেল", "মূল কেন্দ্র"],
+          "contextNote": "Operating system core",
+          "synonyms": ["core", "nucleus"],
+          "antonyms": [],
+          "register": "technical",
+          "verificationStatus": "needs_review",
+          "examples": [
+            {
+              "sentence": "The operating system kernel controls access to memory and CPU time.",
+              "banglaTranslation": "অপারেটিং সিস্টেমের কার্নেল মেমোরি এবং সিপিইউ ব্যবহারের নিয়ন্ত্রণ করে।"
+            }
+          ]
+        }
+      ],
+      "forms": [
+        { "form": "kernels", "formType": "plural" }
+      ]
+    }
+  ]
+}

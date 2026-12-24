@@ -1,0 +1,24 @@
+{
+  "datasetId": "orvy-sentence-building-core-v1",
+  "name": "Sentence Building Master Registry",
+  "version": "1.0.0",
+  "domain": "sentence-building",
+  "description": "Structured Bangla-to-English sentence building dataset across 6 categories, 5 unlocked difficulty levels, 21 grammar topics, 27 technology/CS domains, plus paragraph and conversation building exercises.",
+  "recordCount": 1100,
+  "chunkFiles": [
+    "dailyLifePart1.ts",
+    "dailyLifePart2.ts",
+    "personalConversationPart1.ts",
+    "personalConversationPart2.ts",
+    "educationStudentPart1.ts",
+    "educationStudentPart2.ts",
+    "grammarBasedPart1.ts",
+    "grammarBasedPart2.ts",
+    "practicalSituationsPart1.ts",
+    "practicalSituationsPart2.ts",
+    "technologyCsPart1.ts",
+    "technologyCsPart2.ts",
+    "paragraphsAndConversations.ts"
+  ],
+  "createdAt": "2026-12-06T00:00:00.000Z"
+}

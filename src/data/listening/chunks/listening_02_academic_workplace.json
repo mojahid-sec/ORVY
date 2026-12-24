@@ -1,0 +1,522 @@
+{
+  "schemaVersion": 1,
+  "datasetId": "orvy-listening-chunk-02",
+  "name": "ORVY Listening Core — Academic, Workplace, Science & Sentence Dictation",
+  "version": "1.0.0",
+  "exportedAt": "2026-12-05T00:00:00.000Z",
+  "exercises": [
+    {
+      "id": "listen-academic-01",
+      "title": "Understanding Thesis Statements in Academic Essays",
+      "banglaTitle": "একাডেমিক প্রবন্ধে থিসিস স্টেটমেন্ট বোঝা",
+      "categorySlug": "academic-english",
+      "difficulty": "intermediate",
+      "cefrLevel": "B1",
+      "primaryMode": "listen_and_understand",
+      "recommendedRate": 0.9,
+      "estimatedMinutes": 4,
+      "summaryEnglish": "A short academic talk explaining how a clear thesis guides paragraphs and evidence.",
+      "summaryBangla": "একটি স্পষ্ট থিসিস স্টেটমেন্ট কীভাবে একাডেমিক প্রবন্ধের অনুচ্ছেদ ও যুক্তিকে পথ দেখায়।",
+      "scriptLines": [
+        {
+          "id": "l1",
+          "speaker": "Lecturer",
+          "english": "Every persuasive academic essay depends on a focused central claim known as a thesis statement.",
+          "bangla": "প্রতিটি যুক্তিনির্ভর একাডেমিক প্রবন্ধ একটি সুনির্দিষ্ট মূল দাবির ওপর নির্ভর করে, যাকে থিসিস স্টেটমেন্ট বলা হয়।"
+        },
+        {
+          "id": "l2",
+          "speaker": "Lecturer",
+          "english": "Unlike a simple topic title, a strong thesis takes a clear position and hints at the supporting reasons.",
+          "bangla": "সাধারণ শিরোনামের মতো নয়, একটি শক্তিশালী থিসিস স্পষ্ট অবস্থান নেয় এবং সহায়ক কারণগুলোর ইঙ্গিত দেয়।"
+        },
+        {
+          "id": "l3",
+          "speaker": "Lecturer",
+          "english": "Place this sentence near the end of your introduction so readers immediately know what your evidence will prove.",
+          "bangla": "ভূমিকার শেষের দিকে এই বাক্যটি রাখুন, যাতে পাঠক শুরুতেই বুঝতে পারেন আপনার প্রমাণগুলো কী প্রতিষ্ঠা করবে।"
+        },
+        {
+          "id": "l4",
+          "speaker": "Lecturer",
+          "english": "Whenever a draft paragraph drifts away from that central claim, either revise the paragraph or refine the thesis.",
+          "bangla": "কোনো খসড়া অনুচ্ছেদ যদি সেই মূল দাবি থেকে সরে যায়, তবে অনুচ্ছেদটি সংশোধন করুন অথবা থিসিসটি আরও স্পষ্ট করুন।"
+        }
+      ],
+      "importantVocabulary": [
+        {
+          "word": "persuasive",
+          "partOfSpeech": "adjective",
+          "banglaMeaning": "যুক্তিপূর্ণ বা প্রভাবশালী",
+          "banglaPronunciation": "পারসুয়েসিভ",
+          "contextNote": "যুক্তি দিয়ে পাঠককে বোঝাতে সক্ষম।"
+        },
+        {
+          "word": "claim",
+          "partOfSpeech": "noun",
+          "banglaMeaning": "মূল বক্তব্য বা দাবি",
+          "banglaPronunciation": "ক্লেইম",
+          "contextNote": "যে বক্তব্য প্রমাণের মাধ্যমে প্রতিষ্ঠা করা হয়।"
+        },
+        {
+          "word": "evidence",
+          "partOfSpeech": "noun",
+          "banglaMeaning": "প্রমাণ বা তথ্যসূত্র",
+          "banglaPronunciation": "এভিডেন্স",
+          "contextNote": "যুক্তিকে সমর্থনকারী তথ্য।"
+        },
+        {
+          "word": "revise",
+          "partOfSpeech": "verb",
+          "banglaMeaning": "সংশোধন বা পরিমার্জন করা",
+          "banglaPronunciation": "রিভাইজ",
+          "contextNote": "খসড়া লেখা আরও উন্নত করতে বদলানো।"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "multiple_choice",
+          "practiceMode": "listen_and_understand",
+          "prompt": "Where does the lecturer recommend placing the thesis statement?",
+          "options": [
+            "Only in the final footnote",
+            "Near the end of the introduction",
+            "Inside the bibliography page",
+            "Before the essay title"
+          ],
+          "correctAnswer": "Near the end of the introduction",
+          "explanationBangla": "তৃতীয় লাইনে বক্তা বলেছেন ভূমিকার শেষের দিকে ('near the end of your introduction') এই বাক্যটি রাখতে।"
+        },
+        {
+          "id": "q2",
+          "type": "true_false",
+          "practiceMode": "listen_and_understand",
+          "prompt": "True or False: A thesis statement is identical to a short topic title.",
+          "options": ["True", "False"],
+          "correctAnswer": "False",
+          "explanationBangla": "বক্তা বলেছেন থিসিস সাধারণ শিরোনামের মতো নয়—এটি স্পষ্ট অবস্থান ও কারণ প্রকাশ করে।"
+        },
+        {
+          "id": "q3",
+          "type": "fill_blank",
+          "practiceMode": "listen_and_fill_blank",
+          "audioText": "Place this sentence near the end of your introduction so readers immediately know what your evidence will prove.",
+          "prompt": "Readers immediately know what your _____ will prove.",
+          "correctAnswer": "evidence",
+          "acceptableAnswers": ["evidence", "arguments"],
+          "explanationBangla": "বাক্যটিতে 'evidence' (প্রমাণ) শব্দটি ব্যবহার করা হয়েছে।"
+        },
+        {
+          "id": "q4",
+          "type": "meaning_identification",
+          "practiceMode": "listen_and_identify",
+          "audioText": "a draft paragraph drifts away from that central claim",
+          "prompt": "What does 'drifts away from' mean in this academic context?",
+          "options": [
+            "Moves off-topic and no longer supports the main argument",
+            "Uses larger font sizes on paper",
+            "Quotes three books in one sentence",
+            "Finishes too quickly"
+          ],
+          "correctAnswer": "Moves off-topic and no longer supports the main argument",
+          "explanationBangla": "'Drifts away from' অর্থ মূল বক্তব্য থেকে দূরে সরে গিয়ে অপ্রাসঙ্গিক হয়ে পড়া।"
+        },
+        {
+          "id": "q5",
+          "type": "sentence_transcription",
+          "practiceMode": "listen_and_type",
+          "audioText": "A strong thesis takes a clear position.",
+          "prompt": "Listen and type this academic summary sentence.",
+          "correctAnswer": "A strong thesis takes a clear position.",
+          "acceptableAnswers": ["A strong thesis takes a clear position"],
+          "explanationBangla": "সঠিক বাক্যটি হলো: 'A strong thesis takes a clear position.'"
+        }
+      ],
+      "tags": ["academic", "writing", "essay", "intermediate"]
+    },
+    {
+      "id": "listen-workplace-01",
+      "title": "Handling a Polite Project Deadline Extension Call",
+      "banglaTitle": "কাজের সময়সীমা বাড়ানোর ভদ্র পেশাদার আলাপ",
+      "categorySlug": "workplace-english",
+      "difficulty": "intermediate",
+      "cefrLevel": "B1",
+      "primaryMode": "listen_and_choose",
+      "recommendedRate": 0.9,
+      "estimatedMinutes": 4,
+      "summaryEnglish": "Professional communication between a project lead and a teammate requesting one extra day for quality testing.",
+      "summaryBangla": "মানসম্মত পরীক্ষার জন্য একদিন বাড়তি সময় চাওয়া ও পেশাদারভাবে তা সামলানোর কর্মক্ষেত্রের সংলাপ।",
+      "scriptLines": [
+        {
+          "id": "l1",
+          "speaker": "Developer",
+          "english": "Hi Farhana, thanks for taking a quick call. I finished building the client invoice report this morning.",
+          "bangla": "হাই ফারহানা, সংক্ষিপ্ত কলে সময় দেওয়ার জন্য ধন্যবাদ। আমি আজ সকালে ক্লায়েন্ট ইনভয়েস রিপোর্ট তৈরি শেষ করেছি।"
+        },
+        {
+          "id": "l2",
+          "speaker": "Manager",
+          "english": "That is great news, Imran. Are we ready to deliver it before five o'clock today?",
+          "bangla": "দারুণ খবর, ইমরান। আজ বিকেল পাঁচটার আগেই কি এটি পাঠানোর জন্য প্রস্তুত?"
+        },
+        {
+          "id": "l3",
+          "speaker": "Developer",
+          "english": "Almost, but I spotted two currency rounding edge cases during testing. Could we push delivery to tomorrow noon so I can verify every calculation?",
+          "bangla": "প্রায় শেষ, তবে পরীক্ষার সময় মুদ্রা রাউন্ডিংয়ে দুটি বিশেষ সমস্যা দেখেছি। সব হিসাব যাচাই করতে আমরা কি আগামীকাল দুপুর পর্যন্ত সময় বাড়াতে পারি?"
+        },
+        {
+          "id": "l4",
+          "speaker": "Manager",
+          "english": "Catching rounding bugs early saves far more time later. Please send a short written update to the client, and target twelve o'clock tomorrow.",
+          "bangla": "শুরুতেই রাউন্ডিং বাগ ধরা পড়লে পরে অনেক সময় বাঁচে। অনুগ্রহ করে ক্লায়েন্টকে একটি সংক্ষিপ্ত লিখিত আপডেট পাঠিয়ে দিন এবং আগামীকাল দুপুর বারোটার লক্ষ্য রাখুন।"
+        }
+      ],
+      "importantVocabulary": [
+        {
+          "word": "deliver",
+          "partOfSpeech": "verb",
+          "banglaMeaning": "হস্তান্তর বা পৌঁছে দেওয়া",
+          "banglaPronunciation": "ডেলিভার",
+          "contextNote": "নির্ধারিত কাজ ক্লায়েন্ট বা টিমের হাতে তুলে দেওয়া।"
+        },
+        {
+          "word": "currency",
+          "partOfSpeech": "noun",
+          "banglaMeaning": "মুদ্রা বা অর্থের একক",
+          "banglaPronunciation": "কারেন্সি",
+          "contextNote": "টাকা, ডলার ইত্যাদির হিসাব।"
+        },
+        {
+          "word": "verify",
+          "partOfSpeech": "verb",
+          "banglaMeaning": "নিখুঁতভাবে যাচাই করা",
+          "banglaPronunciation": "ভেরিফাই",
+          "contextNote": "সঠিকতা পরীক্ষা করে নিশ্চিত হওয়া।"
+        },
+        {
+          "word": "target",
+          "partOfSpeech": "verb",
+          "banglaMeaning": "লক্ষ্য নির্ধারণ করা",
+          "banglaPronunciation": "টার্গেট",
+          "contextNote": "কোনো নির্দিষ্ট সময়কে লক্ষ্য হিসেবে ঠিক করা।"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "multiple_choice",
+          "practiceMode": "listen_and_choose",
+          "audioText": "Almost, but I spotted two currency rounding edge cases during testing. Could we push delivery to tomorrow noon so I can verify every calculation?",
+          "prompt": "Why does Imran ask to move the delivery time to tomorrow noon?",
+          "options": [
+            "He has not started writing the report yet",
+            "He found currency rounding issues and wants time to verify calculations",
+            "His office internet stopped working",
+            "He wants to cancel the client project"
+          ],
+          "correctAnswer": "He found currency rounding issues and wants time to verify calculations",
+          "explanationBangla": "ইমরান মুদ্রা রাউন্ডিংয়ে দুটি সমস্যা পেয়েছেন এবং সব হিসাব যাচাই করার জন্য আগামীকাল দুপুর পর্যন্ত সময় চেয়েছেন।"
+        },
+        {
+          "id": "q2",
+          "type": "true_false",
+          "practiceMode": "listen_and_understand",
+          "prompt": "True or False: Farhana refuses the extra time and insists on shipping the buggy report today.",
+          "options": ["True", "False"],
+          "correctAnswer": "False",
+          "explanationBangla": "ফারহানা বরং বলেছেন শুরুতেই বাগ ধরা ভালো, এবং আগামীকাল দুপুর ১২টার লক্ষ্য ঠিক করে দিয়েছেন।"
+        },
+        {
+          "id": "q3",
+          "type": "fill_blank",
+          "practiceMode": "listen_and_fill_blank",
+          "audioText": "Please send a short written update to the client, and target twelve o'clock tomorrow.",
+          "prompt": "Please send a short _____ update to the client, and target twelve o'clock tomorrow.",
+          "correctAnswer": "written",
+          "acceptableAnswers": ["written"],
+          "explanationBangla": "বাক্যে 'written update' (লিখিত আপডেট) পাঠাতে বলা হয়েছে।"
+        },
+        {
+          "id": "q4",
+          "type": "short_answer",
+          "practiceMode": "listen_and_understand",
+          "prompt": "What new deadline time does Farhana approve for tomorrow?",
+          "correctAnswer": "Twelve o'clock tomorrow",
+          "acceptableAnswers": ["twelve o'clock", "twelve", "12 o'clock", "noon", "12:00", "twelve o'clock tomorrow"],
+          "keywords": ["twelve", "12", "noon"],
+          "explanationBangla": "ফারহানা আগামীকাল দুপুর বারোটা ('twelve o'clock tomorrow') সময় অনুমোদন করেছেন।"
+        },
+        {
+          "id": "q5",
+          "type": "sentence_transcription",
+          "practiceMode": "listen_and_type",
+          "audioText": "Catching rounding bugs early saves far more time later.",
+          "prompt": "Listen to the manager's comment and type the exact sentence.",
+          "correctAnswer": "Catching rounding bugs early saves far more time later.",
+          "acceptableAnswers": ["Catching rounding bugs early saves far more time later"],
+          "explanationBangla": "সঠিক বাক্য: 'Catching rounding bugs early saves far more time later.'"
+        }
+      ],
+      "tags": ["workplace", "deadlines", "teamwork", "intermediate"]
+    },
+    {
+      "id": "listen-tech-sci-01",
+      "title": "How Weather Satellites Track Monsoon Storms",
+      "banglaTitle": "আবহাওয়া উপগ্রহ কীভাবে মৌসুমি ঝড় পর্যবেক্ষণ করে",
+      "categorySlug": "technology-and-science",
+      "difficulty": "intermediate",
+      "cefrLevel": "B2",
+      "primaryMode": "listen_and_understand",
+      "recommendedRate": 0.9,
+      "estimatedMinutes": 4,
+      "summaryEnglish": "An accessible explanation of how orbital sensors measure cloud temperature and storm paths over oceans.",
+      "summaryBangla": "মহাসাগরের ওপর মেঘের তাপমাত্রা ও ঘূর্ণিঝড়ের গতিপথ শনাক্তে আবহাওয়া স্যাটেলাইটের ভূমিকা।",
+      "scriptLines": [
+        {
+          "id": "l1",
+          "speaker": "Narrator",
+          "english": "Before a cyclone reaches coastal communities, weather satellites orbiting high above the Bay of Bengal collect continuous data.",
+          "bangla": "একটি ঘূর্ণিঝড় উপকূলীয় জনপদে পৌঁছানোর আগেই বঙ্গোপসাগরের বহু ওপরে প্রদক্ষিণরত আবহাওয়া স্যাটেলাইটগুলো নিরবচ্ছিন্ন তথ্য সংগ্রহ করে।"
+        },
+        {
+          "id": "l2",
+          "speaker": "Narrator",
+          "english": "Unlike ordinary cameras that only capture visible sunlight, infrared sensors measure cloud-top temperatures even during pitch-dark nights.",
+          "bangla": "কেবল দৃশ্যমান সূর্যালোক ধারণকারী সাধারণ ক্যামেরার মতো নয়, ইনফ্রারেড সেন্সর ঘোর অন্ধকার রাতেও মেঘের চূড়ার তাপমাত্রা মাপতে পারে।"
+        },
+        {
+          "id": "l3",
+          "speaker": "Narrator",
+          "english": "Colder cloud tops usually indicate taller storm towers carrying heavier rainfall and stronger updrafts.",
+          "bangla": "মেঘের চূড়া যত শীতল হয়, তা সাধারণত তত উঁচু ঝড়ো স্তম্ভ নির্দেশ করে যেখানে ভারী বৃষ্টিপাত ও প্রবল ঊর্ধ্বমুখী বায়ুপ্রবাহ থাকে।"
+        },
+        {
+          "id": "l4",
+          "speaker": "Narrator",
+          "english": "Meteorologists combine satellite measurements with ocean buoy readings to issue timely storm warnings that protect thousands of families.",
+          "bangla": "আবহাওয়াবিদরা উপগ্রহের পরিমাপের সাথে সমুদ্র বয়ার তথ্য মিলিয়ে সময়মতো সতর্কবার্তা জারি করেন, যা হাজার হাজার পরিবারকে রক্ষা করে।"
+        }
+      ],
+      "importantVocabulary": [
+        {
+          "word": "continuous",
+          "partOfSpeech": "adjective",
+          "banglaMeaning": "নিরবচ্ছিন্ন বা একটানা",
+          "banglaPronunciation": "কনটিনিউয়াস",
+          "contextNote": "বিরতিহীনভাবে চলমান তথ্য সংগ্রহ।"
+        },
+        {
+          "word": "infrared",
+          "partOfSpeech": "adjective",
+          "banglaMeaning": "অবলোহিত বা তাপ-সংবেদী",
+          "banglaPronunciation": "ইনফ্রারেড",
+          "contextNote": "আলো না থাকলেও তাপমাত্রা শনাক্তকারী রশ্মি।"
+        },
+        {
+          "word": "indicate",
+          "partOfSpeech": "verb",
+          "banglaMeaning": "নির্দেশ করা বা বোঝানো",
+          "banglaPronunciation": "ইন্ডিকেট",
+          "contextNote": "কোনো লক্ষণ দেখে আসন্ন অবস্থা বোঝা।"
+        },
+        {
+          "word": "timely",
+          "partOfSpeech": "adjective",
+          "banglaMeaning": "সময়োপযোগী",
+          "banglaPronunciation": "টাইমলি",
+          "contextNote": "দুর্যোগের আগে যথাসময়ে প্রদত্ত।"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "multiple_choice",
+          "practiceMode": "listen_and_understand",
+          "prompt": "Why are infrared sensors especially valuable at night?",
+          "options": [
+            "They generate artificial sunlight for ships",
+            "They measure cloud-top temperatures even in complete darkness",
+            "They stop rain clouds from forming",
+            "They work only under ocean water"
+          ],
+          "correctAnswer": "They measure cloud-top temperatures even in complete darkness",
+          "explanationBangla": "দ্বিতীয় লাইনে বলা হয়েছে ইনফ্রারেড সেন্সর ঘোর অন্ধকার রাতেও মেঘের চূড়ার তাপমাত্রা মাপতে পারে।"
+        },
+        {
+          "id": "q2",
+          "type": "true_false",
+          "practiceMode": "listen_and_understand",
+          "prompt": "True or False: Colder cloud tops usually mean weaker storms with little rain.",
+          "options": ["True", "False"],
+          "correctAnswer": "False",
+          "explanationBangla": "তৃতীয় লাইনে বলা হয়েছে শীতল মেঘের চূড়া সাধারণত উঁচু ঝড়, ভারী বৃষ্টিপাত ও শক্তিশালী বায়ুপ্রবাহ নির্দেশ করে।"
+        },
+        {
+          "id": "q3",
+          "type": "fill_blank",
+          "practiceMode": "listen_and_fill_blank",
+          "audioText": "Meteorologists combine satellite measurements with ocean buoy readings to issue timely storm warnings.",
+          "prompt": "Meteorologists combine satellite measurements with ocean buoy readings to issue _____ storm warnings.",
+          "correctAnswer": "timely",
+          "acceptableAnswers": ["timely", "early"],
+          "explanationBangla": "বাক্যটিতে সঠিক বিশেষণ হলো 'timely' (সময়মতো/সময়োপযোগী)।"
+        },
+        {
+          "id": "q4",
+          "type": "meaning_identification",
+          "practiceMode": "listen_and_identify",
+          "audioText": "pitch-dark nights",
+          "prompt": "What does 'pitch-dark' describe?",
+          "options": [
+            "Completely black with almost no visible light",
+            "Bright noon sunshine",
+            "A loud thunderclap",
+            "Light afternoon drizzle"
+          ],
+          "correctAnswer": "Completely black with almost no visible light",
+          "explanationBangla": "'Pitch-dark' অর্থ সম্পূর্ণ অন্ধকার বা নিকষ কালো রাত।"
+        },
+        {
+          "id": "q5",
+          "type": "sentence_transcription",
+          "practiceMode": "listen_and_type",
+          "audioText": "Weather satellites collect continuous data.",
+          "prompt": "Type the short scientific statement you hear.",
+          "correctAnswer": "Weather satellites collect continuous data.",
+          "acceptableAnswers": ["Weather satellites collect continuous data"],
+          "explanationBangla": "সঠিক বাক্য: 'Weather satellites collect continuous data.'"
+        }
+      ],
+      "tags": ["science", "satellites", "weather", "intermediate"]
+    },
+    {
+      "id": "listen-everyday-dictation-02",
+      "title": "Clear Phone Confirmation Sentences for Daily Tasks",
+      "banglaTitle": "দৈনন্দিন কাজের জন্য স্পষ্ট ফোন নিশ্চিতকরণ বাক্য",
+      "categorySlug": "everyday-english",
+      "difficulty": "intermediate",
+      "cefrLevel": "B1",
+      "primaryMode": "listen_and_type",
+      "recommendedRate": 0.9,
+      "estimatedMinutes": 4,
+      "summaryEnglish": "Dictation-focused spoken sentences for confirming appointments, deliveries, and payment receipts.",
+      "summaryBangla": "সাক্ষাৎ, ডেলিভারি ও পেমেন্ট নিশ্চিতকরণের বাক্য শুনে নির্ভুলভাবে লেখার অনুশীলন।",
+      "scriptLines": [
+        {
+          "id": "l1",
+          "speaker": "Speaker",
+          "english": "Please confirm your delivery address before four o'clock this afternoon.",
+          "bangla": "অনুগ্রহ করে আজ বিকেল চারটার আগে আপনার ডেলিভারির ঠিকানা নিশ্চিত করুন।"
+        },
+        {
+          "id": "l2",
+          "speaker": "Speaker",
+          "english": "Our technician will arrive between ten and eleven tomorrow morning.",
+          "bangla": "আমাদের কারিগর আগামীকাল সকাল দশটা থেকে এগারোটার মধ্যে পৌঁছাবেন।"
+        },
+        {
+          "id": "l3",
+          "speaker": "Speaker",
+          "english": "Keep the printed receipt until your warranty registration is approved.",
+          "bangla": "আপনার ওয়ারেন্টি নিবন্ধন অনুমোদিত না হওয়া পর্যন্ত প্রিন্ট করা রসিদটি সংরক্ষণ করুন।"
+        },
+        {
+          "id": "l4",
+          "speaker": "Speaker",
+          "english": "Let us know immediately if any package arrives damaged.",
+          "bangla": "কোনো প্যাকেট ক্ষতিগ্রস্ত অবস্থায় পৌঁছালে সাথে সাথে আমাদের জানান।"
+        }
+      ],
+      "importantVocabulary": [
+        {
+          "word": "confirm",
+          "partOfSpeech": "verb",
+          "banglaMeaning": "নিশ্চিত করা",
+          "banglaPronunciation": "কনফার্ম",
+          "contextNote": "কোনো তথ্য চূড়ান্তভাবে যাচাই করা।"
+        },
+        {
+          "word": "receipt",
+          "partOfSpeech": "noun",
+          "banglaMeaning": "রসিদ বা প্রমাণপত্র",
+          "banglaPronunciation": "রিসিট",
+          "contextNote": "টাকা পরিশোধের পর পাওয়া কাগজ (এখানে 'p' উচ্চারিত হয় না)।"
+        },
+        {
+          "word": "approved",
+          "partOfSpeech": "verb",
+          "banglaMeaning": "অনুমোদিত হওয়া",
+          "banglaPronunciation": "অ্যাপ্রুভড",
+          "contextNote": "আনুষ্ঠানিক সম্মতি পাওয়া।"
+        },
+        {
+          "word": "immediately",
+          "partOfSpeech": "adverb",
+          "banglaMeaning": "তাৎক্ষণিকভাবে বা দেরি না করে",
+          "banglaPronunciation": "ইমিডিয়েটলি",
+          "contextNote": "সঙ্গে সঙ্গে ব্যবস্থা নেওয়া।"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "sentence_transcription",
+          "practiceMode": "listen_and_type",
+          "audioText": "Please confirm your delivery address before four o'clock this afternoon.",
+          "prompt": "Listen carefully and type the complete sentence.",
+          "correctAnswer": "Please confirm your delivery address before four o'clock this afternoon.",
+          "acceptableAnswers": ["Please confirm your delivery address before four o'clock this afternoon"],
+          "explanationBangla": "সঠিক বানান ও বাক্য: 'Please confirm your delivery address before four o'clock this afternoon.'"
+        },
+        {
+          "id": "q2",
+          "type": "sentence_transcription",
+          "practiceMode": "listen_and_type",
+          "audioText": "Our technician will arrive between ten and eleven tomorrow morning.",
+          "prompt": "Listen and transcribe the second sentence.",
+          "correctAnswer": "Our technician will arrive between ten and eleven tomorrow morning.",
+          "acceptableAnswers": ["Our technician will arrive between ten and eleven tomorrow morning"],
+          "explanationBangla": "'Technician' বানানটি লক্ষ্য করুন: t-e-c-h-n-i-c-i-a-n।"
+        },
+        {
+          "id": "q3",
+          "type": "fill_blank",
+          "practiceMode": "listen_and_fill_blank",
+          "audioText": "Keep the printed receipt until your warranty registration is approved.",
+          "prompt": "Keep the printed _____ until your warranty registration is approved.",
+          "correctAnswer": "receipt",
+          "acceptableAnswers": ["receipt"],
+          "explanationBangla": "'Receipt' শব্দের বানানে 'p' অক্ষরটি নীরব থাকে, কিন্তু লেখার সময় r-e-c-e-i-p-t লিখতে হয়।"
+        },
+        {
+          "id": "q4",
+          "type": "sentence_transcription",
+          "practiceMode": "listen_and_type",
+          "audioText": "Let us know immediately if any package arrives damaged.",
+          "prompt": "Type the final warning sentence you hear.",
+          "correctAnswer": "Let us know immediately if any package arrives damaged.",
+          "acceptableAnswers": ["Let us know immediately if any package arrives damaged"],
+          "explanationBangla": "সঠিক বাক্য: 'Let us know immediately if any package arrives damaged.'"
+        },
+        {
+          "id": "q5",
+          "type": "meaning_identification",
+          "practiceMode": "listen_and_identify",
+          "audioText": "between ten and eleven tomorrow morning",
+          "prompt": "When should you expect the technician to visit?",
+          "options": [
+            "At midnight tonight",
+            "Inside the 10:00 AM to 11:00 AM window tomorrow",
+            "After ten days",
+            "On Saturday evening"
+          ],
+          "correctAnswer": "Inside the 10:00 AM to 11:00 AM window tomorrow",
+          "explanationBangla": "'Between ten and eleven tomorrow morning' মানে আগামীকাল সকাল ১০টা থেকে ১১টার ভেতরে।"
+        }
+      ],
+      "tags": ["dictation", "spelling", "appointments", "intermediate"]
+    }
+  ]
+}

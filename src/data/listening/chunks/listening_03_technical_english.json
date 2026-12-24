@@ -1,0 +1,1315 @@
+{
+  "schemaVersion": 1,
+  "datasetId": "orvy-listening-chunk-03",
+  "name": "ORVY Listening Core — Technical English (CS, Programming, Networking, Linux & Security)",
+  "version": "1.0.0",
+  "exportedAt": "2026-12-05T00:00:00.000Z",
+  "exercises": [
+    {
+      "id": "listen-tech-cs-fundamentals-01",
+      "title": "Computer Fundamentals: How CPU, RAM, and Storage Work Together",
+      "banglaTitle": "কম্পিউটার ফান্ডামেন্টালস: সিপিইউ, র‍্যাম ও স্টোরেজ কীভাবে একসাথে কাজ করে",
+      "categorySlug": "computer-science",
+      "difficulty": "intermediate",
+      "cefrLevel": "B1",
+      "primaryMode": "listen_and_understand",
+      "recommendedRate": 0.9,
+      "estimatedMinutes": 4,
+      "technicalTopic": "Computer fundamentals",
+      "summaryEnglish": "Understanding the distinct roles of processor, volatile memory, and permanent storage when opening an application.",
+      "summaryBangla": "একটি অ্যাপ খোলার সময় প্রসেসর, র‍্যাম (অস্থায়ী মেমোরি) ও স্থায়ী স্টোরেজের আলাদা ভূমিকা।",
+      "scriptLines": [
+        {
+          "id": "l1",
+          "speaker": "Instructor",
+          "english": "When you open an application on your laptop, three core hardware components coordinate within milliseconds.",
+          "bangla": "আপনি যখন ল্যাপটপে একটি অ্যাপ্লিকেশন খোলেন, তখন মিলিসেকেন্ডের মধ্যেই তিনটি মূল হার্ডওয়্যার অংশ সমন্বয় করে কাজ করে।"
+        },
+        {
+          "id": "l2",
+          "speaker": "Instructor",
+          "english": "First, permanent storage such as an SSD holds your files and installed programs even when the power is turned off.",
+          "bangla": "প্রথমে এসএসডি-এর মতো স্থায়ী স্টোরেজ বিদ্যুৎ বন্ধ থাকলেও আপনার ফাইল ও ইনস্টল করা প্রোগ্রাম সংরক্ষণ করে রাখে।"
+        },
+        {
+          "id": "l3",
+          "speaker": "Instructor",
+          "english": "Next, the system copies active program instructions into RAM, because RAM delivers data to the processor far faster than a disk drive.",
+          "bangla": "এরপর সিস্টেম সক্রিয় প্রোগ্রামের নির্দেশগুলো র‍্যামে কপি করে, কারণ ডিস্ক ড্রাইভের তুলনায় র‍্যাম অনেক দ্রুত প্রসেসরে ডেটা পৌঁছে দেয়।"
+        },
+        {
+          "id": "l4",
+          "speaker": "Instructor",
+          "english": "Finally, the CPU fetches each instruction from RAM, performs calculations, and updates your screen.",
+          "bangla": "সবশেষে সিপিইউ র‍্যাম থেকে প্রতিটি নির্দেশ সংগ্রহ করে, হিসাব-নিকাশ সম্পন্ন করে এবং পর্দার দৃশ্য হালনাগাদ করে।"
+        }
+      ],
+      "importantVocabulary": [
+        {
+          "word": "permanent",
+          "partOfSpeech": "adjective",
+          "banglaMeaning": "স্থায়ী",
+          "banglaPronunciation": "পার্মানেন্ট",
+          "contextNote": "বিদ্যুৎ চলে গেলেও যে তথ্য মুছে যায় না।"
+        },
+        {
+          "word": "instructions",
+          "partOfSpeech": "noun",
+          "banglaMeaning": "নির্দেশনাবলি",
+          "banglaPronunciation": "ইনস্ট্রাকশনস",
+          "contextNote": "প্রোগ্রাম চালানোর জন্য সিপিইউ-এর প্রয়োজনীয় ধাপ।"
+        },
+        {
+          "word": "processor",
+          "partOfSpeech": "noun",
+          "banglaMeaning": "প্রসেসর বা প্রক্রিয়াকরণ চিপ",
+          "banglaPronunciation": "প্রসেসর",
+          "contextNote": "কম্পিউটারের মূল গণনা ও নিয়ন্ত্রণ অংশ (CPU)।"
+        },
+        {
+          "word": "fetches",
+          "partOfSpeech": "verb",
+          "banglaMeaning": "নিয়ে আসে বা সংগ্রহ করে",
+          "banglaPronunciation": "ফেচেস",
+          "contextNote": "মেমোরি থেকে পরবর্তী নির্দেশ পড়া।"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "multiple_choice",
+          "practiceMode": "listen_and_understand",
+          "prompt": "Why does the computer copy active program instructions into RAM before running them?",
+          "options": [
+            "Because SSDs erase files every minute",
+            "Because RAM supplies data to the CPU much faster than storage drives",
+            "Because RAM keeps files saved without electricity",
+            "Because the CPU cannot read numbers"
+          ],
+          "correctAnswer": "Because RAM supplies data to the CPU much faster than storage drives",
+          "explanationBangla": "তৃতীয় লাইনে বলা হয়েছে ডিস্ক ড্রাইভের চেয়ে র‍্যাম অনেক দ্রুত প্রসেসরে ডেটা সরবরাহ করে।"
+        },
+        {
+          "id": "q2",
+          "type": "true_false",
+          "practiceMode": "listen_and_understand",
+          "prompt": "True or False: An SSD loses all installed programs as soon as you switch off the laptop.",
+          "options": ["True", "False"],
+          "correctAnswer": "False",
+          "explanationBangla": "দ্বিতীয় লাইনে বলা হয়েছে এসএসডি স্থায়ী স্টোরেজ—বিদ্যুৎ বন্ধ থাকলেও ফাইল ও প্রোগ্রাম ধরে রাখে।"
+        },
+        {
+          "id": "q3",
+          "type": "fill_blank",
+          "practiceMode": "listen_and_fill_blank",
+          "audioText": "The CPU fetches each instruction from RAM, performs calculations, and updates your screen.",
+          "prompt": "The CPU _____ each instruction from RAM, performs calculations, and updates your screen.",
+          "correctAnswer": "fetches",
+          "acceptableAnswers": ["fetches", "reads"],
+          "explanationBangla": "বাক্যে সঠিক ক্রিয়াপদ হলো 'fetches' (সংগ্রহ করে নিয়ে আসে)।"
+        },
+        {
+          "id": "q4",
+          "type": "sentence_transcription",
+          "practiceMode": "listen_and_type",
+          "audioText": "Permanent storage holds your files even when the power is off.",
+          "prompt": "Type the hardware summary sentence you hear.",
+          "correctAnswer": "Permanent storage holds your files even when the power is off.",
+          "acceptableAnswers": ["Permanent storage holds your files even when the power is off"],
+          "explanationBangla": "সঠিক বাক্য: 'Permanent storage holds your files even when the power is off.'"
+        },
+        {
+          "id": "q5",
+          "type": "meaning_identification",
+          "practiceMode": "listen_and_identify",
+          "audioText": "within milliseconds",
+          "prompt": "What does 'within milliseconds' tell us about this coordination?",
+          "options": [
+            "It finishes in tiny fractions of a second",
+            "It takes several hours",
+            "It requires manual cables",
+            "It happens once a week"
+          ],
+          "correctAnswer": "It finishes in tiny fractions of a second",
+          "explanationBangla": "এক সেকেন্ডের এক হাজার ভাগের এক ভাগকে মিলিসেকেন্ড বলে—অর্থাৎ কাজটি চোখের পলকে ঘটে।"
+        }
+      ],
+      "tags": ["computer-fundamentals", "cpu", "ram", "ssd", "intermediate"]
+    },
+    {
+      "id": "listen-tech-os-01",
+      "title": "Operating Systems and Process Scheduling Basics",
+      "banglaTitle": "অপারেটিং সিস্টেম ও প্রসেস শিডিউলিংয়ের মূল ধারণা",
+      "categorySlug": "computer-science",
+      "difficulty": "intermediate",
+      "cefrLevel": "B2",
+      "primaryMode": "listen_and_understand",
+      "recommendedRate": 0.9,
+      "estimatedMinutes": 4,
+      "technicalTopic": "Operating Systems",
+      "summaryEnglish": "How an operating system shares CPU cores, isolates memory, and manages multitasking smoothly.",
+      "summaryBangla": "অপারেটিং সিস্টেম কীভাবে প্রসেসরের সময় ভাগ করে, মেমোরি আলাদা রাখে এবং একসাথে অনেক কাজ চালায়।",
+      "scriptLines": [
+        {
+          "id": "l1",
+          "speaker": "Speaker",
+          "english": "An operating system acts as the trusted manager between your hardware and every running program.",
+          "bangla": "একটি অপারেটিং সিস্টেম আপনার হার্ডওয়্যার ও চলমান প্রতিটি প্রোগ্রামের মাঝে বিশ্বস্ত ব্যবস্থাপক হিসেবে কাজ করে।"
+        },
+        {
+          "id": "l2",
+          "speaker": "Speaker",
+          "english": "Even when fifty background tasks appear open at once, the kernel scheduler gives each process tiny rapid slices of CPU time.",
+          "bangla": "একসাথে পঞ্চাশটি ব্যাকগ্রাউন্ড কাজ চালু থাকলেও কার্নেল শিডিউলার প্রতিটি প্রসেসকে সিপিইউ সময়ের ক্ষুদ্র দ্রুত অংশ বরাদ্দ দেয়।"
+        },
+        {
+          "id": "l3",
+          "speaker": "Speaker",
+          "english": "At the same time, virtual memory isolation prevents one crashed browser tab from overwriting another program's private data.",
+          "bangla": "একই সময়ে ভার্চুয়াল মেমোরি বিচ্ছিন্নকরণ একটি ক্র্যাশ হওয়া ব্রাউজার ট্যাবকে অন্য প্রোগ্রামের ব্যক্তিগত ডেটা নষ্ট করা থেকে আটকে দেয়।"
+        },
+        {
+          "id": "l4",
+          "speaker": "Speaker",
+          "english": "Through device drivers and system calls, applications access keyboards, networks, and files safely without controlling hardware pins directly.",
+          "bangla": "ডিভাইস ড্রাইভার ও সিস্টেম কলের মাধ্যমে অ্যাপ্লিকেশনগুলো সরাসরি হার্ডওয়্যার স্পর্শ না করেই নিরাপদে কীবোর্ড, নেটওয়ার্ক ও ফাইল ব্যবহার করে।"
+        }
+      ],
+      "importantVocabulary": [
+        {
+          "word": "kernel",
+          "partOfSpeech": "noun",
+          "banglaMeaning": "অপারেটিং সিস্টেমের মূল কেন্দ্র",
+          "banglaPronunciation": "কার্নেল",
+          "contextNote": "হার্ডওয়্যার ও প্রসেস পরিচালনাকারী প্রধান অংশ।"
+        },
+        {
+          "word": "isolation",
+          "partOfSpeech": "noun",
+          "banglaMeaning": "পৃথকীকরণ বা সুরক্ষিত বিচ্ছিন্নতা",
+          "banglaPronunciation": "আইসোলেশন",
+          "contextNote": "একটি প্রোগ্রামের মেমোরিকে অন্য প্রোগ্রাম থেকে আলাদা রাখা।"
+        },
+        {
+          "word": "crashed",
+          "partOfSpeech": "adjective",
+          "banglaMeaning": "হঠাৎ অচল বা বন্ধ হয়ে যাওয়া",
+          "banglaPronunciation": "ক্র্যাশড",
+          "contextNote": "ত্রুটির কারণে প্রোগ্রাম থেমে যাওয়া।"
+        },
+        {
+          "word": "directly",
+          "partOfSpeech": "adverb",
+          "banglaMeaning": "সরাসরি",
+          "banglaPronunciation": "ডাইরেক্টলি",
+          "contextNote": "মধ্যস্থতাকারী ছাড়া।"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "multiple_choice",
+          "practiceMode": "listen_and_understand",
+          "prompt": "What does virtual memory isolation prevent?",
+          "options": [
+            "A crashed app overwriting another program's memory",
+            "Users saving files to folders",
+            "Keyboards typing lowercase letters",
+            "Websites using encryption"
+          ],
+          "correctAnswer": "A crashed app overwriting another program's memory",
+          "explanationBangla": "তৃতীয় লাইনে বলা হয়েছে ভার্চুয়াল মেমোরি আইসোলেশন একটি ক্র্যাশ হওয়া প্রোগ্রামকে অন্য প্রোগ্রামের ডেটা নষ্ট করতে দেয় না।"
+        },
+        {
+          "id": "q2",
+          "type": "fill_blank",
+          "practiceMode": "listen_and_fill_blank",
+          "audioText": "The kernel scheduler gives each process tiny rapid slices of CPU time.",
+          "prompt": "The kernel _____ gives each process tiny rapid slices of CPU time.",
+          "correctAnswer": "scheduler",
+          "acceptableAnswers": ["scheduler"],
+          "explanationBangla": "কোন প্রসেস কখন সিপিইউ পাবে তা ঠিক করে 'scheduler'।"
+        },
+        {
+          "id": "q3",
+          "type": "true_false",
+          "practiceMode": "listen_and_understand",
+          "prompt": "True or False: Everyday apps communicate safely with hardware through device drivers and system calls.",
+          "options": ["True", "False"],
+          "correctAnswer": "True",
+          "explanationBangla": "চতুর্থ লাইনে ঠিক এটিই বলা হয়েছে যে অ্যাপগুলো ডিভাইস ড্রাইভার ও সিস্টেম কলের মাধ্যমে নিরাপদে হার্ডওয়্যার ব্যবহার করে।"
+        },
+        {
+          "id": "q4",
+          "type": "sentence_transcription",
+          "practiceMode": "listen_and_type",
+          "audioText": "An operating system manages hardware and running programs.",
+          "prompt": "Listen and write the sentence clearly.",
+          "correctAnswer": "An operating system manages hardware and running programs.",
+          "acceptableAnswers": ["An operating system manages hardware and running programs"],
+          "explanationBangla": "সঠিক বাক্য: 'An operating system manages hardware and running programs.'"
+        },
+        {
+          "id": "q5",
+          "type": "meaning_identification",
+          "practiceMode": "listen_and_identify",
+          "audioText": "system calls",
+          "prompt": "In operating systems, what are 'system calls'?",
+          "options": [
+            "Controlled requests programs make to the OS kernel for hardware or file services",
+            "Telephone reminders on a smart watch",
+            "Broken monitor pixels",
+            "Deleted browser cookies"
+          ],
+          "correctAnswer": "Controlled requests programs make to the OS kernel for hardware or file services",
+          "explanationBangla": "'System calls' হলো অপারেটিং সিস্টেম কার্নেলের কাছে ফাইল, নেটওয়ার্ক বা হার্ডওয়্যার সেবার জন্য প্রোগ্রামের অনুমোদিত অনুরোধ।"
+        }
+      ],
+      "tags": ["operating-systems", "kernel", "memory", "intermediate"]
+    },
+    {
+      "id": "listen-tech-databases-01",
+      "title": "Relational Databases, Primary Keys, and Indexing",
+      "banglaTitle": "রিলেশনাল ডেটাবেজ, প্রাইমারি কী এবং ইনডেক্সিং",
+      "categorySlug": "computer-science",
+      "difficulty": "advanced",
+      "cefrLevel": "B2",
+      "primaryMode": "listen_and_understand",
+      "recommendedRate": 0.95,
+      "estimatedMinutes": 5,
+      "technicalTopic": "Databases",
+      "summaryEnglish": "How structured tables avoid duplicate data with keys and accelerate queries through B-tree indexes.",
+      "summaryBangla": "ডেটাবেজ টেবিলগুলো কীভাবে প্রাইমারি কী দিয়ে পুনরাবৃত্তি রোধ করে এবং ইনডেক্সের মাধ্যমে দ্রুত অনুসন্ধান করে।",
+      "scriptLines": [
+        {
+          "id": "l1",
+          "speaker": "Lecturer",
+          "english": "Relational databases organize information into structured tables where each row represents a distinct entity and each column holds one attribute.",
+          "bangla": "রিলেশনাল ডেটাবেজ তথ্যকে সুগঠিত টেবিলে সাজায়, যেখানে প্রতিটি সারি একটি স্বতন্ত্র উপাদান এবং প্রতিটি কলাম একটি বৈশিষ্ট্য ধারণ করে।"
+        },
+        {
+          "id": "l2",
+          "speaker": "Lecturer",
+          "english": "Every table relies on a primary key to identify each record uniquely without ambiguity.",
+          "bangla": "প্রতিটি টেবিল কোনো বিভ্রান্তি ছাড়াই প্রতিটি রেকর্ডকে অনন্যভাবে শনাক্ত করতে একটি প্রাইমারি কী-এর ওপর নির্ভর করে।"
+        },
+        {
+          "id": "l3",
+          "speaker": "Lecturer",
+          "english": "Foreign keys link related tables together—such as connecting student orders to a customer profile—while preventing duplicate copies of names and addresses.",
+          "bangla": "ফরেইন কী সম্পর্কিত টেবিলগুলোকে যুক্ত করে—যেমন অর্ডারের সাথে গ্রাহকের প্রোফাইল যুক্ত করা—এবং নাম ও ঠিকানার অপ্রয়োজনীয় কপি হওয়া আটকায়।"
+        },
+        {
+          "id": "l4",
+          "speaker": "Lecturer",
+          "english": "When a table reaches millions of rows, adding an index works like a textbook's back index, letting queries locate rows without scanning the whole table.",
+          "bangla": "একটি টেবিলে যখন লক্ষ লক্ষ সারি জমে, তখন ইনডেক্স যোগ করা বইয়ের পেছনের সূচিপত্রের মতো কাজ করে, ফলে পুরো টেবিল না ঘেঁটেই দ্রুত সারি খুঁজে পাওয়া যায়।"
+        }
+      ],
+      "importantVocabulary": [
+        {
+          "word": "distinct",
+          "partOfSpeech": "adjective",
+          "banglaMeaning": "স্বতন্ত্র বা পৃথক",
+          "banglaPronunciation": "ডিসটিংক্ট",
+          "contextNote": "অন্যান্য রেকর্ড থেকে স্পষ্টভাবে আলাদা।"
+        },
+        {
+          "word": "ambiguity",
+          "partOfSpeech": "noun",
+          "banglaMeaning": "অস্পষ্টতা বা দ্ব্যর্থতা",
+          "banglaPronunciation": "অ্যাম্বিগিউইটি",
+          "contextNote": "একাধিক অর্থ বা পরিচয়ের বিভ্রান্তি।"
+        },
+        {
+          "word": "related",
+          "partOfSpeech": "adjective",
+          "banglaMeaning": "সম্পর্কযুক্ত",
+          "banglaPronunciation": "রিলেটেড",
+          "contextNote": "একে অপরের সাথে সংযুক্ত।"
+        },
+        {
+          "word": "locate",
+          "partOfSpeech": "verb",
+          "banglaMeaning": "সঠিক অবস্থান খুঁজে বের করা",
+          "banglaPronunciation": "লোকেইট",
+          "contextNote": "ডেটাবেজে নির্দিষ্ট সারি খুঁজে পাওয়া।"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "multiple_choice",
+          "practiceMode": "listen_and_understand",
+          "prompt": "What is the main benefit of adding a database index to a large table?",
+          "options": [
+            "It deletes old rows automatically",
+            "It speeds up queries without scanning every row in the table",
+            "It converts tables into image files",
+            "It removes all primary keys"
+          ],
+          "correctAnswer": "It speeds up queries without scanning every row in the table",
+          "explanationBangla": "চতুর্থ লাইনে বলা হয়েছে বইয়ের সূচিপত্রের মতো ইনডেক্স পুরো টেবিল স্ক্যান না করেই দ্রুত সারি খুঁজে পেতে সাহায্য করে।"
+        },
+        {
+          "id": "q2",
+          "type": "fill_blank",
+          "practiceMode": "listen_and_fill_blank",
+          "audioText": "Every table relies on a primary key to identify each record uniquely without ambiguity.",
+          "prompt": "Every table relies on a _____ key to identify each record uniquely without ambiguity.",
+          "correctAnswer": "primary",
+          "acceptableAnswers": ["primary"],
+          "explanationBangla": "প্রতিটি রেকর্ড অনন্যভাবে চেনার জন্য 'primary key' ব্যবহৃত হয়।"
+        },
+        {
+          "id": "q3",
+          "type": "true_false",
+          "practiceMode": "listen_and_understand",
+          "prompt": "True or False: Foreign keys help avoid storing duplicate copies of customer names across every order row.",
+          "options": ["True", "False"],
+          "correctAnswer": "True",
+          "explanationBangla": "তৃতীয় লাইনে স্পষ্ট বলা হয়েছে ফরেইন কী সম্পর্কযুক্ত টেবিল যুক্ত করে এবং নাম ও ঠিকানার পুনরাবৃত্তি রোধ করে।"
+        },
+        {
+          "id": "q4",
+          "type": "meaning_identification",
+          "practiceMode": "listen_and_identify",
+          "audioText": "without ambiguity",
+          "prompt": "What does 'without ambiguity' mean when identifying a database record?",
+          "options": [
+            "Clearly pointing to exactly one record with zero confusion",
+            "Guessing which row looks closest",
+            "Sorting columns alphabetically only",
+            "Storing empty values everywhere"
+          ],
+          "correctAnswer": "Clearly pointing to exactly one record with zero confusion",
+          "explanationBangla": "'Without ambiguity' অর্থ কোনো সন্দেহ বা দ্বিধা ছাড়া সুনির্দিষ্ট একটি রেকর্ডকে বোঝানো।"
+        },
+        {
+          "id": "q5",
+          "type": "sentence_transcription",
+          "practiceMode": "listen_and_type",
+          "audioText": "Foreign keys link related tables together.",
+          "prompt": "Listen and write the sentence accurately.",
+          "correctAnswer": "Foreign keys link related tables together.",
+          "acceptableAnswers": ["Foreign keys link related tables together"],
+          "explanationBangla": "সঠিক বাক্য: 'Foreign keys link related tables together.'"
+        }
+      ],
+      "tags": ["databases", "sql", "indexing", "advanced"]
+    },
+    {
+      "id": "listen-tech-programming-concepts-01",
+      "title": "Core Programming Concepts: Variables, Loops, and Conditions",
+      "banglaTitle": "প্রোগ্রামিংয়ের মূল ধারণা: ভেরিয়েবল, লুপ ও শর্ত",
+      "categorySlug": "programming",
+      "difficulty": "elementary",
+      "cefrLevel": "A2",
+      "primaryMode": "listen_and_choose",
+      "recommendedRate": 0.85,
+      "estimatedMinutes": 4,
+      "technicalTopic": "Programming concepts",
+      "summaryEnglish": "A beginner-friendly audio explanation of the three building blocks behind nearly every computer program.",
+      "summaryBangla": "প্রায় সব কম্পিউটার প্রোগ্রামের পেছনের তিনটি মূল ভিত্তি—ভেরিয়েবল, কন্ডিশন ও লুপের সহজ ব্যাখ্যা।",
+      "scriptLines": [
+        {
+          "id": "l1",
+          "speaker": "Teacher",
+          "english": "Almost every software program is built from three simple building blocks: variables, conditions, and loops.",
+          "bangla": "প্রায় প্রতিটি সফটওয়্যার প্রোগ্রাম তিনটি সহজ উপাদান দিয়ে তৈরি হয়: ভেরিয়েবল, কন্ডিশন এবং লুপ।"
+        },
+        {
+          "id": "l2",
+          "speaker": "Teacher",
+          "english": "A variable works like a labeled box that stores a value such as a score or username while the program runs.",
+          "bangla": "ভেরিয়েবল একটি নামযুক্ত বাক্সের মতো কাজ করে, যা প্রোগ্রাম চলার সময় স্কোর বা ইউজারনেমের মতো মান ধরে রাখে।"
+        },
+        {
+          "id": "l3",
+          "speaker": "Teacher",
+          "english": "A conditional statement checks whether a rule is true, letting the app take one path for valid passwords and another for mistakes.",
+          "bangla": "কন্ডিশনাল স্টেটমেন্ট পরীক্ষা করে একটি শর্ত সত্য কি না—যেমন সঠিক পাসওয়ার্ডের জন্য এক পথ এবং ভুলের জন্য অন্য পথ বেছে নেয়।"
+        },
+        {
+          "id": "l4",
+          "speaker": "Teacher",
+          "english": "Finally, a loop repeats an action cleanly across lists of items so you do not have to copy the same line a hundred times.",
+          "bangla": "সবশেষে, লুপ একটি তালিকার সব উপাদানের ওপর একই কাজ পরিষ্কারভাবে পুনরাবৃত্তি করে, যাতে আপনাকে একই লাইন একশবার কপি করতে না হয়।"
+        }
+      ],
+      "importantVocabulary": [
+        {
+          "word": "labeled",
+          "partOfSpeech": "adjective",
+          "banglaMeaning": "নাম বা চিহ্ন দেওয়া",
+          "banglaPronunciation": "লেবেলড",
+          "contextNote": "সহজে চেনার জন্য নাম যুক্ত করা।"
+        },
+        {
+          "word": "valid",
+          "partOfSpeech": "adjective",
+          "banglaMeaning": "বৈধ বা সঠিক",
+          "banglaPronunciation": "ভ্যালিড",
+          "contextNote": "নিয়ম মেনে গ্রহণযোগ্য হওয়া।"
+        },
+        {
+          "word": "repeats",
+          "partOfSpeech": "verb",
+          "banglaMeaning": "পুনরাবৃত্তি করে",
+          "banglaPronunciation": "রিপিটস",
+          "contextNote": "একই কাজ বারবার সম্পন্ন করা।"
+        },
+        {
+          "word": "stores",
+          "partOfSpeech": "verb",
+          "banglaMeaning": "সংরক্ষণ করে রাখে",
+          "banglaPronunciation": "স্টোরস",
+          "contextNote": "মেমোরিতে মান জমা রাখা।"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "multiple_choice",
+          "practiceMode": "listen_and_choose",
+          "audioText": "A variable works like a labeled box that stores a value such as a score or username while the program runs.",
+          "prompt": "What does the teacher compare a variable to?",
+          "options": [
+            "A heavy metal lock",
+            "A labeled box that stores a value",
+            "A broken keyboard button",
+            "A printer cable"
+          ],
+          "correctAnswer": "A labeled box that stores a value",
+          "explanationBangla": "বাক্যে ভেরিয়েবলকে একটি নামযুক্ত বাক্সের ('a labeled box') সাথে তুলনা করা হয়েছে যা মান সংরক্ষণ করে।"
+        },
+        {
+          "id": "q2",
+          "type": "fill_blank",
+          "practiceMode": "listen_and_fill_blank",
+          "audioText": "A loop repeats an action cleanly across lists of items.",
+          "prompt": "A _____ repeats an action cleanly across lists of items.",
+          "correctAnswer": "loop",
+          "acceptableAnswers": ["loop"],
+          "explanationBangla": "তালিকার ওপর কাজ পুনরাবৃত্তি করার কাঠামোটি হলো 'loop'।"
+        },
+        {
+          "id": "q3",
+          "type": "true_false",
+          "practiceMode": "listen_and_understand",
+          "prompt": "True or False: Conditional statements allow programs to choose different paths based on whether a rule is true.",
+          "options": ["True", "False"],
+          "correctAnswer": "True",
+          "explanationBangla": "তৃতীয় লাইনে বলা হয়েছে শর্ত সত্য কি না তা যাচাই করে কন্ডিশনাল স্টেটমেন্ট ভিন্ন পথ বেছে নেয়।"
+        },
+        {
+          "id": "q4",
+          "type": "sentence_transcription",
+          "practiceMode": "listen_and_type",
+          "audioText": "A variable stores a score or username.",
+          "prompt": "Listen and write the sentence you hear.",
+          "correctAnswer": "A variable stores a score or username.",
+          "acceptableAnswers": ["A variable stores a score or username"],
+          "explanationBangla": "সঠিক বাক্য: 'A variable stores a score or username.'"
+        },
+        {
+          "id": "q5",
+          "type": "meaning_identification",
+          "practiceMode": "listen_and_identify",
+          "audioText": "building blocks",
+          "prompt": "What does 'building blocks' mean when describing variables, loops, and conditions?",
+          "options": [
+            "The fundamental basic parts used to construct larger programs",
+            "Wooden toys for children only",
+            "Errors that block a website from loading",
+            "Heavy bricks outside a school"
+          ],
+          "correctAnswer": "The fundamental basic parts used to construct larger programs",
+          "explanationBangla": "'Building blocks' অর্থ বড় কিছু তৈরির মৌলিক বা ভিত্তি উপাদান।"
+        }
+      ],
+      "tags": ["programming-concepts", "variables", "loops", "elementary"]
+    },
+    {
+      "id": "listen-tech-python-01",
+      "title": "Python Functions, Lists, and Readable Automation",
+      "banglaTitle": "পাইথন ফাংশন, লিস্ট ও সহজ অটোমেশন",
+      "categorySlug": "programming",
+      "difficulty": "intermediate",
+      "cefrLevel": "B1",
+      "primaryMode": "listen_and_fill_blank",
+      "recommendedRate": 0.9,
+      "estimatedMinutes": 4,
+      "technicalTopic": "Python",
+      "summaryEnglish": "Why Python's clean indentation, lists, and reusable functions make everyday scripting clear.",
+      "summaryBangla": "পাইথনের পরিচ্ছন্ন ইন্ডেন্টেশন, লিস্ট এবং পুনর্ব্যবহারযোগ্য ফাংশন কীভাবে দৈনন্দিন কাজ সহজ করে।",
+      "scriptLines": [
+        {
+          "id": "l1",
+          "speaker": "Developer",
+          "english": "Developers appreciate Python because its clean indentation reads almost like structured English.",
+          "bangla": "ডেভেলপাররা পাইথন পছন্দ করেন কারণ এর পরিচ্ছন্ন ইন্ডেন্টেশন প্রায় সুগঠিত ইংরেজির মতোই পড়া যায়।"
+        },
+        {
+          "id": "l2",
+          "speaker": "Developer",
+          "english": "Using a Python list, you can collect hundreds of filenames and iterate over them inside a short for-loop.",
+          "bangla": "একটি পাইথন লিস্ট ব্যবহার করে আপনি শত শত ফাইলের নাম সংগ্রহ করতে এবং ছোট একটি ফর-লুপে সেগুলোর ওপর কাজ চালাতে পারেন।"
+        },
+        {
+          "id": "l3",
+          "speaker": "Developer",
+          "english": "Grouping repeated steps into a function defined with the def keyword keeps scripts modular and easy to test.",
+          "bangla": "পুনরাবৃত্ত ধাপগুলোকে def কীওয়ার্ড দিয়ে তৈরি একটি ফাংশনে সাজালে স্ক্রিপ্টটি মডিউলার থাকে এবং পরীক্ষা করা সহজ হয়।"
+        },
+        {
+          "id": "l4",
+          "speaker": "Developer",
+          "english": "From renaming study folders to analyzing spreadsheet data, Python turns tedious manual tasks into dependable automation.",
+          "bangla": "পড়ার ফোল্ডারের নাম বদলানো থেকে স্প্রেডশিটের তথ্য বিশ্লেষণ পর্যন্ত—পাইথন বিরক্তিকর হাতের কাজকে নির্ভরযোগ্য অটোমেশনে রূপান্তর করে।"
+        }
+      ],
+      "importantVocabulary": [
+        {
+          "word": "indentation",
+          "partOfSpeech": "noun",
+          "banglaMeaning": "লাইনের শুরুতে ফাঁকা জায়গা রাখা",
+          "banglaPronunciation": "ইনডেন্টেশন",
+          "contextNote": "পাইথনে কোড ব্লক নির্ধারণের নিয়ম।"
+        },
+        {
+          "word": "iterate",
+          "partOfSpeech": "verb",
+          "banglaMeaning": "একের পর এক প্রতিটি উপাদানে যাওয়া",
+          "banglaPronunciation": "ইটারেইট",
+          "contextNote": "লিস্টের সব আইটেম লুপ করে দেখা।"
+        },
+        {
+          "word": "modular",
+          "partOfSpeech": "adjective",
+          "banglaMeaning": "অংশে অংশে বিভক্ত ও সুসংগঠিত",
+          "banglaPronunciation": "মডিউলার",
+          "contextNote": "সহজে পরিবর্তন ও পরীক্ষা করা যায় এমন কাঠামো।"
+        },
+        {
+          "word": "tedious",
+          "partOfSpeech": "adjective",
+          "banglaMeaning": "একঘেয়ে ও বিরক্তিকর",
+          "banglaPronunciation": "টিডিয়াস",
+          "contextNote": "সময়সাপেক্ষ ও পুনরাবৃত্তিমূলক কাজ।"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "fill_blank",
+          "practiceMode": "listen_and_fill_blank",
+          "audioText": "Grouping repeated steps into a function defined with the def keyword keeps scripts modular.",
+          "prompt": "Grouping repeated steps into a function defined with the _____ keyword keeps scripts modular.",
+          "correctAnswer": "def",
+          "acceptableAnswers": ["def"],
+          "explanationBangla": "পাইথনে ফাংশন তৈরি করতে 'def' কীওয়ার্ড ব্যবহৃত হয়।"
+        },
+        {
+          "id": "q2",
+          "type": "multiple_choice",
+          "practiceMode": "listen_and_choose",
+          "audioText": "Developers appreciate Python because its clean indentation reads almost like structured English.",
+          "prompt": "Why do developers appreciate Python's indentation?",
+          "options": [
+            "It makes code readable like structured English",
+            "It removes the need for monitors",
+            "It converts Python into binary images",
+            "It prevents loops from running"
+          ],
+          "correctAnswer": "It makes code readable like structured English",
+          "explanationBangla": "প্রথম লাইনে বলা হয়েছে পরিচ্ছন্ন ইন্ডেন্টেশনের কারণে পাইথন সুগঠিত ইংরেজির মতো পড়া যায়।"
+        },
+        {
+          "id": "q3",
+          "type": "meaning_identification",
+          "practiceMode": "listen_and_identify",
+          "audioText": "tedious manual tasks",
+          "prompt": "What are 'tedious manual tasks'?",
+          "options": [
+            "Boring, repetitive work done slowly by hand",
+            "Fun video games with fast animations",
+            "Automatic cloud backups",
+            "Instant keyboard shortcuts"
+          ],
+          "correctAnswer": "Boring, repetitive work done slowly by hand",
+          "explanationBangla": "'Tedious manual tasks' বলতে হাত দিয়ে করা একঘেয়ে ও সময়সাপেক্ষ কাজকে বোঝায়।"
+        },
+        {
+          "id": "q4",
+          "type": "sentence_transcription",
+          "practiceMode": "listen_and_type",
+          "audioText": "Python turns tedious manual tasks into dependable automation.",
+          "prompt": "Listen carefully and transcribe this sentence.",
+          "correctAnswer": "Python turns tedious manual tasks into dependable automation.",
+          "acceptableAnswers": ["Python turns tedious manual tasks into dependable automation"],
+          "explanationBangla": "সঠিক বাক্য: 'Python turns tedious manual tasks into dependable automation.'"
+        },
+        {
+          "id": "q5",
+          "type": "short_answer",
+          "practiceMode": "listen_and_understand",
+          "prompt": "Which Python data structure is used in paragraph 2 to collect hundreds of filenames?",
+          "correctAnswer": "A Python list",
+          "acceptableAnswers": ["list", "a list", "python list", "a python list"],
+          "keywords": ["list"],
+          "explanationBangla": "দ্বিতীয় লাইনে বলা হয়েছে পাইথন 'list' ব্যবহার করে শত শত ফাইলের নাম রাখা যায়।"
+        }
+      ],
+      "tags": ["python", "automation", "functions", "intermediate"]
+    },
+    {
+      "id": "listen-tech-oop-01",
+      "title": "Object-Oriented Programming: Classes, Encapsulation, and Reuse",
+      "banglaTitle": "অবজেক্ট-অরিয়েন্টেড প্রোগ্রামিং: ক্লাস, এনক্যাপসুলেশন ও পুনর্ব্যবহার",
+      "categorySlug": "programming",
+      "difficulty": "advanced",
+      "cefrLevel": "B2",
+      "primaryMode": "listen_and_understand",
+      "recommendedRate": 0.95,
+      "estimatedMinutes": 5,
+      "technicalTopic": "Object-Oriented Programming",
+      "summaryEnglish": "Explaining classes as blueprints, encapsulation for safe internal state, and clean reuse.",
+      "summaryBangla": "ব্লুপ্রিন্ট হিসেবে ক্লাস, নিরাপদ অভ্যন্তরীণ অবস্থার জন্য এনক্যাপসুলেশন এবং কোড পুনর্ব্যবহারের ধারণা।",
+      "scriptLines": [
+        {
+          "id": "l1",
+          "speaker": "Architect",
+          "english": "Object-oriented programming models real-world concepts by grouping related data and behavior together inside objects.",
+          "bangla": "অবজেক্ট-অরিয়েন্টেড প্রোগ্রামিং সম্পর্কিত ডেটা ও আচরণকে একত্রে অবজেক্টের ভেতরে সাজিয়ে বাস্তব জগতের ধারণার রূপ দেয়।"
+        },
+        {
+          "id": "l2",
+          "speaker": "Architect",
+          "english": "A class serves as a reusable blueprint, while each individual object created from it holds its own specific state.",
+          "bangla": "একটি ক্লাস পুনর্ব্যবহারযোগ্য নকশা বা ব্লুপ্রিন্ট হিসেবে কাজ করে, আর তা থেকে তৈরি প্রতিটি অবজেক্ট নিজের আলাদা অবস্থা ধারণ করে।"
+        },
+        {
+          "id": "l3",
+          "speaker": "Architect",
+          "english": "Through encapsulation, sensitive fields such as an account balance stay protected behind controlled methods instead of open external edits.",
+          "bangla": "এনক্যাপসুলেশনের মাধ্যমে অ্যাকাউন্ট ব্যালেন্সের মতো সংবেদনশীল তথ্য সরাসরি বাইরের পরিবর্তনের বদলে নিয়ন্ত্রিত মেথডের আড়ালে সুরক্ষিত থাকে।"
+        },
+        {
+          "id": "l4",
+          "speaker": "Architect",
+          "english": "Combined with clear interfaces and composition, OOP helps large engineering teams maintain complex codebases calmly.",
+          "bangla": "স্পষ্ট ইন্টারফেস ও কম্পোজিশনের সাথে মিলিত হয়ে ওওপি বড় ইঞ্জিনিয়ারিং দলগুলোকে জটিল কোডবেস শান্তভাবে রক্ষণাবেক্ষণ করতে সাহায্য করে।"
+        }
+      ],
+      "importantVocabulary": [
+        {
+          "word": "blueprint",
+          "partOfSpeech": "noun",
+          "banglaMeaning": "মূল নকশা বা খসড়া",
+          "banglaPronunciation": "ব্লুপ্রিন্ট",
+          "contextNote": "অবজেক্ট তৈরির প্রাথমিক কাঠামো।"
+        },
+        {
+          "word": "encapsulation",
+          "partOfSpeech": "noun",
+          "banglaMeaning": "তথ্য সুরক্ষিত ও আবদ্ধ রাখা",
+          "banglaPronunciation": "এনক্যাপসুলেশন",
+          "contextNote": "অভ্যন্তরীণ ডেটা সরাসরি পরিবর্তন থেকে রক্ষা করার নীতি।"
+        },
+        {
+          "word": "sensitive",
+          "partOfSpeech": "adjective",
+          "banglaMeaning": "সংবেদনশীল বা গুরুত্বপূর্ণ",
+          "banglaPronunciation": "সেন্সিটিভ",
+          "contextNote": "যার নিরাপত্তা নষ্ট হলে ক্ষতি হতে পারে।"
+        },
+        {
+          "word": "maintain",
+          "partOfSpeech": "verb",
+          "banglaMeaning": "রক্ষণাবেক্ষণ ও উন্নয়ন করা",
+          "banglaPronunciation": "মেইনটেইন",
+          "contextNote": "দীর্ঘমেয়াদে কোড সচল ও পরিচ্ছন্ন রাখা।"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "multiple_choice",
+          "practiceMode": "listen_and_understand",
+          "prompt": "How does encapsulation protect fields like an account balance?",
+          "options": [
+            "By publishing them to public chat rooms",
+            "By keeping them behind controlled methods rather than direct external modification",
+            "By deleting them when the app closes",
+            "By storing them as random colors"
+          ],
+          "correctAnswer": "By keeping them behind controlled methods rather than direct external modification",
+          "explanationBangla": "তৃতীয় লাইনে বলা হয়েছে এনক্যাপসুলেশন সংবেদনশীল ডেটাকে নিয়ন্ত্রিত মেথডের আড়ালে সুরক্ষিত রাখে।"
+        },
+        {
+          "id": "q2",
+          "type": "fill_blank",
+          "practiceMode": "listen_and_fill_blank",
+          "audioText": "A class serves as a reusable blueprint, while each individual object holds its own specific state.",
+          "prompt": "A class serves as a reusable _____, while each individual object holds its own specific state.",
+          "correctAnswer": "blueprint",
+          "acceptableAnswers": ["blueprint", "template"],
+          "explanationBangla": "বাক্যে ক্লাসকে পুনর্ব্যবহারযোগ্য 'blueprint' (মূল নকশা) বলা হয়েছে।"
+        },
+        {
+          "id": "q3",
+          "type": "true_false",
+          "practiceMode": "listen_and_understand",
+          "prompt": "True or False: Every object created from the same class must share identical runtime data values.",
+          "options": ["True", "False"],
+          "correctAnswer": "False",
+          "explanationBangla": "দ্বিতীয় লাইনে বলা হয়েছে প্রতিটি অবজেক্ট নিজের আলাদা অবস্থা ('its own specific state') ধারণ করে।"
+        },
+        {
+          "id": "q4",
+          "type": "sentence_transcription",
+          "practiceMode": "listen_and_type",
+          "audioText": "Objects group related data and behavior together.",
+          "prompt": "Transcribe the core OOP summary sentence.",
+          "correctAnswer": "Objects group related data and behavior together.",
+          "acceptableAnswers": ["Objects group related data and behavior together"],
+          "explanationBangla": "সঠিক বাক্য: 'Objects group related data and behavior together.'"
+        },
+        {
+          "id": "q5",
+          "type": "meaning_identification",
+          "practiceMode": "listen_and_identify",
+          "audioText": "encapsulation",
+          "prompt": "Which description best matches 'encapsulation'?",
+          "options": [
+            "Bundling data with controlled methods and hiding internal details",
+            "Installing an operating system twice",
+            "Translating text into another language",
+            "Increasing screen brightness"
+          ],
+          "correctAnswer": "Bundling data with controlled methods and hiding internal details",
+          "explanationBangla": "'Encapsulation' মানে ডেটা ও পদ্ধতিকে একত্রিত করে অভ্যন্তরীণ অংশ বাইরের সরাসরি হস্তক্ষেপ থেকে আড়াল করা।"
+        }
+      ],
+      "tags": ["oop", "classes", "encapsulation", "advanced"]
+    },
+    {
+      "id": "listen-tech-web-01",
+      "title": "HTML, CSS, and JavaScript Roles in Modern Web Apps",
+      "banglaTitle": "আধুনিক ওয়েব অ্যাপে HTML, CSS এবং JavaScript-এর ভূমিকা",
+      "categorySlug": "programming",
+      "difficulty": "intermediate",
+      "cefrLevel": "B1",
+      "primaryMode": "listen_and_identify",
+      "recommendedRate": 0.9,
+      "estimatedMinutes": 4,
+      "technicalTopic": "HTML, CSS and JavaScript",
+      "summaryEnglish": "How structure, visual styling, and interactive behavior divide cleanly across the three core web technologies.",
+      "summaryBangla": "ওয়েবপেজের কাঠামো, নকশা ও ইন্টারঅ্যাক্টিভিটি কীভাবে HTML, CSS ও JavaScript-এর মধ্যে ভাগ থাকে।",
+      "scriptLines": [
+        {
+          "id": "l1",
+          "speaker": "Mentor",
+          "english": "Every interactive web page relies on three complementary languages working together inside your browser.",
+          "bangla": "প্রতিটি ইন্টারঅ্যাক্টিভ ওয়েবপেজ আপনার ব্রাউজারের ভেতরে একসাথে কাজ করা তিনটি পরিপূরক ভাষার ওপর নির্ভর করে।"
+        },
+        {
+          "id": "l2",
+          "speaker": "Mentor",
+          "english": "HTML provides semantic structure—defining headings, buttons, forms, and accessible landmarks for screen readers.",
+          "bangla": "HTML শব্দগত কাঠামো তৈরি করে—যেমন শিরোনাম, বাটন, ফর্ম এবং স্ক্রিন রিডারের জন্য অ্যাক্সেসযোগ্য অংশ নির্ধারণ করে।"
+        },
+        {
+          "id": "l3",
+          "speaker": "Mentor",
+          "english": "CSS controls layout, typography, spacing, and responsive themes so pages remain readable on both phones and wide monitors.",
+          "bangla": "CSS লেআউট, টাইপোগ্রাফি, ফাঁকা স্থান ও রেসপন্সিভ থিম নিয়ন্ত্রণ করে যাতে ফোন ও বড় মনিটর উভয়েই লেখা সহজে পড়া যায়।"
+        },
+        {
+          "id": "l4",
+          "speaker": "Mentor",
+          "english": "JavaScript adds live behavior, handling button clicks, validating user inputs, and updating data without reloading the entire page.",
+          "bangla": "JavaScript সজীব আচরণ যোগ করে—বাটন ক্লিক সামলানো, ইউজারের ইনপুট যাচাই করা এবং পুরো পেজ রিলোড না করেই তথ্য আপডেট করা।"
+        }
+      ],
+      "importantVocabulary": [
+        {
+          "word": "complementary",
+          "partOfSpeech": "adjective",
+          "banglaMeaning": "পরিপূরক বা একে অন্যের সহায়ক",
+          "banglaPronunciation": "কমপ্লিমেন্টারি",
+          "contextNote": "মিলেমিশে একটি পূর্ণাঙ্গ কাজ সম্পন্ন করা।"
+        },
+        {
+          "word": "semantic",
+          "partOfSpeech": "adjective",
+          "banglaMeaning": "অর্থবহ বা সুনির্দিষ্ট ভূমিকা প্রকাশক",
+          "banglaPronunciation": "সিম্যান্টিক",
+          "contextNote": "ট্যাগের মাধ্যমে উপাদানের আসল অর্থ বোঝানো।"
+        },
+        {
+          "word": "responsive",
+          "partOfSpeech": "adjective",
+          "banglaMeaning": "যেকোনো পর্দার মাপ অনুযায়ী মানানসই",
+          "banglaPronunciation": "রেসপন্সিভ",
+          "contextNote": "মোবাইল ও ডেস্কটপ উভয় স্ক্রিনে সুন্দরভাবে সাজানো।"
+        },
+        {
+          "word": "validating",
+          "partOfSpeech": "verb",
+          "banglaMeaning": "সঠিকতা যাচাই করা",
+          "banglaPronunciation": "ভ্যালিডেটিং",
+          "contextNote": "ফর্ম জমা দেয়ার আগে ভুল পরীক্ষা করা।"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "meaning_identification",
+          "practiceMode": "listen_and_identify",
+          "audioText": "HTML provides semantic structure and accessible landmarks.",
+          "prompt": "Which technology is responsible for semantic page structure?",
+          "options": ["HTML", "CSS", "SQL", "Bash"],
+          "correctAnswer": "HTML",
+          "explanationBangla": "দ্বিতীয় লাইন অনুযায়ী HTML ওয়েবপেজের অর্থবহ কাঠামো ('semantic structure') তৈরি করে।"
+        },
+        {
+          "id": "q2",
+          "type": "multiple_choice",
+          "practiceMode": "listen_and_choose",
+          "audioText": "CSS controls layout, typography, spacing, and responsive themes.",
+          "prompt": "Which task belongs to CSS?",
+          "options": [
+            "Layout, typography, spacing, and responsive themes",
+            "Validating passwords inside a database server",
+            "Routing network packets across routers",
+            "Managing Linux file permissions"
+          ],
+          "correctAnswer": "Layout, typography, spacing, and responsive themes",
+          "explanationBangla": "তৃতীয় লাইনে বলা হয়েছে CSS লেআউট, টাইপোগ্রাফি, স্পেসিং ও রেসপন্সিভ থিম নিয়ন্ত্রণ করে।"
+        },
+        {
+          "id": "q3",
+          "type": "fill_blank",
+          "practiceMode": "listen_and_fill_blank",
+          "audioText": "JavaScript updates data without reloading the entire page.",
+          "prompt": "JavaScript updates data without _____ the entire page.",
+          "correctAnswer": "reloading",
+          "acceptableAnswers": ["reloading", "refreshing"],
+          "explanationBangla": "চতুর্থ লাইনে 'reloading' (পুনরায় লোড করা) ব্যবহৃত হয়েছে।"
+        },
+        {
+          "id": "q4",
+          "type": "sentence_transcription",
+          "practiceMode": "listen_and_type",
+          "audioText": "CSS controls layout and responsive themes.",
+          "prompt": "Listen and write the sentence accurately.",
+          "correctAnswer": "CSS controls layout and responsive themes.",
+          "acceptableAnswers": ["CSS controls layout and responsive themes"],
+          "explanationBangla": "সঠিক বাক্য: 'CSS controls layout and responsive themes.'"
+        },
+        {
+          "id": "q5",
+          "type": "true_false",
+          "practiceMode": "listen_and_understand",
+          "prompt": "True or False: Screen readers benefit when HTML uses semantic headings and landmarks.",
+          "options": ["True", "False"],
+          "correctAnswer": "True",
+          "explanationBangla": "দ্বিতীয় লাইনে বলা হয়েছে HTML স্ক্রিন রিডারের জন্য অ্যাক্সেসযোগ্য ল্যান্ডমার্ক নির্ধারণ করে।"
+        }
+      ],
+      "tags": ["html", "css", "javascript", "web-development", "intermediate"]
+    },
+    {
+      "id": "listen-tech-networking-ip-01",
+      "title": "How IP Addressing and Subnet Masks Route Packets",
+      "banglaTitle": "IP অ্যাড্রেসিং ও সাবনেট মাস্ক কীভাবে প্যাকেট রাউট করে",
+      "categorySlug": "networking",
+      "difficulty": "intermediate",
+      "cefrLevel": "B2",
+      "primaryMode": "listen_and_understand",
+      "recommendedRate": 0.9,
+      "estimatedMinutes": 5,
+      "technicalTopic": "Networking and IP Addressing",
+      "summaryEnglish": "Explaining IPv4 addresses, network vs host portions, subnet masks, and gateway routing.",
+      "summaryBangla": "IPv4 ঠিকানা, নেটওয়ার্ক ও হোস্ট অংশ, সাবনেট মাস্ক এবং গেটওয়ে রাউটিংয়ের সহজ ব্যাখ্যা।",
+      "scriptLines": [
+        {
+          "id": "l1",
+          "speaker": "Engineer",
+          "english": "Every device connected to an IP network receives a numerical IP address so routers know exactly where to deliver packets.",
+          "bangla": "একটি IP নেটওয়ার্কে যুক্ত প্রতিটি ডিভাইস একটি সংখ্যাভিত্তিক IP ঠিকানা পায়, যাতে রাউটার বুঝতে পারে ঠিক কোথায় ডেটা প্যাকেট পৌঁছাতে হবে।"
+        },
+        {
+          "id": "l2",
+          "speaker": "Engineer",
+          "english": "An IPv4 address contains thirty-two bits written as four dotted numbers, such as 192.168.1.25.",
+          "bangla": "একটি IPv4 ঠিকানায় বত্রিশটি বিট থাকে যা ডট দিয়ে আলাদা চারটি সংখ্যায় লেখা হয়, যেমন 192.168.1.25।"
+        },
+        {
+          "id": "l3",
+          "speaker": "Engineer",
+          "english": "A subnet mask divides that address into two parts: the network prefix and the individual host identifier.",
+          "bangla": "সাবনেট মাস্ক সেই ঠিকানাটিকে দুটি অংশে ভাগ করে: নেটওয়ার্ক প্রিফিক্স এবং নির্দিষ্ট ডিভাইস বা হোস্টের পরিচয়।"
+        },
+        {
+          "id": "l4",
+          "speaker": "Engineer",
+          "english": "When a destination shares your local network prefix, packets travel directly across the switch; otherwise, your computer forwards them to the default gateway router.",
+          "bangla": "গন্তব্যের ঠিকানায় যদি আপনার স্থানীয় নেটওয়ার্ক প্রিফিক্স মিলে যায়, তবে প্যাকেট সরাসরি সুইচ দিয়ে যায়; অন্যথায় কম্পিউটার সেগুলো ডিফল্ট গেটওয়ে রাউটারে পাঠিয়ে দেয়।"
+        }
+      ],
+      "importantVocabulary": [
+        {
+          "word": "numerical",
+          "partOfSpeech": "adjective",
+          "banglaMeaning": "সংখ্যাভিত্তিক",
+          "banglaPronunciation": "নিউমেরিক্যাল",
+          "contextNote": "অক্ষরের বদলে সংখ্যায় প্রকাশিত।"
+        },
+        {
+          "word": "divides",
+          "partOfSpeech": "verb",
+          "banglaMeaning": "বিভক্ত করে",
+          "banglaPronunciation": "ডিভাইডস",
+          "contextNote": "দুই বা ততোধিক অংশে ভাগ করা।"
+        },
+        {
+          "word": "destination",
+          "partOfSpeech": "noun",
+          "banglaMeaning": "গন্তব্যস্থান",
+          "banglaPronunciation": "ডেস্টিনেশন",
+          "contextNote": "যেখানে ডেটা প্যাকেট পৌঁছাবে।"
+        },
+        {
+          "word": "forwards",
+          "partOfSpeech": "verb",
+          "banglaMeaning": "সামনে বা পরবর্তী স্থানে পাঠিয়ে দেয়",
+          "banglaPronunciation": "ফরওয়ার্ডস",
+          "contextNote": "রাউটারের দিকে প্যাকেট প্রেরণ করা।"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "multiple_choice",
+          "practiceMode": "listen_and_understand",
+          "prompt": "What does a subnet mask separate an IP address into?",
+          "options": [
+            "Username and password",
+            "The network prefix and the host identifier",
+            "Monitor width and height",
+            "HTML tags and CSS styles"
+          ],
+          "correctAnswer": "The network prefix and the host identifier",
+          "explanationBangla": "তৃতীয় লাইনে বলা হয়েছে সাবনেট মাস্ক ঠিকানাকে নেটওয়ার্ক প্রিফিক্স ও হোস্ট আইডেন্টিফায়ারে ভাগ করে।"
+        },
+        {
+          "id": "q2",
+          "type": "short_answer",
+          "practiceMode": "listen_and_understand",
+          "prompt": "How many bits are inside a standard IPv4 address?",
+          "correctAnswer": "Thirty-two bits",
+          "acceptableAnswers": ["32", "32 bits", "thirty-two", "thirty two", "thirty-two bits"],
+          "keywords": ["32", "thirty"],
+          "explanationBangla": "দ্বিতীয় লাইনে বলা হয়েছে IPv4 ঠিকানায় ৩২ বিট ('thirty-two bits') থাকে।"
+        },
+        {
+          "id": "q3",
+          "type": "fill_blank",
+          "practiceMode": "listen_and_fill_blank",
+          "audioText": "Otherwise, your computer forwards them to the default gateway router.",
+          "prompt": "Otherwise, your computer forwards them to the default _____ router.",
+          "correctAnswer": "gateway",
+          "acceptableAnswers": ["gateway"],
+          "explanationBangla": "ভিন্ন নেটওয়ার্কে ডেটা পাঠাতে 'default gateway' রাউটার ব্যবহৃত হয়।"
+        },
+        {
+          "id": "q4",
+          "type": "true_false",
+          "practiceMode": "listen_and_understand",
+          "prompt": "True or False: Local devices on the same network prefix require sending packets to an external internet router first.",
+          "options": ["True", "False"],
+          "correctAnswer": "False",
+          "explanationBangla": "চতুর্থ লাইনে বলা হয়েছে একই নেটওয়ার্ক প্রিফিক্স হলে প্যাকেট সরাসরি সুইচ দিয়েই চলে যায়।"
+        },
+        {
+          "id": "q5",
+          "type": "sentence_transcription",
+          "practiceMode": "listen_and_type",
+          "audioText": "Routers know where to deliver network packets.",
+          "prompt": "Listen and type the sentence clearly.",
+          "correctAnswer": "Routers know where to deliver network packets.",
+          "acceptableAnswers": ["Routers know where to deliver network packets"],
+          "explanationBangla": "সঠিক বাক্য: 'Routers know where to deliver network packets.'"
+        }
+      ],
+      "tags": ["networking", "ip-addressing", "subnet", "intermediate"]
+    },
+    {
+      "id": "listen-tech-linux-01",
+      "title": "Essential Linux Shell Navigation and Pipe Workflows",
+      "banglaTitle": "লিনাক্স শেল নেভিগেশন ও পাইপ কাজের পদ্ধতি",
+      "categorySlug": "linux",
+      "difficulty": "intermediate",
+      "cefrLevel": "B1",
+      "primaryMode": "listen_and_choose",
+      "recommendedRate": 0.9,
+      "estimatedMinutes": 4,
+      "technicalTopic": "Linux",
+      "summaryEnglish": "How small single-purpose Linux command-line tools connect through pipes to inspect logs rapidly.",
+      "summaryBangla": "ছোট ছোট লিনাক্স কমান্ড কীভাবে পাইপ (|) চিহ্নের মাধ্যমে যুক্ত হয়ে দ্রুত লগ ফাইল বিশ্লেষণ করে।",
+      "scriptLines": [
+        {
+          "id": "l1",
+          "speaker": "SysAdmin",
+          "english": "Working comfortably in the Linux terminal starts with knowing where you are using pwd and listing files with ls.",
+          "bangla": "লিনাক্স টার্মিনালে স্বাচ্ছন্দ্যে কাজ শুরু হয় pwd দিয়ে নিজের অবস্থান জানা এবং ls দিয়ে ফাইল তালিকা দেখার মাধ্যমে।"
+        },
+        {
+          "id": "l2",
+          "speaker": "SysAdmin",
+          "english": "Instead of building giant monolithic tools, Linux encourages small utilities that each perform one focused task extremely well.",
+          "bangla": "বিশাল একক টুল তৈরির বদলে লিনাক্স ছোট ছোট ইউটিলিটি ব্যবহারে উৎসাহিত করে, যেগুলোর প্রতিটি একটি নির্দিষ্ট কাজ খুব দক্ষতার সাথে করে।"
+        },
+        {
+          "id": "l3",
+          "speaker": "SysAdmin",
+          "english": "Using the vertical pipe symbol, you send the text output of one command directly into the input of the next command.",
+          "bangla": "উল্লম্ব পাইপ চিহ্ন (|) ব্যবহার করে আপনি একটি কমান্ডের টেক্সট আউটপুট সরাসরি পরের কমান্ডের ইনপুটে পাঠাতে পারেন।"
+        },
+        {
+          "id": "l4",
+          "speaker": "SysAdmin",
+          "english": "For example, piping cat into grep lets you filter thousands of server log lines for a single error message within one second.",
+          "bangla": "উদাহরণস্বরূপ, cat থেকে grep-এ পাইপ করলে আপনি এক সেকেন্ডের মধ্যেই হাজার হাজার সার্ভার লগ লাইন থেকে একটি নির্দিষ্ট ত্রুটির বার্তা খুঁজে নিতে পারেন।"
+        }
+      ],
+      "importantVocabulary": [
+        {
+          "word": "utilities",
+          "partOfSpeech": "noun",
+          "banglaMeaning": "ছোট কার্যকরী প্রোগ্রাম বা টুল",
+          "banglaPronunciation": "ইউটিলিটিজ",
+          "contextNote": "নির্দিষ্ট কাজ করার জন্য তৈরি কমান্ডলাইন টুল।"
+        },
+        {
+          "word": "vertical",
+          "partOfSpeech": "adjective",
+          "banglaMeaning": "উল্লম্ব বা খাড়া",
+          "banglaPronunciation": "ভার্টিকেল",
+          "contextNote": "'|' চিহ্নটির আকৃতি নির্দেশ করে।"
+        },
+        {
+          "word": "filter",
+          "partOfSpeech": "verb",
+          "banglaMeaning": "ছেঁকে বা বাছাই করে বের করা",
+          "banglaPronunciation": "ফিল্টার",
+          "contextNote": "প্রয়োজনীয় লাইনগুলো আলাদা করে দেখা।"
+        },
+        {
+          "word": "focused",
+          "partOfSpeech": "adjective",
+          "banglaMeaning": "সুনির্দিষ্ট লক্ষ্যে নিবদ্ধ",
+          "banglaPronunciation": "ফোকাসড",
+          "contextNote": "একটিমাত্র কাজের প্রতি মনোযোগী।"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "multiple_choice",
+          "practiceMode": "listen_and_choose",
+          "audioText": "Using the vertical pipe symbol, you send the text output of one command directly into the input of the next command.",
+          "prompt": "What does the vertical pipe symbol do in a Linux shell?",
+          "options": [
+            "Deletes the current directory",
+            "Passes one command's output as input to the next command",
+            "Turns off the terminal screen",
+            "Installs software updates automatically"
+          ],
+          "correctAnswer": "Passes one command's output as input to the next command",
+          "explanationBangla": "তৃতীয় লাইনে বলা হয়েছে পাইপ চিহ্ন একটি কমান্ডের আউটপুটকে পরের কমান্ডের ইনপুট হিসেবে পাঠায়।"
+        },
+        {
+          "id": "q2",
+          "type": "fill_blank",
+          "practiceMode": "listen_and_fill_blank",
+          "audioText": "Piping cat into grep lets you filter thousands of server log lines.",
+          "prompt": "Piping cat into grep lets you _____ thousands of server log lines.",
+          "correctAnswer": "filter",
+          "acceptableAnswers": ["filter", "search"],
+          "explanationBangla": "লগ লাইন থেকে নির্দিষ্ট বার্তা বাছাই করতে এখানে 'filter' ক্রিয়াটি ব্যবহৃত হয়েছে।"
+        },
+        {
+          "id": "q3",
+          "type": "short_answer",
+          "practiceMode": "listen_and_understand",
+          "prompt": "Which Linux command is mentioned in line 1 for checking your current directory path?",
+          "correctAnswer": "pwd",
+          "acceptableAnswers": ["pwd"],
+          "keywords": ["pwd"],
+          "explanationBangla": "প্রথম লাইনে বর্তমান ডিরেক্টরির অবস্থান জানতে 'pwd' কমান্ডের কথা বলা হয়েছে।"
+        },
+        {
+          "id": "q4",
+          "type": "sentence_transcription",
+          "practiceMode": "listen_and_type",
+          "audioText": "Linux utilities perform one focused task well.",
+          "prompt": "Listen and write the sentence accurately.",
+          "correctAnswer": "Linux utilities perform one focused task well.",
+          "acceptableAnswers": ["Linux utilities perform one focused task well"],
+          "explanationBangla": "সঠিক বাক্য: 'Linux utilities perform one focused task well.'"
+        },
+        {
+          "id": "q5",
+          "type": "meaning_identification",
+          "practiceMode": "listen_and_identify",
+          "audioText": "monolithic tools",
+          "prompt": "What does 'monolithic' mean when contrasted with small Linux utilities?",
+          "options": [
+            "Large, single massive programs trying to do everything at once",
+            "Tiny lightweight scripts",
+            "Empty text files",
+            "Colored terminal fonts"
+          ],
+          "correctAnswer": "Large, single massive programs trying to do everything at once",
+          "explanationBangla": "'Monolithic' বলতে বিশাল ও একীভূত এমন একটি প্রোগ্রাম বোঝায় যা সব কাজ একাই করতে চায়।"
+        }
+      ],
+      "tags": ["linux", "terminal", "pipes", "grep", "intermediate"]
+    },
+    {
+      "id": "listen-tech-cyber-dev-01",
+      "title": "Password Hashing, Salt, and Secure Software Development",
+      "banglaTitle": "পাসওয়ার্ড হ্যাশিং, সল্ট এবং নিরাপদ সফটওয়্যার উন্নয়ন",
+      "categorySlug": "cybersecurity",
+      "difficulty": "advanced",
+      "cefrLevel": "C1",
+      "primaryMode": "listen_and_understand",
+      "recommendedRate": 0.95,
+      "estimatedMinutes": 5,
+      "technicalTopic": "Cybersecurity and Software Development",
+      "summaryEnglish": "Core secure engineering practices: storing salted one-way password hashes and validating user inputs on the server.",
+      "summaryBangla": "নিরাপদ সফটওয়্যার তৈরির মৌলিক নিয়ম: সল্টেড ওয়ান-ওয়ে হ্যাশ দিয়ে পাসওয়ার্ড সংরক্ষণ ও সার্ভারে ইনপুট যাচাই।",
+      "scriptLines": [
+        {
+          "id": "l1",
+          "speaker": "Security Engineer",
+          "english": "Responsible software development treats security as an everyday engineering habit rather than a last-minute checklist.",
+          "bangla": "দায়িত্বশীল সফটওয়্যার উন্নয়ন নিরাপত্তাকে শেষ মুহূর্তের তালিকার বদলে প্রতিদিনের ইঞ্জিনিয়ারিং অভ্যাস হিসেবে দেখে।"
+        },
+        {
+          "id": "l2",
+          "speaker": "Security Engineer",
+          "english": "Never store user passwords in plain text inside a database, because a single leaked backup would expose every account immediately.",
+          "bangla": "ডেটাবেজে কখনোই ব্যবহারকারীর পাসওয়ার্ড সাধারণ টেক্সট আকারে রাখবেন না, কারণ একটি ব্যাকআপ ফাঁস হলেই সব অ্যাকাউন্ট সাথে সাথে ঝুঁকিতে পড়বে।"
+        },
+        {
+          "id": "l3",
+          "speaker": "Security Engineer",
+          "english": "Instead, transform each password using a slow one-way cryptographic hash combined with a unique random salt so identical passwords produce completely different hashes.",
+          "bangla": "এর বদলে প্রতিটি পাসওয়ার্ডকে একটি ধীর ওয়ান-ওয়ে ক্রিপ্টোগ্রাফিক হ্যাশ ও অনন্য র‍্যান্ডম সল্টের সমন্বয়ে রূপান্তর করুন, যাতে একই পাসওয়ার্ডেরও সম্পূর্ণ ভিন্ন হ্যাশ তৈরি হয়।"
+        },
+        {
+          "id": "l4",
+          "speaker": "Security Engineer",
+          "english": "Equally important, validate and parameterize every user input on the backend server before running database queries.",
+          "bangla": "একইভাবে গুরুত্বপূর্ণ হলো—ডেটাবেজ কুয়েরি চালানোর আগে ব্যাকএন্ড সার্ভারে প্রতিটি ব্যবহারকারীর ইনপুট যাচাই ও প্যারামিটারাইজ করা।"
+        }
+      ],
+      "importantVocabulary": [
+        {
+          "word": "exposed",
+          "partOfSpeech": "verb",
+          "banglaMeaning": "উন্মুক্ত বা ঝুঁকিপূর্ণ হয়ে পড়া",
+          "banglaPronunciation": "এক্সপোজড",
+          "contextNote": "গোপন তথ্য ফাঁস হয়ে যাওয়া।"
+        },
+        {
+          "word": "transform",
+          "partOfSpeech": "verb",
+          "banglaMeaning": "রূপান্তর করা",
+          "banglaPronunciation": "ট্রান্সফর্ম",
+          "contextNote": "পাসওয়ার্ডকে অপরিবর্তনীয় হ্যাশে বদলানো।"
+        },
+        {
+          "word": "identical",
+          "partOfSpeech": "adjective",
+          "banglaMeaning": "হুবহু একই রকম",
+          "banglaPronunciation": "আইডেন্টিক্যাল",
+          "contextNote": "দুজন ব্যবহারকারীর একই পাসওয়ার্ড থাকা অবস্থা।"
+        },
+        {
+          "word": "validate",
+          "partOfSpeech": "verb",
+          "banglaMeaning": "বৈধতা যাচাই করা",
+          "banglaPronunciation": "ভ্যালিডেট",
+          "contextNote": "ইনপুট নিরাপদ ও সঠিক ফরম্যাটে আছে কি না দেখা।"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "multiple_choice",
+          "practiceMode": "listen_and_understand",
+          "prompt": "Why is a unique random salt added before hashing each password?",
+          "options": [
+            "So identical passwords produce completely different stored hashes",
+            "So users can read their original password back from the database",
+            "So backups run faster without encryption",
+            "So developers can skip backend validation"
+          ],
+          "correctAnswer": "So identical passwords produce completely different stored hashes",
+          "explanationBangla": "তৃতীয় লাইনে বলা হয়েছে অনন্য র‍্যান্ডম সল্ট যোগ করলে একই পাসওয়ার্ড থেকেও ভিন্ন হ্যাশ তৈরি হয়।"
+        },
+        {
+          "id": "q2",
+          "type": "true_false",
+          "practiceMode": "listen_and_understand",
+          "prompt": "True or False: Validating user inputs only in the browser is enough to protect database queries.",
+          "options": ["True", "False"],
+          "correctAnswer": "False",
+          "explanationBangla": "চতুর্থ লাইনে স্পষ্ট বলা হয়েছে ডেটাবেজ কুয়েরি চালানোর আগে ব্যাকএন্ড সার্ভারে ('on the backend server') ইনপুট যাচাই ও প্যারামিটারাইজ করতে হবে।"
+        },
+        {
+          "id": "q3",
+          "type": "fill_blank",
+          "practiceMode": "listen_and_fill_blank",
+          "audioText": "Never store user passwords in plain text inside a database.",
+          "prompt": "Never store user passwords in _____ text inside a database.",
+          "correctAnswer": "plain",
+          "acceptableAnswers": ["plain"],
+          "explanationBangla": "পাসওয়ার্ড কখনো 'plain text' (অসংকেতায়িত সাধারণ লেখা) হিসেবে রাখা উচিত নয়।"
+        },
+        {
+          "id": "q4",
+          "type": "sentence_transcription",
+          "practiceMode": "listen_and_type",
+          "audioText": "Validate every user input on the backend server.",
+          "prompt": "Listen carefully and write this security rule.",
+          "correctAnswer": "Validate every user input on the backend server.",
+          "acceptableAnswers": ["Validate every user input on the backend server"],
+          "explanationBangla": "সঠিক বাক্য: 'Validate every user input on the backend server.'"
+        },
+        {
+          "id": "q5",
+          "type": "meaning_identification",
+          "practiceMode": "listen_and_identify",
+          "audioText": "a one-way cryptographic hash",
+          "prompt": "What does 'one-way' mean for password hashing?",
+          "options": [
+            "You can verify a password by hashing it again, yet cannot reverse the hash back into the original text",
+            "Passwords expire after one login",
+            "Only one developer can access the server",
+            "Data moves in one network cable"
+          ],
+          "correctAnswer": "You can verify a password by hashing it again, yet cannot reverse the hash back into the original text",
+          "explanationBangla": "'One-way hash' মানে ইনপুট থেকে হ্যাশ তৈরি করা যায়, কিন্তু হ্যাশ থেকে পেছনে ফিরে আসল পাসওয়ার্ড বের করা যায় না।"
+        }
+      ],
+      "tags": ["cybersecurity", "software-development", "hashing", "advanced"]
+    }
+  ]
+}

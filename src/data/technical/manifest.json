@@ -1,0 +1,10 @@
+{
+  "datasetId": "technical-english-registry",
+  "name": "Technical English Registry",
+  "version": "1.0.0",
+  "domain": "technical-english",
+  "description": "Registry for software engineering, academic, and domain-specific English packs.",
+  "recordCount": 0,
+  "chunkFiles": [],
+  "createdAt": "2026-12-05T00:00:00.000Z"
+}

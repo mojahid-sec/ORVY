@@ -1,0 +1,16 @@
+{
+  "sources": [
+    {
+      "datasetId": "orvy-starter-pack-v1",
+      "name": "ORVY Starter Vocabulary Pack",
+      "license": "CC0-1.0 / Project-Authored Initial Seed",
+      "notes": "Original starter vocabulary compiled for ORVY architecture verification. Bangla translations are marked needs_review until manually verified by the platform owner."
+    },
+    {
+      "datasetId": "oxford-3000-v1",
+      "name": "The Oxford 3000™ (Oxford University Press)",
+      "license": "Oxford University Press — Reference Word List (Educational Attribution; Bangla meanings & original examples authored for ORVY)",
+      "notes": "Headwords, parts of speech, and A1-B2 CEFR levels extracted from The_Oxford_3000.pdf. ORVY does not claim ownership of the original Oxford 3000 list. Bangla meanings and beginner-friendly original examples are marked needs_review until manually verified."
+    }
+  ]
+}

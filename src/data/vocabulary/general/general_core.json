@@ -1,0 +1,270 @@
+{
+  "schemaVersion": 1,
+  "datasetId": "orvy-general-starter-v1",
+  "name": "General English & Multi-Meaning Core",
+  "version": "1.0.0",
+  "sourceName": "ORVY Starter Vocabulary Pack",
+  "sourceLicense": "CC0-1.0",
+  "exportedAt": "2026-12-05T00:00:00.000Z",
+  "words": [
+    {
+      "headword": "Light",
+      "pronunciation": "lyt",
+      "phoneticUk": "/laɪt/",
+      "phoneticUs": "/laɪt/",
+      "difficulty": "beginner",
+      "cefrLevel": "A1",
+      "categorySlugs": ["common-english-words", "nature", "nouns", "adjectives", "verbs"],
+      "tags": ["multi-meaning", "high-frequency"],
+      "verificationStatus": "needs_review",
+      "meanings": [
+        {
+          "partOfSpeech": "noun",
+          "definition": "The natural agent that stimulates sight and makes things visible.",
+          "banglaMeanings": ["আলো", "রশ্মি", "জ্যোতি"],
+          "contextNote": "Physical illumination or brightness",
+          "synonyms": ["illumination", "brightness", "glow"],
+          "antonyms": ["darkness", "shadow"],
+          "register": "neutral",
+          "verificationStatus": "needs_review",
+          "examples": [
+            {
+              "sentence": "Morning light filled the quiet study room.",
+              "banglaTranslation": "সকালের আলো শান্ত পড়ার ঘরটি ভরিয়ে দিল।"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": "adjective",
+          "definition": "Of little weight; easy to lift or carry.",
+          "banglaMeanings": ["হালকা", "কম ওজনের"],
+          "contextNote": "Referring to physical weight or intensity",
+          "synonyms": ["lightweight", "portable"],
+          "antonyms": ["heavy"],
+          "register": "neutral",
+          "verificationStatus": "needs_review",
+          "examples": [
+            {
+              "sentence": "This backpack is light enough for long trips.",
+              "banglaTranslation": "দীর্ঘ ভ্রমণের জন্য এই ব্যাকপ্যাকটি যথেষ্ট হালকা।"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": "verb",
+          "definition": "To make something start burning or provide illumination.",
+          "banglaMeanings": ["জ্বালানো", "আলোকিত করা"],
+          "contextNote": "Igniting a candle, lamp, or fire",
+          "synonyms": ["ignite", "illuminate", "kindle"],
+          "antonyms": ["extinguish", "darken"],
+          "register": "neutral",
+          "verificationStatus": "needs_review",
+          "examples": [
+            {
+              "sentence": "Please light the lamp before dusk.",
+              "banglaTranslation": "সন্ধ্যার আগে অনুগ্রহ করে বাতিটি জ্বালান।"
+            }
+          ]
+        }
+      ],
+      "forms": [
+        { "form": "lights", "formType": "plural" },
+        { "form": "lit", "formType": "past" },
+        { "form": "lit", "formType": "past_participle" },
+        { "form": "lighting", "formType": "present_participle" },
+        { "form": "lighter", "formType": "comparative" },
+        { "form": "lightest", "formType": "superlative" }
+      ]
+    },
+    {
+      "headword": "Book",
+      "pronunciation": "buk",
+      "phoneticUk": "/bʊk/",
+      "phoneticUs": "/bʊk/",
+      "difficulty": "beginner",
+      "cefrLevel": "A1",
+      "categorySlugs": ["common-english-words", "education", "travel", "nouns", "verbs"],
+      "tags": ["multi-meaning", "education"],
+      "verificationStatus": "needs_review",
+      "meanings": [
+        {
+          "partOfSpeech": "noun",
+          "definition": "A written or printed work consisting of pages glued or sewn together along one side.",
+          "banglaMeanings": ["বই", "গ্রন্থ", "পুস্তক"],
+          "synonyms": ["volume", "text", "publication"],
+          "antonyms": [],
+          "register": "neutral",
+          "verificationStatus": "needs_review",
+          "examples": [
+            {
+              "sentence": "I borrowed a grammar book from the library.",
+              "banglaTranslation": "আমি গ্রন্থাগার থেকে একটি ব্যাকরণ বই ধার নিয়েছি।"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": "verb",
+          "definition": "To reserve accommodations, a ticket, or a place in advance.",
+          "banglaMeanings": ["সংরক্ষণ করা", "আগাম টিকেট বা আসন বুক করা"],
+          "contextNote": "Used for travel, hotels, or appointments",
+          "synonyms": ["reserve", "schedule"],
+          "antonyms": ["cancel"],
+          "register": "neutral",
+          "verificationStatus": "needs_review",
+          "examples": [
+            {
+              "sentence": "We booked two seats on the early train.",
+              "banglaTranslation": "আমরা সকালের ট্রেনে দুটি আসন সংরক্ষণ করেছি।"
+            }
+          ]
+        }
+      ],
+      "forms": [
+        { "form": "books", "formType": "plural" },
+        { "form": "booked", "formType": "past" },
+        { "form": "booked", "formType": "past_participle" },
+        { "form": "booking", "formType": "present_participle" }
+      ]
+    },
+    {
+      "headword": "Consistent",
+      "pronunciation": "kuhn-sis-tuhnt",
+      "phoneticUk": "/kənˈsɪs.tənt/",
+      "phoneticUs": "/kənˈsɪs.tənt/",
+      "difficulty": "intermediate",
+      "cefrLevel": "B2",
+      "categorySlugs": ["common-english-words", "work-and-career", "adjectives"],
+      "tags": ["habits", "quality"],
+      "verificationStatus": "needs_review",
+      "meanings": [
+        {
+          "partOfSpeech": "adjective",
+          "definition": "Acting or done in the same way over time, especially so as to be fair or accurate.",
+          "banglaMeanings": ["ধারাবাহিক", "সামঞ্জস্যপূর্ণ", "স্থির"],
+          "synonyms": ["steady", "reliable", "uniform"],
+          "antonyms": ["inconsistent", "erratic"],
+          "register": "neutral",
+          "verificationStatus": "needs_review",
+          "examples": [
+            {
+              "sentence": "Consistent practice leads to measurable improvement.",
+              "banglaTranslation": "ধারাবাহিক অনুশীলন দৃশ্যমান উন্নতির দিকে নিয়ে যায়।"
+            }
+          ]
+        }
+      ],
+      "forms": [
+        { "form": "consistently", "formType": "adverb_form" },
+        { "form": "consistency", "formType": "noun_form" }
+      ]
+    },
+    {
+      "headword": "Bargain",
+      "pronunciation": "bar-guhn",
+      "phoneticUk": "/ˈbɑː.ɡɪn/",
+      "phoneticUs": "/ˈbɑːr.ɡɪn/",
+      "difficulty": "intermediate",
+      "cefrLevel": "B1",
+      "categorySlugs": ["shopping", "daily-conversation", "nouns", "verbs"],
+      "tags": ["commerce"],
+      "verificationStatus": "needs_review",
+      "meanings": [
+        {
+          "partOfSpeech": "noun",
+          "definition": "A thing bought or offered for sale more cheaply than is usual or expected.",
+          "banglaMeanings": ["সস্তা কেনা জিনিস", "লাভজনক চুক্তি"],
+          "synonyms": ["deal", "discount"],
+          "antonyms": ["overcharge"],
+          "register": "neutral",
+          "verificationStatus": "needs_review",
+          "examples": [
+            {
+              "sentence": "That coat was a real bargain at half price.",
+              "banglaTranslation": "অর্ধেক দামে ওই কোটটি সত্যিই একটি লাভজনক কেনাকাটা ছিল।"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": "verb",
+          "definition": "To negotiate the terms and conditions of a transaction.",
+          "banglaMeanings": ["দরদাম করা", "শর্ত নিয়ে আলোচনা করা"],
+          "synonyms": ["negotiate", "haggle"],
+          "antonyms": [],
+          "register": "neutral",
+          "verificationStatus": "needs_review",
+          "examples": [
+            {
+              "sentence": "Customers often bargain at the weekend market.",
+              "banglaTranslation": "সাপ্তাহিক বাজারে ক্রেতারা প্রায়ই দরদাম করেন।"
+            }
+          ]
+        }
+      ],
+      "forms": [
+        { "form": "bargains", "formType": "plural" },
+        { "form": "bargained", "formType": "past" },
+        { "form": "bargaining", "formType": "present_participle" }
+      ]
+    },
+    {
+      "headword": "Carefully",
+      "pronunciation": "kair-fuh-lee",
+      "phoneticUk": "/ˈkeə.fəl.i/",
+      "phoneticUs": "/ˈker.fəl.i/",
+      "difficulty": "beginner",
+      "cefrLevel": "A2",
+      "categorySlugs": ["common-english-words", "adverbs"],
+      "tags": ["manner", "attention"],
+      "verificationStatus": "needs_review",
+      "meanings": [
+        {
+          "partOfSpeech": "adverb",
+          "definition": "In a way that deliberately avoids harm or errors; with great attention.",
+          "banglaMeanings": ["সতর্কতার সাথে", "মনোযোগ দিয়ে", "যত্নসহকারে"],
+          "synonyms": ["cautiously", "attentively", "thoroughly"],
+          "antonyms": ["carelessly", "recklessly"],
+          "register": "neutral",
+          "verificationStatus": "needs_review",
+          "examples": [
+            {
+              "sentence": "Read each question carefully before choosing your answer.",
+              "banglaTranslation": "উত্তর বেছে নেওয়ার আগে প্রতিটি প্রশ্ন মনোযোগ দিয়ে পড়ুন।"
+            }
+          ]
+        }
+      ],
+      "forms": [
+        { "form": "careful", "formType": "adjective_form" },
+        { "form": "carefulness", "formType": "noun_form" }
+      ]
+    },
+    {
+      "headword": "Although",
+      "pronunciation": "awl-thoh",
+      "phoneticUk": "/ɔːlˈðəʊ/",
+      "phoneticUs": "/ɑːlˈðoʊ/",
+      "difficulty": "elementary",
+      "cefrLevel": "B1",
+      "categorySlugs": ["common-english-words", "conjunctions", "formal-english"],
+      "tags": ["connector", "clause"],
+      "verificationStatus": "needs_review",
+      "meanings": [
+        {
+          "partOfSpeech": "conjunction",
+          "definition": "In spite of the fact that; even though.",
+          "banglaMeanings": ["যদিও", "তথাপি"],
+          "synonyms": ["though", "even though"],
+          "antonyms": [],
+          "register": "neutral",
+          "verificationStatus": "needs_review",
+          "examples": [
+            {
+              "sentence": "Although the weather was cold, they continued their walk.",
+              "banglaTranslation": "যদিও আবহাওয়া ঠান্ডা ছিল, তারা হাঁটা চালিয়ে গিয়েছিল।"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

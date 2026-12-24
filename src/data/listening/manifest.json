@@ -1,0 +1,14 @@
+{
+  "datasetId": "listening-core-registry",
+  "name": "ORVY Listening Content Registry",
+  "version": "1.1.0",
+  "domain": "listening",
+  "description": "Chunked English listening exercises across 15 categories, 4 difficulty levels, 5 practice modes, and 12 technical topics.",
+  "recordCount": 21,
+  "chunkFiles": [
+    "chunks/listening_01_everyday_stories.json",
+    "chunks/listening_02_academic_workplace.json",
+    "chunks/listening_03_technical_english.json"
+  ],
+  "createdAt": "2026-12-05T00:00:00.000Z"
+}

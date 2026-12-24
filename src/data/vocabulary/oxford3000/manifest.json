@@ -1,0 +1,25 @@
+{
+  "datasetId": "oxford-3000-v1",
+  "name": "The Oxford 3000™ (A1–B2)",
+  "version": "1.0.0",
+  "domain": "vocabulary",
+  "description": "Complete Oxford 3000™ A1–B2 vocabulary extracted from The_Oxford_3000.pdf with Bangla meanings and beginner-friendly original examples (marked needs_review).",
+  "recordCount": 2990,
+  "sourceName": "The Oxford 3000™ (Oxford University Press)",
+  "sourceLicense": "Oxford University Press — Reference Word List (Educational Attribution; Bangla meanings & original examples authored for ORVY)",
+  "chunkFiles": [
+    "oxford3000_01.json",
+    "oxford3000_02.json",
+    "oxford3000_03.json",
+    "oxford3000_04.json",
+    "oxford3000_05.json",
+    "oxford3000_06.json",
+    "oxford3000_07.json",
+    "oxford3000_08.json",
+    "oxford3000_09.json",
+    "oxford3000_10.json",
+    "oxford3000_11.json",
+    "oxford3000_12.json"
+  ],
+  "createdAt": "2026-12-05T00:00:00.000Z"
+}

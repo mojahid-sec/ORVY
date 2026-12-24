@@ -1,0 +1,10 @@
+{
+  "datasetId": "spelling-core-registry",
+  "name": "Spelling Content Registry",
+  "version": "1.0.0",
+  "domain": "spelling",
+  "description": "Registry for spelling patterns, common confusions, and dictation lists.",
+  "recordCount": 0,
+  "chunkFiles": [],
+  "createdAt": "2026-12-05T00:00:00.000Z"
+}

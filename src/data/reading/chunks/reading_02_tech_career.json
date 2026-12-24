@@ -1,0 +1,915 @@
+{
+  "schemaVersion": 1,
+  "datasetId": "orvy-reading-chunk-02",
+  "name": "ORVY Reading Core — Computing, Programming, Networking, Linux, Cybersecurity & Career",
+  "version": "1.0.0",
+  "exportedAt": "2026-12-05T00:00:00.000Z",
+  "passages": [
+    {
+      "id": "read-computer-science-01",
+      "title": "Why Hash Tables Find Data Almost Instantly",
+      "banglaTitle": "হ্যাশ টেবিল কীভাবে প্রায় তাৎক্ষণিকভাবে তথ্য খুঁজে বের করে",
+      "categorySlug": "computer-science",
+      "difficulty": "intermediate",
+      "cefrLevel": "B1",
+      "estimatedMinutes": 4,
+      "summaryEnglish": "An intuitive explanation of how hash functions map keys directly to memory slots for fast lookups.",
+      "summaryBangla": "হ্যাশ ফাংশন কীভাবে কী-গুলোকে সরাসরি মেমোরি স্লটে বসিয়ে দ্রুত তথ্য অনুসন্ধান সম্ভব করে—তার সহজ ব্যাখ্যা।",
+      "paragraphs": [
+        {
+          "id": "p1",
+          "order": 1,
+          "english": "Imagine searching for a friend's phone number inside an unsorted stack of three thousand paper cards. Checking each card one by one works, yet it becomes painfully slow as the pile grows. Computers face the exact same challenge when storing millions of usernames or dictionary words.",
+          "bangla": "কল্পনা করুন আপনি এলোমেলো তিন হাজার কাগজের কার্ডের স্তূপ থেকে এক বন্ধুর ফোন নম্বর খুঁজছেন। একটি একটি করে কার্ড দেখে যাওয়া কাজ করলেও স্তূপ বড় হওয়ার সঙ্গে সঙ্গে তা ভীষণ ধীর হয়ে পড়ে। লক্ষ লক্ষ ইউজারনেম বা অভিধানের শব্দ সংরক্ষণের সময় কম্পিউটারও ঠিক একই সমস্যার মুখোমুখি হয়।"
+        },
+        {
+          "id": "p2",
+          "order": 2,
+          "english": "A hash table solves this problem by turning each key into a predictable array index. First, a mathematical formula called a hash function converts a string such as 'orvy' into an integer. Next, the modulo operator maps that number into an exact slot inside an array.",
+          "bangla": "হ্যাশ টেবিল প্রতিটি কী-কে একটি পূর্বানুমেয় অ্যারে ইনডেক্সে রূপান্তর করে এই সমস্যার সমাধান করে। প্রথমে 'হ্যাশ ফাংশন' নামের একটি গাণিতিক সূত্র 'orvy'-এর মতো শব্দকে একটি পূর্ণসংখ্যায় বদলে দেয়। এরপর মডিউলো অপারেটর সেই সংখ্যাটিকে একটি অ্যারের নির্দিষ্ট অবস্থানে বসিয়ে দেয়।"
+        },
+        {
+          "id": "p3",
+          "order": 3,
+          "english": "Because the program jumps directly to that calculated address instead of scanning earlier items, lookups usually finish in constant time. Occasionally, two different keys land on the same slot, an event known as a collision. Well-designed hash tables handle collisions cleanly using linked buckets or probing.",
+          "bangla": "প্রোগ্রামটি আগের আইটেমগুলো একে একে পরীক্ষা না করে সরাসরি হিসাব করা ঠিকানায় চলে যায় বলে অনুসন্ধান সাধারণত স্থির সময়ে (constant time) শেষ হয়। মাঝে মাঝে দুটি ভিন্ন কী একই স্লটে পড়ে যেতে পারে, যেটিকে 'কলিশন' বলা হয়। ভালোভাবে নকশা করা হ্যাশ টেবিল লিংকড বাকেট বা প্রোবিং ব্যবহার করে সুন্দরভাবে কলিশন সামলায়।"
+        },
+        {
+          "id": "p4",
+          "order": 4,
+          "english": "You rely on this concept every day without noticing it. Web browsers cache websites, database engines index records, and spell checkers verify words in milliseconds because hash tables trade a modest amount of memory for extraordinary speed.",
+          "bangla": "আপনি প্রতিদিন নিজের অজান্তেই এই ধারণার ওপর নির্ভর করছেন। ওয়েব ব্রাউজার ওয়েবসাইট ক্যাশ করে, ডেটাবেজ ইঞ্জিন রেকর্ড সূচীবদ্ধ করে এবং বানান পরীক্ষক কয়েক মিলিসেকেন্ডেই শব্দ যাচাই করে—কারণ হ্যাশ টেবিল অল্প কিছু মেমোরির বিনিময়ে অসাধারণ গতি এনে দেয়।"
+        }
+      ],
+      "importantVocabulary": [
+        {
+          "word": "predictable",
+          "partOfSpeech": "adjective",
+          "banglaMeaning": "পূর্বানুমেয় বা নির্ধারিত",
+          "banglaPronunciation": "প্রেডিক্টেবল",
+          "contextNote": "একই ইনপুট দিলে সবসময় একই ফলাফল পাওয়া যায় এমন।"
+        },
+        {
+          "word": "converts",
+          "partOfSpeech": "verb",
+          "banglaMeaning": "রূপান্তর করে",
+          "banglaPronunciation": "কনভার্টস",
+          "contextNote": "একটি ডেটা ধরন থেকে অন্য ধরনে পরিবর্তন করা।"
+        },
+        {
+          "word": "constant",
+          "partOfSpeech": "adjective",
+          "banglaMeaning": "স্থির বা অপরিবর্তিত",
+          "banglaPronunciation": "কনস্ট্যান্ট",
+          "contextNote": "তথ্যের পরিমাণ বাড়লেও যে সময় প্রায় একই থাকে।"
+        },
+        {
+          "word": "collision",
+          "partOfSpeech": "noun",
+          "banglaMeaning": "সংঘর্ষ বা একই স্থানে দুটি কী-এর অবস্থান",
+          "banglaPronunciation": "কলিশন",
+          "contextNote": "ভিন্ন দুটি মান যখন একই হ্যাশ স্লটে গিয়ে পড়ে।"
+        },
+        {
+          "word": "modest",
+          "partOfSpeech": "adjective",
+          "banglaMeaning": "পরিমিত বা সামান্য",
+          "banglaPronunciation": "মডেস্ট",
+          "contextNote": "খুব বেশি নয় এমন পরিমাণের।"
+        },
+        {
+          "word": "extraordinary",
+          "partOfSpeech": "adjective",
+          "banglaMeaning": "অসাধারণ",
+          "banglaPronunciation": "এক্সট্রাঅর্ডিনারি",
+          "contextNote": "সাধারণ মানের চেয়ে অনেক বেশি উন্নত।"
+        }
+      ],
+      "comprehensionQuestions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "prompt": "Why are hash table lookups faster than checking an unsorted stack one card at a time?",
+          "options": [
+            "Because hash tables delete half the data before searching",
+            "Because a hash function calculates the exact slot address directly",
+            "Because arrays can only store three items",
+            "Because CPUs ignore strings longer than five letters"
+          ],
+          "correctAnswer": "Because a hash function calculates the exact slot address directly",
+          "explanationBangla": "দ্বিতীয় ও তৃতীয় অনুচ্ছেদে বলা হয়েছে, হ্যাশ ফাংশন সরাসরি ইনডেক্স হিসাব করে দেয় বলে প্রতিটি উপাদান একে একে খুঁজতে হয় না।"
+        },
+        {
+          "id": "q2",
+          "type": "true_false",
+          "prompt": "True or False: A collision happens when two different keys map to the same slot.",
+          "options": ["True", "False"],
+          "correctAnswer": "True",
+          "explanationBangla": "তৃতীয় অনুচ্ছেদে স্পষ্টভাবে বলা হয়েছে, দুটি ভিন্ন কী একই স্লটে পড়লে সেটিকে 'collision' বলা হয়।"
+        },
+        {
+          "id": "q3",
+          "type": "fill_blank",
+          "prompt": "Hash tables trade a modest amount of _____ for extraordinary lookup speed.",
+          "correctAnswer": "memory",
+          "acceptableAnswers": ["memory", "space"],
+          "explanationBangla": "চতুর্থ অনুচ্ছেদের শেষ অংশে বলা হয়েছে—হ্যাশ টেবিল সামান্য মেমোরির ('memory') বিনিময়ে অসাধারণ গতি দেয়।"
+        },
+        {
+          "id": "q4",
+          "type": "find_meaning",
+          "prompt": "What does 'constant time' mean in paragraph 3?",
+          "options": [
+            "Lookups always take more than one hour",
+            "Lookup speed stays roughly the same even as total stored items grow",
+            "Data stays frozen and cannot be updated",
+            "Only numeric keys are permitted"
+          ],
+          "correctAnswer": "Lookup speed stays roughly the same even as total stored items grow",
+          "explanationBangla": "কম্পিউটার বিজ্ঞানে 'constant time' বলতে বোঝায় মোট ডেটা বাড়লেও খোঁজার সময় প্রায় একই থাকা।"
+        },
+        {
+          "id": "q5",
+          "type": "sentence_understanding",
+          "prompt": "Which everyday tool is given as an example of hash table usage in paragraph 4?",
+          "options": [
+            "Graphic design paintbrushes",
+            "Spell checkers verifying words in milliseconds",
+            "Battery temperature sensors",
+            "Video camera lenses"
+          ],
+          "correctAnswer": "Spell checkers verifying words in milliseconds",
+          "explanationBangla": "চতুর্থ অনুচ্ছেদে ওয়েব ব্রাউজার ক্যাশ, ডেটাবেজ ইনডেক্স ও স্পেল চেকারের উদাহরণ দেওয়া হয়েছে।"
+        },
+        {
+          "id": "q6",
+          "type": "short_answer",
+          "prompt": "Name one technique mentioned in paragraph 3 for handling collisions.",
+          "correctAnswer": "Linked buckets or probing",
+          "acceptableAnswers": ["linked buckets", "probing", "linked buckets or probing"],
+          "keywords": ["buckets", "probing"],
+          "explanationBangla": "তৃতীয় অনুচ্ছেদ অনুযায়ী 'linked buckets' অথবা 'probing' ব্যবহার করে কলিশন সমাধান করা হয়।"
+        }
+      ],
+      "writingPrompt": "Explain in simple English why a dictionary app needs a fast lookup structure instead of scanning words from A to Z every time.",
+      "writingPromptBangla": "একটি ডিকশনারি অ্যাপ কেন প্রতিবার A থেকে Z পর্যন্ত শব্দ না খুঁজে দ্রুত অনুসন্ধান পদ্ধতি ব্যবহার করে—তা সহজ ইংরেজিতে লিখুন।",
+      "writingGuidanceBangla": "'thousands of words', 'slow', 'direct lookup' ইত্যাদি শব্দ ব্যবহার করে ৩–৪টি স্পষ্ট বাক্য লিখুন।",
+      "tags": ["algorithms", "data-structures", "hashing", "intermediate"]
+    },
+    {
+      "id": "read-programming-01",
+      "title": "Writing Functions That Explain Themselves",
+      "banglaTitle": "নিজেরাই নিজেদের অর্থ প্রকাশ করে এমন ফাংশন লেখা",
+      "categorySlug": "programming",
+      "difficulty": "intermediate",
+      "cefrLevel": "B1",
+      "estimatedMinutes": 4,
+      "summaryEnglish": "Practical habits for writing clean, readable functions that teammates can understand without guesswork.",
+      "summaryBangla": "সহকর্মীরা অনুমান ছাড়াই সহজে বুঝতে পারে এমন পরিচ্ছন্ন ও পাঠযোগ্য ফাংশন লেখার বাস্তব কৌশল।",
+      "paragraphs": [
+        {
+          "id": "p1",
+          "order": 1,
+          "english": "Code is written once by a developer, yet it may be read dozens of times over the following years. When a function stretches past two hundred lines and hides side effects inside vague variable names, even its original author struggles to debug it six months later.",
+          "bangla": "কোড একজন ডেভেলপার একবার লেখেন, কিন্তু পরবর্তী বছরগুলোতে সেটি ডজনখানেক বার পড়া হতে পারে। কোনো ফাংশন যদি দুই শত লাইনের বেশি বড় হয়ে যায় এবং অস্পষ্ট ভেরিয়েবল নামের আড়ালে পার্শ্বপ্রতিক্রিয়া লুকিয়ে রাখে, তবে ছয় মাস পর মূল লেখক নিজেও সেটিতে বাগ খুঁজতে হিমশিম খান।"
+        },
+        {
+          "id": "p2",
+          "order": 2,
+          "english": "Readable code begins with honest, specific naming. A function named processData forces the reader to inspect every line inside before understanding what it produces. In contrast, calculateMonthlyInvoiceTotal states its exact job before you even open its body.",
+          "bangla": "পাঠযোগ্য কোডের শুরু হয় সৎ ও সুনির্দিষ্ট নামকরণ দিয়ে। 'processData' নামের একটি ফাংশন কী তৈরি করে তা বুঝতে পাঠককে ভেতরের প্রতিটি লাইন পড়ে দেখতে হয়। বিপরীতে 'calculateMonthlyInvoiceTotal' ফাংশনটির বডি খোলার আগেই নিজের সুনির্দিষ্ট কাজ জানিয়ে দেয়।"
+        },
+        {
+          "id": "p3",
+          "order": 3,
+          "english": "Second, keep each function focused on a single responsibility. Handle edge cases early with guard clauses so the main logic stays flat rather than buried inside four layers of nested conditions. Shallow structure lowers mental load during code review.",
+          "bangla": "দ্বিতীয়ত, প্রতিটি ফাংশনকে একটিমাত্র দায়িত্বের মধ্যে সীমাবদ্ধ রাখুন। শুরুতেই গার্ড ক্লজ ব্যবহার করে বিশেষ অবস্থাগুলো সামলে নিন, যাতে মূল যুক্তিটি চার স্তরের নেস্টেড কন্ডিশনের ভেতরে ডুবে না গিয়ে সমতল থাকে। কম গভীর কাঠামো কোড রিভিউয়ের সময় মানসিক চাপ কমায়।"
+        },
+        {
+          "id": "p4",
+          "order": 4,
+          "english": "Finally, reserve comments for explaining why an unusual decision exists, rather than repeating what clean syntax already shows. When naming and structure stay clear, comments become concise guides instead of messy repairs.",
+          "bangla": "সবশেষে, পরিচ্ছন্ন সিনট্যাক্স ইতিমধ্যেই যা দেখাচ্ছে তা পুনরাবৃত্তি না করে কেবল কোনো অস্বাভাবিক সিদ্ধান্ত কেন নেওয়া হয়েছে তা ব্যাখ্যা করতে কমেন্ট ব্যবহার করুন। নামকরণ ও কাঠামো পরিষ্কার থাকলে কমেন্টগুলো অগোছালো মেরামতের বদলে সংক্ষিপ্ত নির্দেশিকা হয়ে ওঠে।"
+        }
+      ],
+      "importantVocabulary": [
+        {
+          "word": "vague",
+          "partOfSpeech": "adjective",
+          "banglaMeaning": "অস্পষ্ট বা অনির্দিষ্ট",
+          "banglaPronunciation": "ভেইগ",
+          "contextNote": "যে নাম বা অর্থ পরিষ্কারভাবে বোঝা যায় না।"
+        },
+        {
+          "word": "inspect",
+          "partOfSpeech": "verb",
+          "banglaMeaning": "খুঁটিয়ে পরীক্ষা করা",
+          "banglaPronunciation": "ইনস্পেক্ট",
+          "contextNote": "কোনো কোড বা নথি মনোযোগ দিয়ে দেখে নেওয়া।"
+        },
+        {
+          "word": "responsibility",
+          "partOfSpeech": "noun",
+          "banglaMeaning": "দায়িত্ব বা নির্দিষ্ট কাজ",
+          "banglaPronunciation": "রেসপনসিবিলিটি",
+          "contextNote": "একটি ফাংশনের নির্ধারিত মূল ভূমিকা।"
+        },
+        {
+          "word": "nested",
+          "partOfSpeech": "adjective",
+          "banglaMeaning": "একটির ভেতরে আরেকটি ঢোকানো",
+          "banglaPronunciation": "নেস্টেড",
+          "contextNote": "শর্ত বা লুপের ভেতরে আরও স্তর তৈরি করা।"
+        },
+        {
+          "word": "concise",
+          "partOfSpeech": "adjective",
+          "banglaMeaning": "সংক্ষিপ্ত ও অর্থবহ",
+          "banglaPronunciation": "কনসাইস",
+          "contextNote": "অল্প কথায় পরিষ্কারভাবে ভাব প্রকাশ করা।"
+        },
+        {
+          "word": "debug",
+          "partOfSpeech": "verb",
+          "banglaMeaning": "ত্রুটি খুঁজে ঠিক করা",
+          "banglaPronunciation": "ডিবাগ",
+          "contextNote": "প্রোগ্রামের ভুল শনাক্ত করে সমাধান করা।"
+        }
+      ],
+      "comprehensionQuestions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "prompt": "Why is 'calculateMonthlyInvoiceTotal' better than 'processData'?",
+          "options": [
+            "It runs faster on older processors",
+            "It clearly communicates its exact purpose from its name alone",
+            "It automatically removes all syntax bugs",
+            "It requires no parameters"
+          ],
+          "correctAnswer": "It clearly communicates its exact purpose from its name alone",
+          "explanationBangla": "দ্বিতীয় অনুচ্ছেদে বলা হয়েছে, সুনির্দিষ্ট নাম দেখে ফাংশনের ভেতরে ঢোকার আগেই বোঝা যায় সেটি কী কাজ করে।"
+        },
+        {
+          "id": "q2",
+          "type": "true_false",
+          "prompt": "True or False: Guard clauses help reduce deeply nested conditional blocks.",
+          "options": ["True", "False"],
+          "correctAnswer": "True",
+          "explanationBangla": "তৃতীয় অনুচ্ছেদে বলা হয়েছে, শুরুতেই গার্ড ক্লজ ব্যবহার করলে মূল যুক্তিটি সমতল থাকে এবং চার স্তরের নেস্টেড শর্ত এড়ানো যায়।"
+        },
+        {
+          "id": "q3",
+          "type": "fill_blank",
+          "prompt": "Reserve comments for explaining _____ an unusual decision exists rather than repeating syntax.",
+          "correctAnswer": "why",
+          "acceptableAnswers": ["why"],
+          "explanationBangla": "চতুর্থ অনুচ্ছেদে বলা হয়েছে, কমেন্টের কাজ হলো অস্বাভাবিক কোনো সিদ্ধান্ত কেন ('why') নেওয়া হয়েছে তা ব্যাখ্যা করা।"
+        },
+        {
+          "id": "q4",
+          "type": "find_meaning",
+          "prompt": "In paragraph 1, what does 'vague' mean?",
+          "options": [
+            "Unclear and lacking specific detail",
+            "Written in bold capital letters",
+            "Tested twice every morning",
+            "Extremely short"
+          ],
+          "correctAnswer": "Unclear and lacking specific detail",
+          "explanationBangla": "'Vague' অর্থ অস্পষ্ট—যার অর্থ নির্দিষ্ট করে বোঝা যায় না।"
+        },
+        {
+          "id": "q5",
+          "type": "sentence_understanding",
+          "prompt": "What problem happens when a single function grows past two hundred lines?",
+          "options": [
+            "The keyboard stops typing new letters",
+            "Even its original author finds it hard to read and debug months later",
+            "The browser converts it into plain text",
+            "Teammates cannot download the repository"
+          ],
+          "correctAnswer": "Even its original author finds it hard to read and debug months later",
+          "explanationBangla": "প্রথম অনুচ্ছেদ অনুযায়ী, অনেক বড় ও অস্পষ্ট ফাংশন ছয় মাস পর মূল লেখকের নিজের পক্ষেও ডিবাগ করা কঠিন হয়ে পড়ে।"
+        },
+        {
+          "id": "q6",
+          "type": "short_answer",
+          "prompt": "What does shallow function structure lower during code review?",
+          "correctAnswer": "Mental load",
+          "acceptableAnswers": ["mental load", "cognitive load", "mental effort"],
+          "keywords": ["mental", "load"],
+          "explanationBangla": "তৃতীয় অনুচ্ছেদের শেষ বাক্য অনুযায়ী কম গভীর কাঠামো কোড রিভিউয়ের সময় মানসিক চাপ ('mental load') কমায়।"
+        }
+      ],
+      "writingPrompt": "Rename two vague function names (like doWork or handleThing) into descriptive English names and explain each choice in one sentence.",
+      "writingPromptBangla": "দুটি অস্পষ্ট ফাংশনের নাম (যেমন doWork বা handleThing) পরিবর্তন করে অর্থবহ ইংরেজি নাম দিন এবং প্রতিটি পছন্দের কারণ এক বাক্যে লিখুন।",
+      "writingGuidanceBangla": "ক্রিয়াপদ দিয়ে শুরু হওয়া পরিষ্কার নাম লিখুন (যেমন validateUserEmail, formatCurrencyAmount)।",
+      "tags": ["clean-code", "functions", "software-engineering", "intermediate"]
+    },
+    {
+      "id": "read-networking-01",
+      "title": "What Happens Between Typing a URL and Loading a Page",
+      "banglaTitle": "URL টাইপ করা থেকে পেজ লোড হওয়ার মাঝে যা ঘটে",
+      "categorySlug": "networking",
+      "difficulty": "upper_intermediate",
+      "cefrLevel": "B2",
+      "estimatedMinutes": 5,
+      "summaryEnglish": "Tracing DNS resolution, TCP handshakes, TLS encryption, and HTTP responses behind every page load.",
+      "summaryBangla": "প্রতিটি ওয়েবপেজ লোড হওয়ার পেছনে DNS সমাধান, TCP হ্যান্ডশেক, TLS এনক্রিপশন ও HTTP উত্তরের ধারাবাহিক ধাপ।",
+      "paragraphs": [
+        {
+          "id": "p1",
+          "order": 1,
+          "english": "When you enter a web address into your browser and press Enter, a coordinated chain of network protocols springs into action within fractions of a second. Because computers communicate using numerical IP addresses rather than human-friendly domain names, your device first checks local caches and asks a DNS resolver to translate the domain into an IP address.",
+          "bangla": "আপনি যখন ব্রাউজারে একটি ওয়েব ঠিকানা লিখে এন্টার চাপেন, তখন এক সেকেন্ডের ভগ্নাংশের মধ্যেই সমন্বিত নেটওয়ার্ক প্রোটোকলের একটি শৃঙ্খল কাজ শুরু করে। মানুষের পড়ার উপযোগী ডোমেইন নামের বদলে কম্পিউটার সংখ্যার IP ঠিকানায় যোগাযোগ করে বলে আপনার ডিভাইস প্রথমে স্থানীয় ক্যাশ দেখে এবং একটি DNS রিজলভারের কাছে ডোমেইনটিকে IP ঠিকানায় অনুবাদ করতে বলে।"
+        },
+        {
+          "id": "p2",
+          "order": 2,
+          "english": "Once the destination IP address is known, the browser opens a reliable transport channel using TCP. Through a brief three-step exchange—SYN, SYN-ACK, and ACK—client and server agree on packet numbering so missing pieces can be detected and resent if network congestion occurs.",
+          "bangla": "গন্তব্যের IP ঠিকানা জানা হয়ে গেলে ব্রাউজার TCP ব্যবহার করে একটি নির্ভরযোগ্য পরিবহন পথ তৈরি করে। সংক্ষিপ্ত তিন ধাপের বিনিময়—SYN, SYN-ACK ও ACK-এর মাধ্যমে ক্লায়েন্ট ও সার্ভার প্যাকেট নম্বর ঠিক করে নেয়, যাতে নেটওয়ার্কে জট তৈরি হলে হারিয়ে যাওয়া অংশ শনাক্ত করে আবার পাঠানো যায়।"
+        },
+        {
+          "id": "p3",
+          "order": 3,
+          "english": "Modern websites also establish a TLS handshake directly afterward to encrypt traffic. During this negotiation, the server presents a cryptographic certificate proving its identity, and both sides derive shared session keys so observers on public Wi-Fi cannot read passwords or private messages.",
+          "bangla": "আধুনিক ওয়েবসাইটগুলো এরপরই ডেটা এনক্রিপ্ট করার জন্য একটি TLS হ্যান্ডশেক সম্পন্ন করে। এই আলোচনায় সার্ভার নিজের পরিচয় প্রমাণকারী একটি ক্রিপ্টোগ্রাফিক সনদ দেখায় এবং উভয় পক্ষ যৌথ সেশন কী তৈরি করে, যাতে পাবলিক ওয়াই-ফাইয়ে থাকা কেউ পাসওয়ার্ড বা ব্যক্তিগত বার্তা পড়তে না পারে।"
+        },
+        {
+          "id": "p4",
+          "order": 4,
+          "english": "Only after the secure connection is ready does the browser send an HTTP GET request for the HTML document. As bytes arrive, the browser parses HTML, fetches stylesheets and scripts, and paints pixels onto your screen—usually before you finish blinking.",
+          "bangla": "নিরাপদ সংযোগ প্রস্তুত হওয়ার পরেই কেবল ব্রাউজার HTML নথির জন্য একটি HTTP GET অনুরোধ পাঠায়। বাইটগুলো পৌঁছাতে শুরু করলে ব্রাউজার HTML বিশ্লেষণ করে, স্টাইলশিট ও স্ক্রিপ্ট সংগ্রহ করে এবং পর্দায় পিক্সেল সাজিয়ে তোলে—প্রায় আপনার চোখের পলক পড়ার আগেই।"
+        }
+      ],
+      "importantVocabulary": [
+        {
+          "word": "coordinated",
+          "partOfSpeech": "adjective",
+          "banglaMeaning": "সমন্বিত",
+          "banglaPronunciation": "কোঅর্ডিনেটেড",
+          "contextNote": "বিভিন্ন অংশের একসাথে সুশৃঙ্খলভাবে কাজ করা।"
+        },
+        {
+          "word": "translate",
+          "partOfSpeech": "verb",
+          "banglaMeaning": "অনুবাদ বা রূপান্তর করা",
+          "banglaPronunciation": "ট্রান্সলেট",
+          "contextNote": "ডোমেইন নামকে সংখ্যাভিত্তিক ঠিকানায় পরিণত করা।"
+        },
+        {
+          "word": "congestion",
+          "partOfSpeech": "noun",
+          "banglaMeaning": "যানজট বা নেটওয়ার্কে অতিরিক্ত চাপ",
+          "banglaPronunciation": "কনজেশন",
+          "contextNote": "একসাথে অতিরিক্ত ডেটা চলাচলের ফলে তৈরি ধীরগতি।"
+        },
+        {
+          "word": "encrypt",
+          "partOfSpeech": "verb",
+          "banglaMeaning": "গোপন সংকেতে সুরক্ষিত করা",
+          "banglaPronunciation": "এনক্রিপ্ট",
+          "contextNote": "অননুমোদিত ব্যক্তি যেন তথ্য পড়তে না পারে সেভাবে কোড করা।"
+        },
+        {
+          "word": "certificate",
+          "partOfSpeech": "noun",
+          "banglaMeaning": "পরিচয় প্রমাণকারী ডিজিটাল সনদ",
+          "banglaPronunciation": "সার্টিফিকেট",
+          "contextNote": "সার্ভারের বৈধতা যাচাইয়ের ক্রিপ্টোগ্রাফিক দলিল।"
+        },
+        {
+          "word": "parses",
+          "partOfSpeech": "verb",
+          "banglaMeaning": "গঠন ভেঙে বিশ্লেষণ করে",
+          "banglaPronunciation": "পার্সেস",
+          "contextNote": "HTML কোডকে উপাদান অনুযায়ী পড়ে ব্রাউজারের উপযোগী করে তোলা।"
+        }
+      ],
+      "comprehensionQuestions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "prompt": "What is the primary job of a DNS resolver?",
+          "options": [
+            "To paint CSS colors onto the monitor",
+            "To translate a human-friendly domain name into an IP address",
+            "To encrypt passwords inside a browser tab",
+            "To compress large video files"
+          ],
+          "correctAnswer": "To translate a human-friendly domain name into an IP address",
+          "explanationBangla": "প্রথম অনুচ্ছেদে বলা হয়েছে, DNS রিজলভার মানুষের উপযোগী ডোমেইন নামকে কম্পিউটারের জন্য সংখ্যার IP ঠিকানায় রূপান্তর করে।"
+        },
+        {
+          "id": "q2",
+          "type": "true_false",
+          "prompt": "True or False: The HTTP GET request is sent before the TCP and TLS handshakes finish.",
+          "options": ["True", "False"],
+          "correctAnswer": "False",
+          "explanationBangla": "চতুর্থ অনুচ্ছেদে বলা হয়েছে—নিরাপদ সংযোগ তৈরি হওয়ার পরেই কেবল ('Only after the secure connection is ready') ব্রাউজার HTTP GET অনুরোধ পাঠায়।"
+        },
+        {
+          "id": "q3",
+          "type": "fill_blank",
+          "prompt": "During the TLS handshake, the server presents a cryptographic _____ proving its identity.",
+          "correctAnswer": "certificate",
+          "acceptableAnswers": ["certificate", "digital certificate"],
+          "explanationBangla": "তৃতীয় অনুচ্ছেদে ব্যবহৃত শব্দটি হলো 'certificate'।"
+        },
+        {
+          "id": "q4",
+          "type": "find_meaning",
+          "prompt": "What does 'network congestion' mean in paragraph 2?",
+          "options": [
+            "Too much traffic slowing down packet delivery",
+            "A monitor losing electrical power",
+            "A website using dark mode colors",
+            "An expired keyboard battery"
+          ],
+          "correctAnswer": "Too much traffic slowing down packet delivery",
+          "explanationBangla": "'Congestion' বলতে রাস্তার যানজটের মতোই নেটওয়ার্কে অতিরিক্ত ডেটা চাপের কারণে তৈরি ধীরগতি বোঝায়।"
+        },
+        {
+          "id": "q5",
+          "type": "sentence_understanding",
+          "prompt": "Why do client and server agree on packet numbering during the TCP exchange?",
+          "options": [
+            "So they can count how many ads appear on a page",
+            "So missing packets can be noticed and sent again reliably",
+            "So the browser skips downloading images",
+            "So Wi-Fi routers turn off automatically"
+          ],
+          "correctAnswer": "So missing packets can be noticed and sent again reliably",
+          "explanationBangla": "দ্বিতীয় অনুচ্ছেদ অনুযায়ী, প্যাকেট নম্বর নির্ধারণ করা থাকলে কোনো অংশ হারিয়ে গেলে তা শনাক্ত করে পুনরায় পাঠানো যায়।"
+        },
+        {
+          "id": "q6",
+          "type": "short_answer",
+          "prompt": "List the three steps of the TCP handshake mentioned in paragraph 2.",
+          "correctAnswer": "SYN, SYN-ACK, and ACK",
+          "acceptableAnswers": ["SYN, SYN-ACK, ACK", "SYN, SYN-ACK, and ACK", "SYN SYN-ACK ACK"],
+          "keywords": ["SYN", "ACK"],
+          "explanationBangla": "দ্বিতীয় অনুচ্ছেদে উল্লেখিত তিনটি ধাপ হলো: SYN, SYN-ACK এবং ACK।"
+        }
+      ],
+      "writingPrompt": "Summarize the four main stages of loading a webpage in your own words using sequencing words (First, Next, Then, Finally).",
+      "writingPromptBangla": "ক্রমসূচক শব্দ (First, Next, Then, Finally) ব্যবহার করে একটি ওয়েবপেজ লোড হওয়ার চারটি মূল ধাপ নিজের ভাষায় ইংরেজিতে লিখুন।",
+      "writingGuidanceBangla": "প্রতি ধাপের জন্য এক বাক্য করে চারটি স্পষ্ট বাক্যে DNS, TCP, TLS ও HTTP-এর কথা উল্লেখ করুন।",
+      "tags": ["dns", "tcp", "https", "networking", "upper-intermediate"]
+    },
+    {
+      "id": "read-linux-01",
+      "title": "Understanding Linux File Permissions Without Guesswork",
+      "banglaTitle": "অনুমান ছাড়াই লিনাক্স ফাইল পারমিশন বোঝার কৌশল",
+      "categorySlug": "linux",
+      "difficulty": "upper_intermediate",
+      "cefrLevel": "B2",
+      "estimatedMinutes": 5,
+      "summaryEnglish": "A clear guide to reading rwx permission strings and numeric chmod codes safely on Linux systems.",
+      "summaryBangla": "লিনাক্স সিস্টেমে rwx পারমিশন এবং সংখ্যাসূচক chmod কোড নিরাপদে বোঝা ও ব্যবহারের সহজ নির্দেশিকা।",
+      "paragraphs": [
+        {
+          "id": "p1",
+          "order": 1,
+          "english": "When new Linux users run the command ls -l in a terminal, strings such as -rwxr-xr-- often look mysterious. Yet those ten characters follow a remarkably logical structure that protects system files and multi-user servers from accidental damage.",
+          "bangla": "নতুন লিনাক্স ব্যবহারকারীরা যখন টার্মিনালে ls -l কমান্ড চালান, তখন -rwxr-xr-- এর মতো অক্ষরগুলো প্রায়ই রহস্যময় মনে হয়। অথচ এই দশটি অক্ষর অত্যন্ত যুক্তিসংগত একটি কাঠামো মেনে চলে, যা সিস্টেম ফাইল এবং একাধিক ব্যবহারকারীর সার্ভারকে দুর্ঘটনাবশত ক্ষতি থেকে রক্ষা করে।"
+        },
+        {
+          "id": "p2",
+          "order": 2,
+          "english": "The first character indicates the entry type: a hyphen means a regular file, while the letter d marks a directory. The remaining nine characters split neatly into three groups of three: permissions for the file owner, the assigned group, and all other users on the machine.",
+          "bangla": "প্রথম অক্ষরটি আইটেমটির ধরন নির্দেশ করে: একটি হাইফেন মানে সাধারণ ফাইল, আর d অক্ষরটি একটি ডিরেক্টরি বা ফোল্ডার বোঝায়। বাকি নয়টি অক্ষর সুন্দরভাবে তিনটির তিনটি করে দলে ভাগ থাকে: ফাইলের মালিক (owner), নির্ধারিত গ্রুপ (group) এবং মেশিনের অন্যান্য সব ব্যবহারকারীর (others) অনুমতি।"
+        },
+        {
+          "id": "p3",
+          "order": 3,
+          "english": "Inside each group, r grants read access, w permits editing or deleting content, and x allows executing a script or entering a directory. Administrators frequently represent these rights as octal numbers: 4 for read, 2 for write, and 1 for execute. Adding them together yields concise settings such as 755 for public programs or 600 for private SSH keys.",
+          "bangla": "প্রতিটি দলের ভেতরে r মানে পড়ার অনুমতি, w মানে সম্পাদনা বা মুছে ফেলার অধিকার এবং x মানে স্ক্রিপ্ট চালানো বা ডিরেক্টরিতে প্রবেশের অনুমতি। সিস্টেম অ্যাডমিনিস্ট্রেটররা প্রায়ই এগুলোকে অক্টাল সংখ্যায় প্রকাশ করেন: পড়ার জন্য ৪, লেখার জন্য ২ এবং চালানোর জন্য ১। এগুলো যোগ করলে পাবলিক প্রোগ্রামের জন্য ৭৫৫ অথবা ব্যক্তিগত SSH কী-এর জন্য ৬০০-এর মতো সংক্ষিপ্ত মান পাওয়া যায়।"
+        },
+        {
+          "id": "p4",
+          "order": 4,
+          "english": "Following the principle of least privilege matters more than memorizing shortcuts. Instead of typing chmod 777 when a script fails to run, check which user owns the file and grant only the minimum permissions actually required.",
+          "bangla": "শর্টকাট মুখস্থ করার চেয়ে সর্বনিম্ন প্রয়োজনীয় অনুমতির নীতি (least privilege) মেনে চলা বেশি গুরুত্বপূর্ণ। কোনো স্ক্রিপ্ট না চললে সঙ্গে সঙ্গে chmod 777 টাইপ করার বদলে কোন ব্যবহারকারী ফাইলটির মালিক তা যাচাই করুন এবং কেবল প্রকৃতপক্ষে প্রয়োজনীয় সর্বনিম্ন অনুমতি দিন।"
+        }
+      ],
+      "importantVocabulary": [
+        {
+          "word": "mysterious",
+          "partOfSpeech": "adjective",
+          "banglaMeaning": "রহস্যময় বা দুর্বোধ্য",
+          "banglaPronunciation": "মিস্টিরিআস",
+          "contextNote": "প্রথম দেখায় সহজে বোঝা যায় না এমন।"
+        },
+        {
+          "word": "accidental",
+          "partOfSpeech": "adjective",
+          "banglaMeaning": "দুর্ঘটনাবশত বা অনিচ্ছাকৃত",
+          "banglaPronunciation": "অ্যাক্সিডেন্টাল",
+          "contextNote": "ইচ্ছা করে নয়, ভুলবশত ঘটে যাওয়া।"
+        },
+        {
+          "word": "assigned",
+          "partOfSpeech": "adjective",
+          "banglaMeaning": "নির্ধারিত বা বরাদ্দকৃত",
+          "banglaPronunciation": "অ্যাসাইন্ড",
+          "contextNote": "কোনো নির্দিষ্ট ফাইল বা কাজের সঙ্গে যুক্ত করা।"
+        },
+        {
+          "word": "executing",
+          "partOfSpeech": "verb",
+          "banglaMeaning": "চালানো বা কার্যকর করা",
+          "banglaPronunciation": "এক্সিকিউটিং",
+          "contextNote": "কোনো প্রোগ্রাম বা স্ক্রিপ্ট রান করা।"
+        },
+        {
+          "word": "privilege",
+          "partOfSpeech": "noun",
+          "banglaMeaning": "বিশেষ অধিকার বা প্রবেশাধিকার",
+          "banglaPronunciation": "প্রিভিলেজ",
+          "contextNote": "সিস্টেমে নির্দিষ্ট কাজ করার অনুমোদিত ক্ষমতা।"
+        },
+        {
+          "word": "minimum",
+          "partOfSpeech": "adjective",
+          "banglaMeaning": "সর্বনিম্ন বা ন্যূনতম",
+          "banglaPronunciation": "মিনিমাম",
+          "contextNote": "কাজ চলার জন্য সবচেয়ে কম যা প্রয়োজন।"
+        }
+      ],
+      "comprehensionQuestions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "prompt": "What does the very first character 'd' in a permission string indicate?",
+          "options": [
+            "The file has been deleted",
+            "The entry is a directory rather than a regular file",
+            "Only administrators may view the file",
+            "The file contains database records"
+          ],
+          "correctAnswer": "The entry is a directory rather than a regular file",
+          "explanationBangla": "দ্বিতীয় অনুচ্ছেদে বলা হয়েছে, প্রথম অক্ষরে 'd' থাকলে সেটি ডিরেক্টরি বোঝায়, আর হাইফেন থাকলে সাধারণ ফাইল।"
+        },
+        {
+          "id": "q2",
+          "type": "true_false",
+          "prompt": "True or False: Typing chmod 777 is recommended whenever a script refuses to run.",
+          "options": ["True", "False"],
+          "correctAnswer": "False",
+          "explanationBangla": "চতুর্থ অনুচ্ছেদে সতর্ক করা হয়েছে—chmod 777 দেওয়ার বদলে মালিকানা যাচাই করে শুধু প্রয়োজনীয় সর্বনিম্ন অনুমতি দেওয়া উচিত।"
+        },
+        {
+          "id": "q3",
+          "type": "fill_blank",
+          "prompt": "In octal permission numbers, 4 stands for read, 2 for write, and 1 for _____.",
+          "correctAnswer": "execute",
+          "acceptableAnswers": ["execute", "executing"],
+          "explanationBangla": "তৃতীয় অনুচ্ছেদ অনুযায়ী, ৪ = read, ২ = write এবং ১ = execute।"
+        },
+        {
+          "id": "q4",
+          "type": "find_meaning",
+          "prompt": "What does 'principle of least privilege' mean in paragraph 4?",
+          "options": [
+            "Giving users only the minimum access needed to complete their task",
+            "Giving everyone full write access to save time",
+            "Removing all directories from a shared server",
+            "Hiding terminal commands from new developers"
+          ],
+          "correctAnswer": "Giving users only the minimum access needed to complete their task",
+          "explanationBangla": "'Least privilege' নীতির অর্থ হলো কাজ সম্পাদনের জন্য কেবল যতটুকু ন্যূনতম অনুমতি দরকার ঠিক ততটুকুই দেওয়া।"
+        },
+        {
+          "id": "q5",
+          "type": "sentence_understanding",
+          "prompt": "Why would a private SSH key receive permission 600 instead of 755?",
+          "options": [
+            "So every user on the server can execute it",
+            "So only the file owner can read and edit it, keeping others out",
+            "So the kernel deletes it after reboot",
+            "Because 600 converts text files into folders"
+          ],
+          "correctAnswer": "So only the file owner can read and edit it, keeping others out",
+          "explanationBangla": "৬ (৪+২) মানে শুধু মালিক পড়তে ও লিখতে পারবেন, আর বাকি দুটি ০ মানে গ্রুপ ও অন্যদের কোনো অনুমতি নেই।"
+        },
+        {
+          "id": "q6",
+          "type": "short_answer",
+          "prompt": "What are the three user groups represented by the nine permission characters?",
+          "correctAnswer": "Owner, group, and others",
+          "acceptableAnswers": ["owner, group, others", "owner, group, and others", "file owner, assigned group, other users"],
+          "keywords": ["owner", "group", "other"],
+          "explanationBangla": "দ্বিতীয় অনুচ্ছেদে বলা হয়েছে নয়টি অক্ষর যথাক্রমে ফাইলের মালিক (owner), নির্ধারিত গ্রুপ (group) এবং অন্যান্য ব্যবহারকারী (others)-দের বোঝায়।"
+        }
+      ],
+      "writingPrompt": "Explain in 3 to 4 sentences why giving chmod 777 to every file on a shared server creates risk.",
+      "writingPromptBangla": "একটি শেয়ার্ড সার্ভারে সব ফাইলকে chmod 777 অনুমতি দিলে কেন ঝুঁকি তৈরি হয়—তা ৩ থেকে ৪টি ইংরেজি বাক্যে লিখুন।",
+      "writingGuidanceBangla": "'any user', 'modify or delete', 'security risk', 'least privilege' শব্দগুচ্ছ ব্যবহার করতে পারেন।",
+      "tags": ["linux", "terminal", "permissions", "chmod", "upper-intermediate"]
+    },
+    {
+      "id": "read-cybersecurity-01",
+      "title": "How Phishing Attacks Trick Even Careful Readers",
+      "banglaTitle": "ফিশিং আক্রমণ কীভাবে সতর্ক পাঠকদেরও বিভ্রান্ত করে",
+      "categorySlug": "cybersecurity",
+      "difficulty": "upper_intermediate",
+      "cefrLevel": "B2",
+      "estimatedMinutes": 5,
+      "summaryEnglish": "Recognizing psychological urgency and lookalike domains used in modern phishing campaigns.",
+      "summaryBangla": "আধুনিক ফিশিং আক্রমণে ব্যবহৃত মনস্তাত্ত্বিক তাড়াহুড়ো ও নকল ডোমেইন চেনার কার্যকর উপায়।",
+      "paragraphs": [
+        {
+          "id": "p1",
+          "order": 1,
+          "english": "Most security breaches do not begin with dramatic code-breaking in dark rooms. Instead, they start with a routine email or text message designed to exploit human emotion. Phishing attackers rely on artificial urgency—claiming your bank account will freeze within two hours unless you verify your password immediately.",
+          "bangla": "অধিকাংশ সাইবার নিরাপত্তা লঙ্ঘনই কোনো অন্ধকার ঘরের নাটকীয় কোড ভেঙে শুরু হয় না। বরং এগুলো শুরু হয় মানুষের আবেগকে কাজে লাগানোর জন্য তৈরি সাধারণ ইমেইল বা টেক্সট বার্তা দিয়ে। ফিশিং আক্রমণকারীরা কৃত্রিম তাড়াহুড়ো তৈরি করে—দাবি করে যে আপনি এখনই পাসওয়ার্ড যাচাই না করলে দুই ঘণ্টার মধ্যে আপনার ব্যাংক অ্যাকাউন্ট বন্ধ হয়ে যাবে।"
+        },
+        {
+          "id": "p2",
+          "order": 2,
+          "english": "Visual polish makes modern deception harder to spot. Attackers copy official brand logos, footer links, and polite wording from real companies. Then they register lookalike domains that swap a single letter, such as replacing a lowercase 'l' with an uppercase 'I', hoping busy readers will glance over the address bar.",
+          "bangla": "চকচকে নকশা আধুনিক প্রতারণাকে ধরা আরও কঠিন করে তোলে। আক্রমণকারীরা আসল কোম্পানির লোগো, ফুটার লিংক ও ভদ্র ভাষা হুবহু নকল করে। এরপর তারা এমন সাদৃশ্যপূর্ণ ডোমেইন নিবন্ধন করে যেখানে একটি অক্ষর বদলে দেওয়া হয়—যেমন ছোট হাতের 'l'-এর বদলে বড় হাতের 'I'—যাতে ব্যস্ত পাঠকেরা ঠিকানার দিকে ভালোভাবে না তাকান।"
+        },
+        {
+          "id": "p3",
+          "order": 3,
+          "english": "Defending yourself requires calm verification habits rather than memorizing every scam template. Never click login links inside unexpected alerts. Instead, open a fresh browser tab, type the service's trusted website manually, or use your saved bookmark to check whether any notice truly exists.",
+          "bangla": "নিজেকে রক্ষা করতে প্রতিটি প্রতারণার নমুনা মুখস্থ করার চেয়ে শান্তভাবে যাচাই করার অভ্যাস গড়ে তোলা বেশি জরুরি। অপ্রত্যাশিত সতর্কবার্তার ভেতরের লগইন লিংকে কখনো ক্লিক করবেন না। বরং ব্রাউজারে নতুন ট্যাব খুলে বিশ্বস্ত ওয়েবসাইটের ঠিকানা নিজে টাইপ করুন অথবা সংরক্ষিত বুকমার্ক দিয়ে ঢুকে দেখুন আসলেই কোনো নোটিশ আছে কি না।"
+        },
+        {
+          "id": "p4",
+          "order": 4,
+          "english": "Enabling multi-factor authentication adds a crucial second lock. Even if a clever decoy page captures a password, an attacker without your hardware key or authenticator code still hits a dead end.",
+          "bangla": "মাল্টি-ফ্যাক্টর অথেনটিকেশন চালু রাখলে নিরাপত্তার একটি গুরুত্বপূর্ণ দ্বিতীয় তালা যুক্ত হয়। কোনো চতুর নকল পেজ আপনার পাসওয়ার্ড হাতিয়ে নিলেও আপনার হার্ডওয়্যার কী বা অথেনটিকেটর কোড ছাড়া আক্রমণকারী আর এগোতে পারে না।"
+        }
+      ],
+      "importantVocabulary": [
+        {
+          "word": "breaches",
+          "partOfSpeech": "noun",
+          "banglaMeaning": "নিরাপত্তা লঙ্ঘন বা তথ্য ফাঁস",
+          "banglaPronunciation": "ব্রিচেস",
+          "contextNote": "অননুমোদিত প্রবেশের মাধ্যমে নিরাপত্তা ব্যবস্থা ভেঙে পড়া।"
+        },
+        {
+          "word": "exploit",
+          "partOfSpeech": "verb",
+          "banglaMeaning": "দুর্বলতার সুযোগ নেওয়া",
+          "banglaPronunciation": "এক্সপ্লয়েট",
+          "contextNote": "অসৎ উদ্দেশ্যে কারও ভয় বা অসতর্কতাকে কাজে লাগানো।"
+        },
+        {
+          "word": "artificial",
+          "partOfSpeech": "adjective",
+          "banglaMeaning": "কৃত্রিম বা বানানো",
+          "banglaPronunciation": "আর্টিফিশিয়াল",
+          "contextNote": "বাস্তবে জরুরি না হলেও চাপ সৃষ্টি করতে তৈরি করা।"
+        },
+        {
+          "word": "deception",
+          "partOfSpeech": "noun",
+          "banglaMeaning": "প্রতারণা বা ছলনা",
+          "banglaPronunciation": "ডিসেপশন",
+          "contextNote": "সত্য গোপন করে ভুল বিশ্বাস জন্ম দেওয়ার কাজ।"
+        },
+        {
+          "word": "crucial",
+          "partOfSpeech": "adjective",
+          "banglaMeaning": "অত্যন্ত গুরুত্বপূর্ণ বা নির্ণায়ক",
+          "banglaPronunciation": "ক্রুশাল",
+          "contextNote": "নিরাপত্তা বা সাফল্যের জন্য অপরিহার্য।"
+        },
+        {
+          "word": "decoy",
+          "partOfSpeech": "noun",
+          "banglaMeaning": "ফাঁদ বা নকল প্রলোভন",
+          "banglaPronunciation": "ডিকয়",
+          "contextNote": "আসল জিনিসের মতো দেখতে তৈরি করা ভুয়া ওয়েবপেজ।"
+        }
+      ],
+      "comprehensionQuestions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "prompt": "Why do phishing messages often include strict two-hour deadlines?",
+          "options": [
+            "Because bank servers shut down every two hours",
+            "To create panic and rush the reader into skipping careful checks",
+            "To help customers save electricity",
+            "Because email providers delete older messages automatically"
+          ],
+          "correctAnswer": "To create panic and rush the reader into skipping careful checks",
+          "explanationBangla": "প্রথম অনুচ্ছেদে বলা হয়েছে, আক্রমণকারীরা কৃত্রিম তাড়াহুড়ো তৈরি করে মানুষের আবেগকে কাজে লাগায় যাতে পাঠক যাচাই না করেই পাসওয়ার্ড দিয়ে দেন।"
+        },
+        {
+          "id": "q2",
+          "type": "true_false",
+          "prompt": "True or False: Clicking the login button inside an urgent alert email is safe as long as the company logo looks authentic.",
+          "options": ["True", "False"],
+          "correctAnswer": "False",
+          "explanationBangla": "দ্বিতীয় ও তৃতীয় অনুচ্ছেদ অনুযায়ী, আক্রমণকারীরা আসল লোগো নকল করে; তাই অপ্রত্যাশিত সতর্কবার্তার লিংকে ক্লিক করা নিরাপদ নয়।"
+        },
+        {
+          "id": "q3",
+          "type": "fill_blank",
+          "prompt": "Enabling multi-factor _____ adds a crucial second lock beyond your password.",
+          "correctAnswer": "authentication",
+          "acceptableAnswers": ["authentication", "verification"],
+          "explanationBangla": "চতুর্থ অনুচ্ছেদে ব্যবহৃত শব্দগুচ্ছটি হলো 'multi-factor authentication'।"
+        },
+        {
+          "id": "q4",
+          "type": "find_meaning",
+          "prompt": "What is a 'decoy page' in paragraph 4?",
+          "options": [
+            "A fake website built to imitate a real one and steal credentials",
+            "A blank browser page shown offline",
+            "An official password reset help article",
+            "A bookmark folder inside Chrome"
+          ],
+          "correctAnswer": "A fake website built to imitate a real one and steal credentials",
+          "explanationBangla": "'Decoy page' হলো প্রতারকদের তৈরি নকল ওয়েবপেজ যা আসল সাইটের মতো সেজে তথ্য চুরি করে।"
+        },
+        {
+          "id": "q5",
+          "type": "sentence_understanding",
+          "prompt": "What is the safest way to verify an unexpected account warning?",
+          "options": [
+            "Reply directly to the email with your phone number",
+            "Open a new tab and visit the official site using your own typed address or bookmark",
+            "Forward the link to five coworkers to test it",
+            "Disable your authenticator app temporarily"
+          ],
+          "correctAnswer": "Open a new tab and visit the official site using your own typed address or bookmark",
+          "explanationBangla": "তৃতীয় অনুচ্ছেদে বলা হয়েছে—নতুন ট্যাব খুলে নিজে বিশ্বস্ত ঠিকানা টাইপ করে বা বুকমার্ক ব্যবহার করে সাইটে প্রবেশ করাই নিরাপদ।"
+        },
+        {
+          "id": "q6",
+          "type": "short_answer",
+          "prompt": "Give one trick mentioned in paragraph 2 that attackers use to create lookalike domains.",
+          "correctAnswer": "Swapping a single letter, such as lowercase l with uppercase I",
+          "acceptableAnswers": ["swapping a letter", "replacing l with i", "lookalike letters", "swap a single letter"],
+          "keywords": ["letter", "swap", "l", "i"],
+          "explanationBangla": "দ্বিতীয় অনুচ্ছেদ অনুযায়ী, তারা ডোমেইনের একটি অক্ষর বদলে দেয় (যেমন ছোট হাতের 'l'-এর বদলে বড় হাতের 'I')।"
+        }
+      ],
+      "writingPrompt": "Write a short checklist of 3 practical rules you will follow before entering a password online.",
+      "writingPromptBangla": "অনলাইনে পাসওয়ার্ড দেয়ার আগে আপনি মেনে চলবেন—এমন ৩টি বাস্তব নিয়মের একটি সংক্ষিপ্ত তালিকা ইংরেজিতে লিখুন।",
+      "writingGuidanceBangla": "আদেশমূলক বা সংকল্পমূলক বাক্য লিখুন (যেমন: Always check the full domain name before typing a password)।",
+      "tags": ["security", "phishing", "mfa", "upper-intermediate"]
+    },
+    {
+      "id": "read-career-01",
+      "title": "Writing Clear Status Updates for Remote Teams",
+      "banglaTitle": "রিমোট টিমের জন্য স্পষ্ট কাজের আপডেট লেখার কৌশল",
+      "categorySlug": "career-and-professional-life",
+      "difficulty": "intermediate",
+      "cefrLevel": "B1",
+      "estimatedMinutes": 4,
+      "summaryEnglish": "How concise asynchronous updates build trust, reduce unnecessary meetings, and unblock teammates.",
+      "summaryBangla": "সংক্ষিপ্ত ও সুস্পষ্ট লিখিত আপডেট কীভাবে আস্থা তৈরি করে, অপ্রয়োজনীয় মিটিং কমায় এবং টিমের কাজের বাধা দূর করে।",
+      "paragraphs": [
+        {
+          "id": "p1",
+          "order": 1,
+          "english": "In remote and hybrid workplaces, teammates often work across different schedules or time zones. When someone writes only 'Still working on it' in a chat channel, managers and colleagues cannot tell whether a task is nearly finished or stuck behind a technical problem.",
+          "bangla": "রিমোট ও হাইব্রিড কর্মক্ষেত্রে সহকর্মীরা প্রায়ই ভিন্ন সময়সূচি বা টাইম জোনে কাজ করেন। কেউ যখন চ্যাট চ্যানেলে শুধু 'Still working on it' লিখে দেন, তখন ম্যানেজার বা সহকর্মীরা বুঝতে পারেন না কাজটি প্রায় শেষ নাকি কোনো কারিগরি সমস্যায় আটকে আছে।"
+        },
+        {
+          "id": "p2",
+          "order": 2,
+          "english": "An effective written update answers three simple questions in under five lines: what moved forward, what comes next, and whether any blocker needs input. Sharing concrete facts—such as 'Completed the login form validation; testing mobile layout this afternoon'—replaces vague guesses with clarity.",
+          "bangla": "একটি কার্যকর লিখিত আপডেট পাঁচ লাইনের কম কথায় তিনটি সহজ প্রশ্নের উত্তর দেয়: কী কাজ এগিয়েছে, পরের ধাপ কী এবং কোনো বাধার জন্য অন্যের সাহায্য লাগবে কি না। অস্পষ্ট অনুমানের বদলে সুনির্দিষ্ট তথ্য—যেমন 'লগইন ফর্ম যাচাই শেষ করেছি; বিকেলে মোবাইল লেআউট পরীক্ষা করছি'—কাজে স্বচ্ছতা আনে।"
+        },
+        {
+          "id": "p3",
+          "order": 3,
+          "english": "Raising blockers early is a mark of professionalism, not weakness. Instead of waiting silently until a deadline arrives, explain what you already tried and name the specific decision or access you need. That gives teammates everything required to help quickly.",
+          "bangla": "কাজের বাধা শুরুতেই জানিয়ে দেওয়া দুর্বলতা নয়, বরং পেশাদারিত্বের পরিচয়। সময়সীমা শেষ হওয়া পর্যন্ত চুপ করে অপেক্ষা না করে আপনি ইতিমধ্যে কী চেষ্টা করেছেন তা জানান এবং কোন নির্দিষ্ট সিদ্ধান্ত বা প্রবেশাধিকার দরকার তা উল্লেখ করুন। এতে সহকর্মীরা দ্রুত সাহায্য করার প্রয়োজনীয় সব তথ্য পেয়ে যান।"
+        },
+        {
+          "id": "p4",
+          "order": 4,
+          "english": "Clear asynchronous communication respects everyone's deep-focus hours. Teams that master thoughtful updates spend less time in repetitive status calls and more time building meaningful work.",
+          "bangla": "স্পষ্ট অ্যাসিঙ্ক্রোনাস যোগাযোগ প্রত্যেকের গভীর মনোযোগের সময়কে সম্মান জানায়। যেসব দল যত্নশীল আপডেট লিখতে দক্ষ, তারা পুনরাবৃত্তিমূলক স্ট্যাটাস মিটিংয়ে কম সময় নষ্ট করে অর্থবহ কাজে বেশি সময় দিতে পারে।"
+        }
+      ],
+      "importantVocabulary": [
+        {
+          "word": "colleagues",
+          "partOfSpeech": "noun",
+          "banglaMeaning": "সহকর্মীরা",
+          "banglaPronunciation": "কলিগস",
+          "contextNote": "একই প্রতিষ্ঠানে বা দলে একসঙ্গে কাজ করা ব্যক্তিরা।"
+        },
+        {
+          "word": "concrete",
+          "partOfSpeech": "adjective",
+          "banglaMeaning": "সুনির্দিষ্ট ও বাস্তব",
+          "banglaPronunciation": "কনক্রিট",
+          "contextNote": "অস্পষ্ট ধারণার বদলে পরিষ্কার ও যাচাইযোগ্য তথ্য।"
+        },
+        {
+          "word": "blocker",
+          "partOfSpeech": "noun",
+          "banglaMeaning": "কাজের গতি থামিয়ে দেওয়া বাধা",
+          "banglaPronunciation": "ব্লকার",
+          "contextNote": "যে সমস্যার সমাধান না হলে কাজ এগোনো যায় না।"
+        },
+        {
+          "word": "professionalism",
+          "partOfSpeech": "noun",
+          "banglaMeaning": "পেশাদারিত্ব",
+          "banglaPronunciation": "প্রফেশনালিজম",
+          "contextNote": "কর্মক্ষেত্রে দায়িত্বশীল, পরিপক্ব ও নির্ভরযোগ্য আচরণ।"
+        },
+        {
+          "word": "asynchronous",
+          "partOfSpeech": "adjective",
+          "banglaMeaning": "একই সময়ে উপস্থিত না থেকেও সম্পন্ন হওয়া",
+          "banglaPronunciation": "অ্যাসিঙ্ক্রোনাস",
+          "contextNote": "যেখানে সবাই একসাথে লাইভে না থেকেও লিখিতভাবে যোগাযোগ করেন।"
+        },
+        {
+          "word": "repetitive",
+          "partOfSpeech": "adjective",
+          "banglaMeaning": "পুনরাবৃত্তিমূলক বা একঘেয়ে",
+          "banglaPronunciation": "রিপিটিটিভ",
+          "contextNote": "একই কথা বা কাজ বারবার হতে থাকা।"
+        }
+      ],
+      "comprehensionQuestions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "prompt": "Why is 'Still working on it' considered an unhelpful status update?",
+          "options": [
+            "It is written in lowercase letters",
+            "It does not explain what progress was made or whether a problem is blocking completion",
+            "It uses too many technical symbols",
+            "It is longer than five lines"
+          ],
+          "correctAnswer": "It does not explain what progress was made or whether a problem is blocking completion",
+          "explanationBangla": "প্রথম অনুচ্ছেদ অনুযায়ী, শুধু 'Still working on it' লিখলে বোঝা যায় না কাজ কতদূর এগিয়েছে বা কোনো সমস্যায় আটকে আছে কি না।"
+        },
+        {
+          "id": "q2",
+          "type": "true_false",
+          "prompt": "True or False: Waiting silently until a deadline before mentioning a blocker shows strong professionalism.",
+          "options": ["True", "False"],
+          "correctAnswer": "False",
+          "explanationBangla": "তৃতীয় অনুচ্ছেদে স্পষ্ট বলা হয়েছে, চুপ করে শেষ দিন পর্যন্ত অপেক্ষা না করে আগেই বাধা জানানো পেশাদারিত্বের লক্ষণ।"
+        },
+        {
+          "id": "q3",
+          "type": "fill_blank",
+          "prompt": "Clear asynchronous communication respects everyone's deep-focus _____.",
+          "correctAnswer": "hours",
+          "acceptableAnswers": ["hours", "time"],
+          "explanationBangla": "চতুর্থ অনুচ্ছেদে বলা হয়েছে, স্পষ্ট যোগাযোগ সবার গভীর মনোযোগের সময়কে ('deep-focus hours') সম্মান করে।"
+        },
+        {
+          "id": "q4",
+          "type": "find_meaning",
+          "prompt": "In paragraph 2, what does 'concrete facts' mean?",
+          "options": [
+            "Specific, observable details rather than vague statements",
+            "Heavy building materials used in offices",
+            "Private salary documents",
+            "Questions without answers"
+          ],
+          "correctAnswer": "Specific, observable details rather than vague statements",
+          "explanationBangla": "এখানে 'concrete facts' অর্থ অস্পষ্ট কথার বদলে পরিষ্কার, বাস্তব ও সুনির্দিষ্ট তথ্য।"
+        },
+        {
+          "id": "q5",
+          "type": "sentence_understanding",
+          "prompt": "What should you include when asking a teammate for help with a blocker?",
+          "options": [
+            "A request for a two-hour video meeting right away",
+            "What you already tested and the exact decision or access you need",
+            "Only a single emoji in the chat",
+            "Your entire weekly calendar"
+          ],
+          "correctAnswer": "What you already tested and the exact decision or access you need",
+          "explanationBangla": "তৃতীয় অনুচ্ছেদ অনুযায়ী, আপনি কী চেষ্টা করেছেন এবং কোন নির্দিষ্ট সিদ্ধান্ত বা অ্যাক্সেস লাগবে তা উল্লেখ করলে সহকর্মীরা দ্রুত সাহায্য করতে পারেন।"
+        },
+        {
+          "id": "q6",
+          "type": "short_answer",
+          "prompt": "How many questions should an effective status update answer in under five lines?",
+          "correctAnswer": "Three simple questions",
+          "acceptableAnswers": ["three", "3", "three questions", "three simple questions"],
+          "keywords": ["three", "3"],
+          "explanationBangla": "দ্বিতীয় অনুচ্ছেদ অনুযায়ী কার্যকর আপডেট তিনটি সহজ প্রশ্নের ('three simple questions') উত্তর দেয়।"
+        }
+      ],
+      "writingPrompt": "Write a realistic 3-line work or study status update telling a teammate what you finished today, what you will do next, and any small blocker.",
+      "writingPromptBangla": "আজ আপনি কী শেষ করেছেন, এরপর কী করবেন এবং কোনো ছোট বাধা আছে কি না—তা জানিয়ে একজন সহকর্মীর উদ্দেশ্যে ৩ লাইনের বাস্তবসম্মত ইংরেজি আপডেট লিখুন।",
+      "writingGuidanceBangla": "Done / Next / Blocker কাঠামো অনুসরণ করে সংক্ষিপ্ত ও পরিষ্কার বাক্যে লিখুন।",
+      "tags": ["career", "remote-work", "communication", "intermediate"]
+    }
+  ]
+}

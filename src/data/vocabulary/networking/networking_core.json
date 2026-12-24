@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "datasetId": "orvy-networking-starter-v1",
+  "name": "Networking & Protocols Core",
+  "version": "1.0.0",
+  "sourceName": "ORVY Starter Vocabulary Pack",
+  "sourceLicense": "CC0-1.0",
+  "exportedAt": "2026-12-05T00:00:00.000Z",
+  "words": [
+    {
+      "headword": "Protocol",
+      "pronunciation": "proh-tuh-kol",
+      "phoneticUk": "/ˈprəʊ.tə.kɒl/",
+      "phoneticUs": "/ˈproʊ.t̬ə.kɑːl/",
+      "difficulty": "intermediate",
+      "cefrLevel": "B2",
+      "categorySlugs": ["networking", "web-development", "formal-english", "nouns"],
+      "tags": ["standards", "communication"],
+      "verificationStatus": "needs_review",
+      "meanings": [
+        {
+          "partOfSpeech": "noun",
+          "definition": "A formal set of rules governing how data is formatted, transmitted, and received across a network.",
+          "banglaMeanings": ["নিয়মাবলি", "প্রোটোকল", "যোগাযোগের নির্দিষ্ট বিধি"],
+          "synonyms": ["standard", "specification", "convention"],
+          "antonyms": [],
+          "register": "technical",
+          "verificationStatus": "needs_review",
+          "examples": [
+            {
+              "sentence": "HTTPS is a secure protocol used for web communication.",
+              "banglaTranslation": "এইচটিটিপিএস হলো ওয়েব যোগাযোগের জন্য ব্যবহৃত একটি নিরাপদ প্রোটোকল।"
+            }
+          ]
+        }
+      ],
+      "forms": [
+        { "form": "protocols", "formType": "plural" }
+      ]
+    },
+    {
+      "headword": "Bandwidth",
+      "pronunciation": "band-width",
+      "phoneticUk": "/ˈbænd.wɪdθ/",
+      "phoneticUs": "/ˈbænd.wɪtθ/",
+      "difficulty": "intermediate",
+      "cefrLevel": "B2",
+      "categorySlugs": ["networking", "computer-fundamentals", "nouns"],
+      "tags": ["capacity", "network"],
+      "verificationStatus": "needs_review",
+      "meanings": [
+        {
+          "partOfSpeech": "noun",
+          "definition": "The maximum rate of data transfer across a given network path in a given amount of time.",
+          "banglaMeanings": ["তথ্য পরিবহন ক্ষমতা", "ব্যান্ডউইথ"],
+          "synonyms": ["capacity", "throughput"],
+          "antonyms": [],
+          "register": "technical",
+          "verificationStatus": "needs_review",
+          "examples": [
+            {
+              "sentence": "High-definition video streaming requires substantial bandwidth.",
+              "banglaTranslation": "উচ্চমানের ভিডিও স্ট্রিমিংয়ের জন্য পর্যাপ্ত ব্যান্ডউইথ প্রয়োজন।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "headword": "Port",
+      "pronunciation": "pawrt",
+      "phoneticUk": "/pɔːt/",
+      "phoneticUs": "/pɔːrt/",
+      "difficulty": "elementary",
+      "cefrLevel": "B1",
+      "categorySlugs": ["networking", "travel", "nouns"],
+      "tags": ["multi-meaning", "network"],
+      "verificationStatus": "needs_review",
+      "meanings": [
+        {
+          "partOfSpeech": "noun",
+          "definition": "A logical communication endpoint identified by a number in an operating system or network protocol.",
+          "banglaMeanings": ["নেটওয়ার্ক সংযোগ নম্বর", "পোর্ট"],
+          "contextNote": "Computer Networking",
+          "synonyms": ["endpoint", "channel"],
+          "antonyms": [],
+          "register": "technical",
+          "verificationStatus": "needs_review",
+          "examples": [
+            {
+              "sentence": "The local development server listens on port 3000.",
+              "banglaTranslation": "লোকাল ডেভেলপমেন্ট সার্ভার পোর্ট ৩০০০-এ সংযোগ গ্রহণ করে।"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": "noun",
+          "definition": "A town or city with a harbor where ships load or unload cargo and passengers.",
+          "banglaMeanings": ["বন্দর", "সমুদ্রবন্দর"],
+          "contextNote": "Travel & Geography",
+          "synonyms": ["harbor", "dock"],
+          "antonyms": [],
+          "register": "neutral",
+          "verificationStatus": "needs_review",
+          "examples": [
+            {
+              "sentence": "The cargo ship arrived at the port before sunrise.",
+              "banglaTranslation": "মালবাহী জাহাজটি সূর্যোদয়ের আগেই বন্দরে পৌঁছেছিল।"
+            }
+          ]
+        }
+      ],
+      "forms": [
+        { "form": "ports", "formType": "plural" }
+      ]
+    }
+  ]
+}

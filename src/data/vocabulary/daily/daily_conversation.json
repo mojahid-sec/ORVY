@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "datasetId": "orvy-daily-starter-v1",
+  "name": "Daily Conversation & Core Expressions",
+  "version": "1.0.0",
+  "sourceName": "ORVY Starter Vocabulary Pack",
+  "sourceLicense": "CC0-1.0",
+  "exportedAt": "2026-12-05T00:00:00.000Z",
+  "words": [
+    {
+      "headword": "Beautiful",
+      "pronunciation": "byoo-tuh-fuhl",
+      "phoneticUk": "/ˈbjuː.tɪ.fəl/",
+      "phoneticUs": "/ˈbjuː.t̬ə.fəl/",
+      "difficulty": "beginner",
+      "cefrLevel": "A1",
+      "categorySlugs": ["daily-conversation", "common-english-words", "adjectives"],
+      "tags": ["descriptive", "everyday"],
+      "verificationStatus": "needs_review",
+      "meanings": [
+        {
+          "partOfSpeech": "adjective",
+          "definition": "Pleasing the senses or mind aesthetically; very attractive or lovely.",
+          "banglaMeanings": ["সুন্দর", "মনোরম", "চমৎকার"],
+          "synonyms": ["lovely", "attractive", "gorgeous", "stunning"],
+          "antonyms": ["ugly", "unattractive"],
+          "register": "neutral",
+          "verificationStatus": "needs_review",
+          "examples": [
+            {
+              "sentence": "She has a beautiful voice.",
+              "banglaTranslation": "তার কণ্ঠস্বর সুন্দর।"
+            },
+            {
+              "sentence": "We walked through a beautiful garden in the morning.",
+              "banglaTranslation": "আমরা সকালে একটি মনোরম বাগানের ভেতর দিয়ে হেঁটেছিলাম।"
+            }
+          ]
+        }
+      ],
+      "forms": [
+        { "form": "more beautiful", "formType": "comparative" },
+        { "form": "most beautiful", "formType": "superlative" },
+        { "form": "beautifully", "formType": "adverb_form" },
+        { "form": "beauty", "formType": "noun_form" }
+      ]
+    },
+    {
+      "headword": "Grateful",
+      "pronunciation": "grayt-fuhl",
+      "phoneticUk": "/ˈɡreɪt.fəl/",
+      "phoneticUs": "/ˈɡreɪt.fəl/",
+      "difficulty": "elementary",
+      "cefrLevel": "B1",
+      "categorySlugs": ["daily-conversation", "emotions", "adjectives"],
+      "tags": ["politeness", "feelings"],
+      "verificationStatus": "needs_review",
+      "meanings": [
+        {
+          "partOfSpeech": "adjective",
+          "definition": "Feeling or showing an appreciation of kindness; thankful.",
+          "banglaMeanings": ["কৃতজ্ঞ", "ধন্যবাদজ্ঞাপক"],
+          "synonyms": ["thankful", "appreciative", "obliged"],
+          "antonyms": ["ungrateful", "thankless"],
+          "register": "neutral",
+          "verificationStatus": "needs_review",
+          "examples": [
+            {
+              "sentence": "I am deeply grateful for your timely help.",
+              "banglaTranslation": "আপনার সময়মতো সাহায্যের জন্য আমি গভীরভাবে কৃতজ্ঞ।"
+            }
+          ]
+        }
+      ],
+      "forms": [
+        { "form": "gratefully", "formType": "adverb_form" },
+        { "form": "gratitude", "formType": "noun_form" }
+      ]
+    },
+    {
+      "headword": "Journey",
+      "pronunciation": "jur-nee",
+      "phoneticUk": "/ˈdʒɜː.ni/",
+      "phoneticUs": "/ˈdʒɝː.ni/",
+      "difficulty": "beginner",
+      "cefrLevel": "A2",
+      "categorySlugs": ["travel", "daily-conversation", "nouns"],
+      "tags": ["travel", "movement"],
+      "verificationStatus": "needs_review",
+      "meanings": [
+        {
+          "partOfSpeech": "noun",
+          "definition": "An act of traveling from one place to another, especially over a long distance.",
+          "banglaMeanings": ["ভ্রমণ", "যাত্রা", "সফর"],
+          "synonyms": ["trip", "voyage", "expedition"],
+          "antonyms": ["stay", "stop"],
+          "register": "neutral",
+          "verificationStatus": "needs_review",
+          "examples": [
+            {
+              "sentence": "The train journey across the valley took four hours.",
+              "banglaTranslation": "উপত্যকা পেরিয়ে ট্রেন যাত্রায় চার ঘণ্টা সময় লেগেছিল।"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": "verb",
+          "definition": "To travel somewhere.",
+          "banglaMeanings": ["ভ্রমণ করা", "যাত্রা করা"],
+          "synonyms": ["travel", "voyage"],
+          "antonyms": ["remain"],
+          "register": "formal",
+          "verificationStatus": "needs_review",
+          "examples": [
+            {
+              "sentence": "They journeyed north before winter arrived.",
+              "banglaTranslation": "শীত আসার আগেই তারা উত্তর দিকে যাত্রা করেছিল।"
+            }
+          ]
+        }
+      ],
+      "forms": [
+        { "form": "journeys", "formType": "plural" },
+        { "form": "journeyed", "formType": "past" },
+        { "form": "journeying", "formType": "present_participle" }
+      ]
+    },
+    {
+      "headword": "Prepare",
+      "pronunciation": "pri-pair",
+      "phoneticUk": "/prɪˈpeər/",
+      "phoneticUs": "/prɪˈper/",
+      "difficulty": "beginner",
+      "cefrLevel": "A2",
+      "categorySlugs": ["daily-conversation", "education", "work-and-career", "verbs"],
+      "tags": ["action", "planning"],
+      "verificationStatus": "needs_review",
+      "meanings": [
+        {
+          "partOfSpeech": "verb",
+          "definition": "To make someone or something ready for use, action, or consideration.",
+          "banglaMeanings": ["প্রস্তুত করা", "তৈরি করা", "প্রস্তুতি নেওয়া"],
+          "synonyms": ["arrange", "organize", "ready"],
+          "antonyms": ["neglect", "ignore"],
+          "register": "neutral",
+          "verificationStatus": "needs_review",
+          "examples": [
+            {
+              "sentence": "She spent the evening preparing for tomorrow's presentation.",
+              "banglaTranslation": "সে আগামীকালের উপস্থাপনার প্রস্তুতিতে সন্ধ্যা কাটিয়েছে।"
+            }
+          ]
+        }
+      ],
+      "forms": [
+        { "form": "prepares", "formType": "third_person_singular" },
+        { "form": "prepared", "formType": "past" },
+        { "form": "prepared", "formType": "past_participle" },
+        { "form": "preparing", "formType": "present_participle" },
+        { "form": "preparation", "formType": "noun_form" }
+      ]
+    },
+    {
+      "headword": "Polite",
+      "pronunciation": "puh-lyt",
+      "phoneticUk": "/pəˈlaɪt/",
+      "phoneticUs": "/pəˈlaɪt/",
+      "difficulty": "beginner",
+      "cefrLevel": "A2",
+      "categorySlugs": ["daily-conversation", "family", "adjectives"],
+      "tags": ["behavior", "social"],
+      "verificationStatus": "needs_review",
+      "meanings": [
+        {
+          "partOfSpeech": "adjective",
+          "definition": "Having or showing behavior that is respectful and considerate of other people.",
+          "banglaMeanings": ["ভদ্র", "বিনয়ী", "শিষ্টাচারপূর্ণ"],
+          "synonyms": ["courteous", "respectful", "civil"],
+          "antonyms": ["rude", "impolite"],
+          "register": "neutral",
+          "verificationStatus": "needs_review",
+          "examples": [
+            {
+              "sentence": "He gave a polite reply even though he was tired.",
+              "banglaTranslation": "ক্লান্ত থাকা সত্ত্বেও সে একটি ভদ্র উত্তর দিয়েছিল।"
+            }
+          ]
+        }
+      ],
+      "forms": [
+        { "form": "politely", "formType": "adverb_form" },
+        { "form": "politeness", "formType": "noun_form" }
+      ]
+    },
+    {
+      "headword": "Nourish",
+      "pronunciation": "nur-ish",
+      "phoneticUk": "/ˈnʌr.ɪʃ/",
+      "phoneticUs": "/ˈnɝː.ɪʃ/",
+      "difficulty": "intermediate",
+      "cefrLevel": "B2",
+      "categorySlugs": ["food", "health", "verbs"],
+      "tags": ["nutrition", "care"],
+      "verificationStatus": "needs_review",
+      "meanings": [
+        {
+          "partOfSpeech": "verb",
+          "definition": "To provide with the food or other substances necessary for growth, health, and good condition.",
+          "banglaMeanings": ["পুষ্টি জোগানো", "লালন-পালন করা"],
+          "synonyms": ["feed", "sustain", "nurture"],
+          "antonyms": ["starve", "deprive"],
+          "register": "neutral",
+          "verificationStatus": "needs_review",
+          "examples": [
+            {
+              "sentence": "Fresh vegetables nourish the body naturally.",
+              "banglaTranslation": "তাজা শাকসবজি প্রাকৃতিকভাবে শরীরকে পুষ্টি জোগায়।"
+            }
+          ]
+        }
+      ],
+      "forms": [
+        { "form": "nourishes", "formType": "third_person_singular" },
+        { "form": "nourished", "formType": "past" },
+        { "form": "nourished", "formType": "past_participle" },
+        { "form": "nourishing", "formType": "present_participle" },
+        { "form": "nourishment", "formType": "noun_form" }
+      ]
+    }
+  ]
+}

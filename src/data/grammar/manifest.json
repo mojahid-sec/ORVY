@@ -1,0 +1,16 @@
+{
+  "datasetId": "grammar-core-registry",
+  "name": "Grammar Content Registry",
+  "version": "1.0.0",
+  "domain": "grammar",
+  "description": "Registry for structured bilingual English-Bangla grammar lessons and 8-mode interactive exercises.",
+  "recordCount": 61,
+  "chunkFiles": [
+    "basicGrammarLessons.ts",
+    "tensesLessons.ts",
+    "sentenceStructureLessons.ts",
+    "advancedGrammarLessons.ts",
+    "practicalEnglishLessons.ts"
+  ],
+  "createdAt": "2026-12-05T00:00:00.000Z"
+}

@@ -1,0 +1,916 @@
+{
+  "schemaVersion": 1,
+  "datasetId": "orvy-reading-chunk-01",
+  "name": "ORVY Reading Core — Life, Stories, Conversation, Education & Science",
+  "version": "1.0.0",
+  "exportedAt": "2026-12-05T00:00:00.000Z",
+  "passages": [
+    {
+      "id": "read-daily-life-01",
+      "title": "Morning Habits That Protect Your Energy",
+      "banglaTitle": "সকালের যে অভ্যাসগুলো আপনার শক্তি ধরে রাখে",
+      "categorySlug": "daily-life",
+      "difficulty": "beginner",
+      "cefrLevel": "A2",
+      "estimatedMinutes": 3,
+      "summaryEnglish": "Simple, realistic morning steps that improve focus and reduce stress before work or study.",
+      "summaryBangla": "কাজ বা পড়াশোনা শুরুর আগে মনোযোগ বাড়ানো এবং চাপ কমানোর সহজ ও বাস্তবসম্মত সকালের অভ্যাস।",
+      "paragraphs": [
+        {
+          "id": "p1",
+          "order": 1,
+          "english": "Many people check their phone messages within ten seconds of waking up. Before they even leave the bed, their mind fills with urgent requests, news headlines, and small worries. A calm morning routine protects your attention before the outside world demands it.",
+          "bangla": "অনেক মানুষ ঘুম থেকে ওঠার দশ সেকেন্ডের মধ্যেই ফোনের বার্তা পরীক্ষা করেন। বিছানা ছাড়ার আগেই তাঁদের মন জরুরি অনুরোধ, খবরের শিরোনাম আর ছোট ছোট চিন্তায় ভরে ওঠে। একটি শান্ত সকালের রুটিন বাইরের জগৎ দাবি করার আগেই আপনার মনোযোগকে রক্ষা করে।"
+        },
+        {
+          "id": "p2",
+          "order": 2,
+          "english": "You do not need an expensive plan to build a steady start. Drinking a full glass of water wakes up the body after hours of sleep. Stepping near a window for natural daylight also signals your brain that daytime has begun.",
+          "bangla": "একটি স্থির শুরু তৈরি করতে আপনার ব্যয়বহুল কোনো পরিকল্পনার প্রয়োজন নেই। এক গ্লাস পানি পান করলে কয়েক ঘণ্টার ঘুমের পর শরীর সতেজ হয়ে ওঠে। প্রাকৃতিক দিনের আলোর জন্য জানালার পাশে দাঁড়ালেও মস্তিষ্কে সংকেত পৌঁছায় যে দিন শুরু হয়েছে।"
+        },
+        {
+          "id": "p3",
+          "order": 3,
+          "english": "Next, spend five quiet minutes choosing one priority for the day. When everything feels equally important, people often feel tired before noon. Writing down a single realistic goal keeps your effort organized.",
+          "bangla": "এরপর দিনের জন্য একটি প্রধান অগ্রাধিকার বেছে নিতে পাঁচটি শান্ত মিনিট ব্যয় করুন। যখন সবকিছুই সমান গুরুত্বপূর্ণ মনে হয়, তখন মানুষ প্রায়ই দুপুরের আগেই ক্লান্ত বোধ করেন। একটি মাত্র বাস্তবসম্মত লক্ষ্য লিখে রাখলে আপনার প্রচেষ্টা সুশৃঙ্খল থাকে।"
+        },
+        {
+          "id": "p4",
+          "order": 4,
+          "english": "Finally, eat a balanced breakfast with protein or fruit instead of relying only on sweet tea. Consistent small habits rarely look dramatic on day one, yet over several months they build reliable energy.",
+          "bangla": "সবশেষে, শুধু মিষ্টি চায়ের ওপর নির্ভর না করে প্রোটিন বা ফলসহ একটি সুষম নাশতা করুন। নিয়মিত ছোট অভ্যাসগুলো প্রথম দিনেই নাটকীয় দেখায় না, তবে কয়েক মাসের মধ্যে সেগুলো নির্ভরযোগ্য শক্তি তৈরি করে।"
+        }
+      ],
+      "importantVocabulary": [
+        {
+          "word": "routine",
+          "partOfSpeech": "noun",
+          "banglaMeaning": "দৈনন্দিন নিয়ম বা অভ্যাস",
+          "banglaPronunciation": "রুটিন",
+          "contextNote": "প্রতিদিন নির্দিষ্ট ক্রমে করা কাজের ধরন।"
+        },
+        {
+          "word": "attention",
+          "partOfSpeech": "noun",
+          "banglaMeaning": "মনোযোগ",
+          "banglaPronunciation": "অ্যাটেনশন",
+          "contextNote": "কোনো বিষয়ে মন স্থির রাখার ক্ষমতা।"
+        },
+        {
+          "word": "steady",
+          "partOfSpeech": "adjective",
+          "banglaMeaning": "স্থির বা ধারাবাহিক",
+          "banglaPronunciation": "স্টেডি",
+          "contextNote": "হঠাৎ বদলে না গিয়ে নিয়মিত বজায় থাকা অবস্থা।"
+        },
+        {
+          "word": "priority",
+          "partOfSpeech": "noun",
+          "banglaMeaning": "অগ্রাধিকার",
+          "banglaPronunciation": "প্রায়োরিটি",
+          "contextNote": "অন্যান্য কাজের চেয়ে যেটি আগে করা বেশি জরুরি।"
+        },
+        {
+          "word": "organized",
+          "partOfSpeech": "adjective",
+          "banglaMeaning": "সুশৃঙ্খল বা গোছানো",
+          "banglaPronunciation": "অর্গানাইজড",
+          "contextNote": "পরিকল্পনামতো ও পরিপাটিভাবে সাজানো।"
+        },
+        {
+          "word": "consistent",
+          "partOfSpeech": "adjective",
+          "banglaMeaning": "নিয়মিত বা অবিচল",
+          "banglaPronunciation": "কনসিস্টেন্ট",
+          "contextNote": "বিরতিহীনভাবে একই মান বজায় রেখে চলা।"
+        }
+      ],
+      "comprehensionQuestions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "prompt": "Why does the passage suggest waiting before checking phone messages?",
+          "promptBangla": "পাঠ্যাংশটি কেন ফোন বার্তা দেখার আগে একটু অপেক্ষা করার পরামর্শ দেয়?",
+          "options": [
+            "Because phone batteries drain faster in the morning",
+            "Because immediate messages fill your mind with worries and break focus",
+            "Because nobody sends useful messages before noon",
+            "Because daylight damages phone screens"
+          ],
+          "correctAnswer": "Because immediate messages fill your mind with worries and break focus",
+          "explanationBangla": "প্রথম অনুচ্ছেদে বলা হয়েছে, ঘুম থেকে উঠেই ফোন দেখলে জরুরি অনুরোধ, খবর ও ছোট চিন্তায় মন ভরে যায়—যা সকালের মনোযোগ নষ্ট করে।"
+        },
+        {
+          "id": "q2",
+          "type": "true_false",
+          "prompt": "True or False: You need an expensive program to create a helpful morning habit.",
+          "options": ["True", "False"],
+          "correctAnswer": "False",
+          "explanationBangla": "দ্বিতীয় অনুচ্ছেদে স্পষ্ট বলা হয়েছে—'You do not need an expensive plan to build a steady start.' অর্থাৎ ব্যয়বহুল পরিকল্পনার দরকার নেই।"
+        },
+        {
+          "id": "q3",
+          "type": "fill_blank",
+          "prompt": "Stepping near a window for natural _____ signals your brain that daytime has begun.",
+          "correctAnswer": "daylight",
+          "acceptableAnswers": ["daylight", "light"],
+          "explanationBangla": "দ্বিতীয় অনুচ্ছেদে আছে—প্রাকৃতিক দিনের আলো ('natural daylight') মস্তিষ্ককে দিন শুরু হওয়ার সংকেত দেয়।"
+        },
+        {
+          "id": "q4",
+          "type": "find_meaning",
+          "prompt": "In paragraph 3, what does the word 'priority' mean in this context?",
+          "options": [
+            "A game played during lunch break",
+            "The most important task you choose to handle first",
+            "An old notebook kept in a drawer",
+            "A message received late at night"
+          ],
+          "correctAnswer": "The most important task you choose to handle first",
+          "explanationBangla": "এখানে 'priority' বলতে দিনের সবচেয়ে গুরুত্বপূর্ণ কাজটিকে বোঝানো হয়েছে, যেটি আগে সম্পন্ন করা উচিত।"
+        },
+        {
+          "id": "q5",
+          "type": "sentence_understanding",
+          "prompt": "What does 'Consistent small habits rarely look dramatic on day one' mean?",
+          "options": [
+            "Small habits only work for professional athletes",
+            "Daily simple actions do not show huge results immediately, but build real strength over time",
+            "You should change your morning routine every single week",
+            "Dramatic routines are always better than simple ones"
+          ],
+          "correctAnswer": "Daily simple actions do not show huge results immediately, but build real strength over time",
+          "explanationBangla": "বাক্যটির অর্থ হলো—নিয়মিত ছোট অভ্যাস প্রথম দিনেই বড় পরিবর্তন দেখায় না, কিন্তু কয়েক মাস ধরে চর্চা করলে দীর্ঘস্থায়ী শক্তি তৈরি হয়।"
+        },
+        {
+          "id": "q6",
+          "type": "short_answer",
+          "prompt": "According to paragraph 3, what should you write down during five quiet minutes?",
+          "correctAnswer": "A single realistic goal",
+          "acceptableAnswers": ["a single realistic goal", "one realistic goal", "one priority", "single realistic goal", "priority for the day"],
+          "keywords": ["goal", "priority"],
+          "explanationBangla": "তৃতীয় অনুচ্ছেদ অনুযায়ী, দিনের জন্য একটি মাত্র বাস্তবসম্মত লক্ষ্য ('a single realistic goal' বা 'one priority') লিখে রাখলে কাজ গোছানো থাকে।"
+        }
+      ],
+      "writingPrompt": "Write 3 to 4 sentences about one small morning habit you practice or want to start this week.",
+      "writingPromptBangla": "আপনি এই সপ্তাহে শুরু করতে চান বা ইতিমধ্যে করেন—এমন একটি ছোট সকালের অভ্যাস নিয়ে ৩ থেকে ৪টি ইংরেজি বাক্য লিখুন।",
+      "writingGuidanceBangla": "সময় উল্লেখ করে সহজ present simple tense ব্যবহার করতে পারেন (যেমন: After waking up, I drink water and plan my main task)।",
+      "tags": ["habits", "health", "morning", "beginner"]
+    },
+    {
+      "id": "read-short-stories-01",
+      "title": "The Umbrella at Kamalapur Station",
+      "banglaTitle": "কমলাপুর স্টেশনের সেই ছাতা",
+      "categorySlug": "short-stories",
+      "difficulty": "elementary",
+      "cefrLevel": "A2",
+      "estimatedMinutes": 4,
+      "summaryEnglish": "A brief story about an unexpected act of kindness during a sudden monsoon downpour.",
+      "summaryBangla": "হঠাৎ নামা বর্ষার বৃষ্টির মধ্যে ঘটে যাওয়া এক অপ্রত্যাশিত সহানুভূতির ছোট গল্প।",
+      "paragraphs": [
+        {
+          "id": "p1",
+          "order": 1,
+          "english": "Dark clouds gathered quickly above Dhaka just as Tariq stepped off the evening train. Within two minutes, heavy rain hammered the metal roof of the platform. Tariq looked inside his backpack and realized he had left his umbrella at his office desk.",
+          "bangla": "তারিক সন্ধ্যার ট্রেন থেকে নামতেই ঢাকার আকাশে দ্রুত কালো মেঘ জমে উঠল। দুই মিনিটের মধ্যেই প্ল্যাটফর্মের টিনের ছাদে প্রবল বৃষ্টি আছড়ে পড়তে লাগল। তারিক তার ব্যাকপ্যাকে খুঁজে দেখল যে সে অফিসের ডেস্কে নিজের ছাতা ফেলে এসেছে।"
+        },
+        {
+          "id": "p2",
+          "order": 2,
+          "english": "Dozens of passengers crowded near the exit gate, waiting for the downpour to slow down. Tariq had an important family dinner across town, yet the street outside looked like a fast-moving stream. He sighed and prepared for a long wait.",
+          "bangla": "বহু যাত্রী বৃষ্টির বেগ কমার অপেক্ষায় বেরোনোর গেটের কাছে ভিড় জমালেন। শহরের অন্য প্রান্তে তারিকের একটি জরুরি পারিবারিক রাতের খাবার ছিল, অথচ বাইরের রাস্তা তখন দ্রুত বয়ে চলা নদীর মতো দেখাচ্ছিল। সে দীর্ঘশ্বাস ফেলে লম্বা অপেক্ষার জন্য তৈরি হলো।"
+        },
+        {
+          "id": "p3",
+          "order": 3,
+          "english": "Beside him stood an elderly bookseller holding two large umbrellas wrapped in plastic bags. Noticing Tariq's worried expression, the older man offered one without hesitation. When Tariq tried to pay, the bookseller shook his head and smiled gently.",
+          "bangla": "তার পাশেই প্লাস্টিকের ব্যাগে মোড়ানো দুটি বড় ছাতা হাতে এক প্রবীণ বইবিক্রেতা দাঁড়িয়ে ছিলেন। তারিকের উদ্বিগ্ন মুখ দেখে বয়স্ক মানুষটি কোনো দ্বিধা ছাড়াই একটি ছাতা এগিয়ে দিলেন। তারিক টাকা দিতে চাইলে বইবিক্রেতা মাথা নেড়ে মৃদু হাসলেন।"
+        },
+        {
+          "id": "p4",
+          "order": 4,
+          "english": "All he asked was that Tariq pass the umbrella to someone else who needed shelter on another rainy day. Tariq reached home dry and on time, carrying both a useful umbrella and a warm reminder about everyday generosity.",
+          "bangla": "তিনি শুধু অনুরোধ করলেন, অন্য কোনো বৃষ্টির দিনে আশ্রয় দরকার এমন আরেকজনকে যেন তারিক ছাতাটি দিয়ে দেয়। তারিক একটি দরকারি ছাতা আর প্রতিদিনের উদারতার এক উষ্ণ স্মৃতি নিয়ে সময়মতো শুকনো শরীরে বাড়ি পৌঁছাল।"
+        }
+      ],
+      "importantVocabulary": [
+        {
+          "word": "gathered",
+          "partOfSpeech": "verb",
+          "banglaMeaning": "জমা হলো বা একত্রিত হলো",
+          "banglaPronunciation": "গ্যাদার্ড",
+          "contextNote": "মেঘ বা মানুষের এক জায়গায় জড়ো হওয়া বোঝাতে।"
+        },
+        {
+          "word": "downpour",
+          "partOfSpeech": "noun",
+          "banglaMeaning": "প্রবল বর্ষণ",
+          "banglaPronunciation": "ডাউনপোর",
+          "contextNote": "হঠাৎ নামা ভারী ও প্রবল বৃষ্টি।"
+        },
+        {
+          "word": "worried",
+          "partOfSpeech": "adjective",
+          "banglaMeaning": "উদ্বিগ্ন বা চিন্তিত",
+          "banglaPronunciation": "ওয়ারিড",
+          "contextNote": "কোনো সমস্যা নিয়ে মনে দুশ্চিন্তা থাকা অবস্থা।"
+        },
+        {
+          "word": "hesitation",
+          "partOfSpeech": "noun",
+          "banglaMeaning": "দ্বিধা বা সংকোচ",
+          "banglaPronunciation": "হেজিটেশন",
+          "contextNote": "কিছু করার আগে থমকে যাওয়া বা ইতস্তত করা।"
+        },
+        {
+          "word": "shelter",
+          "partOfSpeech": "noun",
+          "banglaMeaning": "আশ্রয়",
+          "banglaPronunciation": "শেল্টার",
+          "contextNote": "বৃষ্টি বা রোদ থেকে বাঁচার নিরাপদ ব্যবস্থা।"
+        },
+        {
+          "word": "generosity",
+          "partOfSpeech": "noun",
+          "banglaMeaning": "উদারতা বা দানশীলতা",
+          "banglaPronunciation": "জেনারোসিটি",
+          "contextNote": "স্বার্থ ছাড়া অন্যকে সাহায্য করার সুন্দর মানসিকতা।"
+        }
+      ],
+      "comprehensionQuestions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "prompt": "Where had Tariq left his own umbrella?",
+          "options": [
+            "Inside the train compartment",
+            "At his office desk",
+            "At his family's house",
+            "With a friend at the gate"
+          ],
+          "correctAnswer": "At his office desk",
+          "explanationBangla": "প্রথম অনুচ্ছেদে স্পষ্ট বলা হয়েছে—তারিক অফিসের ডেস্কে তার ছাতা ভুলে ফেলে এসেছিল।"
+        },
+        {
+          "id": "q2",
+          "type": "true_false",
+          "prompt": "True or False: The bookseller accepted money from Tariq for the spare umbrella.",
+          "options": ["True", "False"],
+          "correctAnswer": "False",
+          "explanationBangla": "তৃতীয় অনুচ্ছেদে বলা হয়েছে, তারিক টাকা দিতে চাইলে বইবিক্রেতা মাথা নেড়ে হাসলেন—অর্থাৎ তিনি টাকা নেননি।"
+        },
+        {
+          "id": "q3",
+          "type": "fill_blank",
+          "prompt": "The bookseller asked Tariq to pass the umbrella to someone else who needed _____ on another rainy day.",
+          "correctAnswer": "shelter",
+          "acceptableAnswers": ["shelter", "help"],
+          "explanationBangla": "চতুর্থ অনুচ্ছেদে আছে, বইবিক্রেতা চেয়েছিলেন অন্য বৃষ্টির দিনে যার আশ্রয় ('shelter') দরকার, তারিক যেন তাকে ছাতাটি দেয়।"
+        },
+        {
+          "id": "q4",
+          "type": "find_meaning",
+          "prompt": "What does 'without hesitation' mean in paragraph 3?",
+          "options": [
+            "Very slowly and carefully",
+            "Immediately, without pausing or doubting",
+            "With an angry voice",
+            "After asking three other strangers"
+          ],
+          "correctAnswer": "Immediately, without pausing or doubting",
+          "explanationBangla": "'Without hesitation' অর্থ কোনো দ্বিধা বা ইতস্তত না করে সঙ্গে সঙ্গে কিছু করা।"
+        },
+        {
+          "id": "q5",
+          "type": "sentence_understanding",
+          "prompt": "Why did Tariq sigh in paragraph 2?",
+          "options": [
+            "He missed his evening train home",
+            "He feared the heavy rain would make him late for his family dinner",
+            "He disliked talking to booksellers",
+            "He lost his backpack at the gate"
+          ],
+          "correctAnswer": "He feared the heavy rain would make him late for his family dinner",
+          "explanationBangla": "তার একটি জরুরি পারিবারিক রাতের খাবার ছিল, অথচ বাইরে রাস্তায় পানি জমে যাওয়ায় সে দীর্ঘ অপেক্ষার আশঙ্কায় দীর্ঘশ্বাস ফেলল।"
+        },
+        {
+          "id": "q6",
+          "type": "short_answer",
+          "prompt": "Who offered Tariq an umbrella at the station?",
+          "correctAnswer": "An elderly bookseller",
+          "acceptableAnswers": ["an elderly bookseller", "elderly bookseller", "the bookseller", "a bookseller", "an older man"],
+          "keywords": ["bookseller"],
+          "explanationBangla": "পাঠ্যাংশের তৃতীয় অনুচ্ছেদ অনুযায়ী একজন প্রবীণ বইবিক্রেতা ('elderly bookseller') তাকে ছাতাটি দিয়েছিলেন।"
+        }
+      ],
+      "writingPrompt": "Describe a small moment when someone helped you unexpectedly, or when you helped a stranger.",
+      "writingPromptBangla": "কেউ আপনাকে অপ্রত্যাশিতভাবে সাহায্য করেছিল বা আপনি কাউকে সাহায্য করেছিলেন—এমন একটি ছোট ঘটনা নিয়ে ইংরেজিতে লিখুন।",
+      "writingGuidanceBangla": "অতীতের ঘটনা বোঝাতে past simple tense (যেমন: gave, helped, smiled, felt) ব্যবহার করুন।",
+      "tags": ["story", "kindness", "monsoon", "elementary"]
+    },
+    {
+      "id": "read-everyday-conversations-01",
+      "title": "Checking In at a Community Health Clinic",
+      "banglaTitle": "কমিউনিটি স্বাস্থ্য ক্লিনিকে নাম নিবন্ধন",
+      "categorySlug": "everyday-conversations",
+      "difficulty": "beginner",
+      "cefrLevel": "A2",
+      "estimatedMinutes": 3,
+      "summaryEnglish": "A practical dialogue showing polite questions and clear answers during a clinic reception check-in.",
+      "summaryBangla": "একটি স্বাস্থ্য ক্লিনিকের অভ্যর্থনা ডেস্কে ভদ্রভাবে প্রশ্ন করা ও স্পষ্ট উত্তর দেওয়ার বাস্তব কথোপকথন।",
+      "paragraphs": [
+        {
+          "id": "p1",
+          "order": 1,
+          "english": "Receptionist: Good morning. Welcome to Green Valley Clinic. Do you have an appointment today? Patient: Yes, good morning. My name is Nadia Rahman. I booked a 10:30 checkup with Dr. Karim.",
+          "bangla": "অভ্যর্থনাকারী: সুপ্রভাত। গ্রিন ভ্যালি ক্লিনিকে স্বাগতম। আজ কি আপনার কোনো অ্যাপয়েন্টমেন্ট আছে? রোগী: হ্যাঁ, সুপ্রভাত। আমার নাম নাদিয়া রহমান। আমি ডা. করিমের সঙ্গে ১০টা ৩০ মিনিটে একটি চেকআপ বুক করেছিলাম।"
+        },
+        {
+          "id": "p2",
+          "order": 2,
+          "english": "Receptionist: Thank you, Ms. Rahman. I see your name on our schedule. Could you confirm your phone number so we can update your file? Patient: Sure, it ends in 4821. I also changed my home address last month.",
+          "bangla": "অভ্যর্থনাকারী: ধন্যবাদ, মিস রহমান। আমাদের সময়সূচিতে আপনার নাম দেখছি। আপনার ফাইল হালনাগাদ করার জন্য অনুগ্রহ করে ফোন নম্বরটি কি নিশ্চিত করবেন? রোগী: অবশ্যই, শেষ চারটি সংখ্যা ৪৮২১। গত মাসে আমার বাসার ঠিকানাও বদলেছে।"
+        },
+        {
+          "id": "p3",
+          "order": 3,
+          "english": "Receptionist: No problem at all. Please write the new address on this short form while I verify your registration. Patient: Thank you. Should I wait in the main lounge or upstairs?",
+          "bangla": "অভ্যর্থনাকারী: কোনো সমস্যা নেই। আমি আপনার নিবন্ধন যাচাই করার ফাঁকে অনুগ্রহ করে এই ছোট ফর্মে নতুন ঠিকানাটি লিখে দিন। রোগী: ধন্যবাদ। আমি কি মূল অপেক্ষাগারে বসব নাকি ওপরতলায়?"
+        },
+        {
+          "id": "p4",
+          "order": 4,
+          "english": "Receptionist: Please have a seat in the main lounge on the ground floor. A nurse will call your name within ten minutes to check your blood pressure first.",
+          "bangla": "অভ্যর্থনাকারী: নিচতলার মূল অপেক্ষাগারে বসুন। দশ মিনিটের মধ্যেই একজন নার্স আপনার নাম ডাকবেন এবং প্রথমে রক্তচাপ পরীক্ষা করবেন।"
+        }
+      ],
+      "importantVocabulary": [
+        {
+          "word": "appointment",
+          "partOfSpeech": "noun",
+          "banglaMeaning": "পূর্বনির্ধারিত সাক্ষাৎ",
+          "banglaPronunciation": "অ্যাপয়েন্টমেন্ট",
+          "contextNote": "ডাক্তার বা অফিসের কারও সঙ্গে আগে থেকে ঠিক করা সময়।"
+        },
+        {
+          "word": "schedule",
+          "partOfSpeech": "noun",
+          "banglaMeaning": "সময়সূচি",
+          "banglaPronunciation": "স্কেডিউল / শিডিউল",
+          "contextNote": "কাজের বা সাক্ষাতের সময় তালিকা।"
+        },
+        {
+          "word": "confirm",
+          "partOfSpeech": "verb",
+          "banglaMeaning": "নিশ্চিত করা",
+          "banglaPronunciation": "কনফার্ম",
+          "contextNote": "কোনো তথ্য সঠিক কি না যাচাই করে নিশ্চিত হওয়া।"
+        },
+        {
+          "word": "registration",
+          "partOfSpeech": "noun",
+          "banglaMeaning": "নিবন্ধন",
+          "banglaPronunciation": "রেজিস্ট্রেশন",
+          "contextNote": "তালিকায় নাম ও তথ্য অন্তর্ভুক্ত করার প্রক্রিয়া।"
+        },
+        {
+          "word": "lounge",
+          "partOfSpeech": "noun",
+          "banglaMeaning": "বসার ঘর বা অপেক্ষাগার",
+          "banglaPronunciation": "লাউঞ্জ",
+          "contextNote": "রোগী বা অতিথিদের অপেক্ষা করার আরামদায়ক জায়গা।"
+        },
+        {
+          "word": "verify",
+          "partOfSpeech": "verb",
+          "banglaMeaning": "যাচাই করা",
+          "banglaPronunciation": "ভেরিফাই",
+          "contextNote": "কোনো তথ্য সত্য বা নির্ভুল কি না পরীক্ষা করা।"
+        }
+      ],
+      "comprehensionQuestions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "prompt": "Why does the receptionist ask Nadia to confirm her phone number?",
+          "options": [
+            "To send an invoice immediately",
+            "To update her clinic file",
+            "To reschedule her appointment for tomorrow",
+            "To call a taxi after the visit"
+          ],
+          "correctAnswer": "To update her clinic file",
+          "explanationBangla": "দ্বিতীয় অনুচ্ছেদে অভ্যর্থনাকারী বলেছেন—ফাইল হালনাগাদ ('update your file') করার জন্য ফোন নম্বর নিশ্চিত করতে।"
+        },
+        {
+          "id": "q2",
+          "type": "true_false",
+          "prompt": "True or False: Nadia needs to go upstairs to wait for Dr. Karim.",
+          "options": ["True", "False"],
+          "correctAnswer": "False",
+          "explanationBangla": "চতুর্থ অনুচ্ছেদে অভ্যর্থনাকারী তাকে নিচতলার মূল অপেক্ষাগারে ('main lounge on the ground floor') বসতে বলেছেন।"
+        },
+        {
+          "id": "q3",
+          "type": "fill_blank",
+          "prompt": "A nurse will call Nadia within ten minutes to check her _____ first.",
+          "correctAnswer": "blood pressure",
+          "acceptableAnswers": ["blood pressure"],
+          "explanationBangla": "শেষ বাক্যে বলা হয়েছে, নার্স প্রথমে তার রক্তচাপ ('blood pressure') পরীক্ষা করবেন।"
+        },
+        {
+          "id": "q4",
+          "type": "find_meaning",
+          "prompt": "What does 'verify' mean in paragraph 3?",
+          "options": [
+            "To delete a patient record",
+            "To check that details are accurate and complete",
+            "To write a prescription for medicine",
+            "To clean the waiting area"
+          ],
+          "correctAnswer": "To check that details are accurate and complete",
+          "explanationBangla": "'Verify' মানে তথ্য নির্ভুল ও সম্পূর্ণ আছে কি না তা যাচাই করা।"
+        },
+        {
+          "id": "q5",
+          "type": "sentence_understanding",
+          "prompt": "What new information did Nadia share about herself?",
+          "options": [
+            "She lost her phone at the clinic",
+            "She moved to a new home address last month",
+            "She wants to see a different doctor",
+            "She prefers an evening appointment"
+          ],
+          "correctAnswer": "She moved to a new home address last month",
+          "explanationBangla": "নাদিয়া জানিয়েছেন যে গত মাসে তার বাসার ঠিকানা বদলেছে ('changed my home address last month')।"
+        },
+        {
+          "id": "q6",
+          "type": "short_answer",
+          "prompt": "What time is Nadia's checkup scheduled for?",
+          "correctAnswer": "10:30",
+          "acceptableAnswers": ["10:30", "10.30", "10:30 am"],
+          "keywords": ["10:30"],
+          "explanationBangla": "প্রথম অনুচ্ছেদ অনুযায়ী নাদিয়া ১০টা ৩০ মিনিটে ('10:30') ডা. করিমের সঙ্গে চেকআপ বুক করেছিলেন।"
+        }
+      ],
+      "writingPrompt": "Write a short 4-line polite conversation between a receptionist and a visitor at a library or clinic.",
+      "writingPromptBangla": "একটি লাইব্রেরি বা ক্লিনিকের অভ্যর্থনাকারী ও একজন দর্শনার্থীর মধ্যে ভদ্র ৪ লাইনের একটি ইংরেজি কথোপকথন লিখুন।",
+      "writingGuidanceBangla": "'Could you...', 'Please...', 'Thank you' ব্যবহার করে স্বাভাবিক ও ভদ্র বাক্য লিখুন।",
+      "tags": ["conversation", "clinic", "polite-english", "beginner"]
+    },
+    {
+      "id": "read-education-01",
+      "title": "Active Recall: Why Testing Yourself Beats Re-Reading",
+      "banglaTitle": "অ্যাক্টিভ রিকল: বারবার পড়ার চেয়ে নিজেকে পরীক্ষা করা কেন বেশি কার্যকর",
+      "categorySlug": "education",
+      "difficulty": "elementary",
+      "cefrLevel": "B1",
+      "estimatedMinutes": 4,
+      "summaryEnglish": "How retrieving ideas from memory strengthens understanding far better than passive highlighting.",
+      "summaryBangla": "শুধু দাগিয়ে বা বারবার পড়ার বদলে স্মৃতি থেকে মনে করার চর্চা কীভাবে শেখাকে অনেক দৃঢ় করে।",
+      "paragraphs": [
+        {
+          "id": "p1",
+          "order": 1,
+          "english": "Many students prepare for exams by reading the same chapter four or five times and highlighting bright lines across every page. Because the text looks familiar by the third reading, it creates an illusion of mastery. Yet inside the exam hall, those familiar sentences often vanish.",
+          "bangla": "অনেক শিক্ষার্থী পরীক্ষার প্রস্তুতির সময় একই অধ্যায় চার-পাঁচবার পড়ে এবং প্রতিটি পাতায় উজ্জ্বল রঙে লাইন দাগিয়ে যায়। তৃতীয়বার পড়ার পর লেখাটি পরিচিত লাগে বলে মনে হয় যেন সব আয়ত্ত হয়ে গেছে। অথচ পরীক্ষার হলে গিয়ে সেই পরিচিত বাক্যগুলোই প্রায়ই হারিয়ে যায়।"
+        },
+        {
+          "id": "p2",
+          "order": 2,
+          "english": "Cognitive scientists call a much stronger method active recall. Instead of looking directly at your notes, you close the book and try to explain the main concept out loud or write down key points from memory. The mental effort required to search for the answer strengthens neural pathways.",
+          "bangla": "জ্ঞানবিজ্ঞানীরা আরও শক্তিশালী একটি পদ্ধতিকে বলেন অ্যাক্টিভ রিকল। সরাসরি নোটের দিকে না তাকিয়ে আপনি বই বন্ধ করে মূল ধারণাটি জোরে বলে বোঝানোর চেষ্টা করেন অথবা স্মৃতি থেকে মূল পয়েন্টগুলো লিখে ফেলেন। উত্তর খুঁজে বের করার এই মানসিক পরিশ্রমই মস্তিষ্কের সংযোগগুলোকে মজবুত করে।"
+        },
+        {
+          "id": "p3",
+          "order": 3,
+          "english": "Active recall works for language learning just as well as science. After reading an English passage, try summarizing three takeaways without looking back at the paragraphs. When you notice a missing vocabulary word, checking it afterward makes the memory stick.",
+          "bangla": "বিজ্ঞানের মতোই ভাষা শেখার ক্ষেত্রেও অ্যাক্টিভ রিকল সমানভাবে কাজ করে। একটি ইংরেজি পাঠ্যাংশ পড়ার পর অনুচ্ছেদগুলোর দিকে না তাকিয়ে তিনটি মূল শিক্ষা সংক্ষেপে বলার চেষ্টা করুন। কোনো শব্দের অর্থ ভুলে গেলে পরে তা মিলিয়ে নিলে স্মৃতিতে দীর্ঘদিন গেঁথে থাকে।"
+        },
+        {
+          "id": "p4",
+          "order": 4,
+          "english": "Combine this technique with short spaced breaks over several days rather than one exhausting night before a test. Even fifteen focused minutes of self-testing every evening produces calmer confidence and deeper comprehension.",
+          "bangla": "পরীক্ষার আগের রাতে একটানা ক্লান্তিকর পড়ার বদলে কয়েক দিন ধরে বিরতি দিয়ে এই কৌশলটি ব্যবহার করুন। প্রতিদিন সন্ধ্যায় মাত্র পনেরো মিনিট নিজেকে যাচাই করে পড়লেও শান্ত আত্মবিশ্বাস ও গভীর বোঝাপড়া তৈরি হয়।"
+        }
+      ],
+      "importantVocabulary": [
+        {
+          "word": "illusion",
+          "partOfSpeech": "noun",
+          "banglaMeaning": "ভ্রম বা ভুল ধারণা",
+          "banglaPronunciation": "ইলুশন",
+          "contextNote": "বাস্তবে সত্য না হলেও যা সত্য বলে মনে হয়।"
+        },
+        {
+          "word": "mastery",
+          "partOfSpeech": "noun",
+          "banglaMeaning": "দক্ষতা বা পূর্ণ আয়ত্ত",
+          "banglaPronunciation": "মাস্টারি",
+          "contextNote": "কোনো বিষয় ভালোভাবে শেখা ও প্রয়োগ করার ক্ষমতা।"
+        },
+        {
+          "word": "concept",
+          "partOfSpeech": "noun",
+          "banglaMeaning": "ধারণা বা মূল ভাব",
+          "banglaPronunciation": "কনসেপ্ট",
+          "contextNote": "কোনো বিষয়ের মৌলিক তত্ত্ব বা অর্থ।"
+        },
+        {
+          "word": "summarizing",
+          "partOfSpeech": "verb",
+          "banglaMeaning": "সংক্ষেপে উপস্থাপন করা",
+          "banglaPronunciation": "সামারাইজিং",
+          "contextNote": "বড় লেখার মূল বক্তব্য অল্প কথায় তুলে ধরা।"
+        },
+        {
+          "word": "exhausting",
+          "partOfSpeech": "adjective",
+          "banglaMeaning": "অত্যন্ত ক্লান্তিকর",
+          "banglaPronunciation": "এগজস্টিং",
+          "contextNote": "যা শরীর ও মনের সব শক্তি শেষ করে দেয়।"
+        },
+        {
+          "word": "comprehension",
+          "partOfSpeech": "noun",
+          "banglaMeaning": "গভীর বোধগম্যতা বা বুঝতে পারা",
+          "banglaPronunciation": "কমপ্রিহেনশন",
+          "contextNote": "পড়া বা শোনার অর্থ পরিষ্কারভাবে অনুধাবন করা।"
+        }
+      ],
+      "comprehensionQuestions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "prompt": "Why can repeated highlighting trick a student before an exam?",
+          "options": [
+            "Because bright ink hides important numbers",
+            "Because familiarity with the page feels like true memory even when recall is weak",
+            "Because textbooks change chapters every semester",
+            "Because teachers forbid colored pens"
+          ],
+          "correctAnswer": "Because familiarity with the page feels like true memory even when recall is weak",
+          "explanationBangla": "প্রথম অনুচ্ছেদে বলা হয়েছে, বারবার পড়লে লেখাটি পরিচিত লাগে এবং মনে হয় সব শেখা হয়ে গেছে ('illusion of mastery'), কিন্তু আসলে স্মরণশক্তি শক্ত হয় না।"
+        },
+        {
+          "id": "q2",
+          "type": "true_false",
+          "prompt": "True or False: Active recall requires keeping your textbook open while answering practice questions.",
+          "options": ["True", "False"],
+          "correctAnswer": "False",
+          "explanationBangla": "দ্বিতীয় অনুচ্ছেদে বলা হয়েছে, বই বন্ধ করে ('close the book') স্মৃতি থেকে মূল বিষয় ব্যাখ্যা বা লেখার চেষ্টা করাই অ্যাক্টিভ রিকল।"
+        },
+        {
+          "id": "q3",
+          "type": "fill_blank",
+          "prompt": "The mental effort required to search for an answer strengthens neural _____.",
+          "correctAnswer": "pathways",
+          "acceptableAnswers": ["pathways", "connections"],
+          "explanationBangla": "দ্বিতীয় অনুচ্ছেদ অনুযায়ী, উত্তর মনে করার মানসিক পরিশ্রম মস্তিষ্কের স্নায়বিক পথ ('neural pathways') মজবুত করে।"
+        },
+        {
+          "id": "q4",
+          "type": "find_meaning",
+          "prompt": "What does 'illusion' mean in paragraph 1?",
+          "options": [
+            "A false impression that something is true when it is not",
+            "A detailed list of exam dates",
+            "A loud noise inside a classroom",
+            "A slow reading speed"
+          ],
+          "correctAnswer": "A false impression that something is true when it is not",
+          "explanationBangla": "'Illusion' অর্থ ভুল ধারণা বা ভ্রম—যা বাইরে থেকে সত্য মনে হলেও আসলে তেমন নয়।"
+        },
+        {
+          "id": "q5",
+          "type": "sentence_understanding",
+          "prompt": "How can learners apply active recall right after reading an English article?",
+          "options": [
+            "Read the exact article ten more times silently",
+            "Close the text and summarize key ideas from memory before checking missed words",
+            "Skip all difficult words completely",
+            "Study only once the night before a test"
+          ],
+          "correctAnswer": "Close the text and summarize key ideas from memory before checking missed words",
+          "explanationBangla": "তৃতীয় অনুচ্ছেদে বলা হয়েছে, না দেখে তিনটি মূল কথা সারসংক্ষেপ করার চেষ্টা করে পরে ভুলে যাওয়া শব্দ মিলিয়ে নিলে তা ভালো মনে থাকে।"
+        },
+        {
+          "id": "q6",
+          "type": "short_answer",
+          "prompt": "How many focused minutes of evening self-testing does paragraph 4 mention as effective?",
+          "correctAnswer": "Fifteen minutes",
+          "acceptableAnswers": ["fifteen minutes", "15 minutes", "fifteen", "15"],
+          "keywords": ["fifteen", "15"],
+          "explanationBangla": "চতুর্থ অনুচ্ছেদ অনুযায়ী প্রতিদিন সন্ধ্যায় মাত্র ১৫ মিনিট ('fifteen focused minutes') নিজেকে যাচাই করে পড়াও গভীর ফল দেয়।"
+        }
+      ],
+      "writingPrompt": "Explain in 3 to 5 English sentences how you usually review difficult English words and how you could add active recall.",
+      "writingPromptBangla": "আপনি সাধারণত কঠিন ইংরেজি শব্দ কীভাবে রিভিশন দেন এবং সেখানে কীভাবে অ্যাক্টিভ রিকল যুক্ত করতে পারেন—তা ৩ থেকে ৫টি ইংরেজি বাক্যে লিখুন।",
+      "writingGuidanceBangla": "প্রথমে আপনার বর্তমান অভ্যাস এবং তারপর একটি নতুন পরিবর্তন লিখুন (যেমন: Usually I..., From now on I will test myself without looking...)।",
+      "tags": ["study-skills", "memory", "learning", "elementary"]
+    },
+    {
+      "id": "read-science-tech-01",
+      "title": "How Solar Microgrids Power Rural Classrooms",
+      "banglaTitle": "সৌর মাইক্রোগ্রিড কীভাবে গ্রামীণ শ্রেণিকক্ষে বিদ্যুৎ পৌঁছে দেয়",
+      "categorySlug": "science-and-technology",
+      "difficulty": "intermediate",
+      "cefrLevel": "B1",
+      "estimatedMinutes": 4,
+      "summaryEnglish": "An accessible look at decentralized solar microgrids bringing steady electricity to off-grid schools.",
+      "summaryBangla": "জাতীয় গ্রিডের বাইরে থাকা স্কুলগুলোতে নির্ভরযোগ্য বিদ্যুৎ পৌঁছাতে বিকেন্দ্রীকৃত সৌর মাইক্রোগ্রিডের ভূমিকা।",
+      "paragraphs": [
+        {
+          "id": "p1",
+          "order": 1,
+          "english": "Extending high-voltage power lines across wide rivers or remote islands often costs far more than small communities can afford. For decades, rural schools in isolated regions had to cancel evening study sessions whenever fuel for noisy generators ran out.",
+          "bangla": "প্রশস্ত নদী বা দুর্গম দ্বীপের ওপর দিয়ে উচ্চ-ভোল্টেজের বিদ্যুৎ লাইন টানা প্রায়ই ছোট জনগোষ্ঠীর সামর্থ্যের চেয়ে অনেক বেশি ব্যয়বহুল হয়। দশকের পর দশক ধরে বিচ্ছিন্ন অঞ্চলের গ্রামীণ স্কুলগুলোকে শব্দযুক্ত জেনারেটরের জ্বালানি শেষ হলেই সন্ধ্যার পড়াশোনা বন্ধ করতে হতো।"
+        },
+        {
+          "id": "p2",
+          "order": 2,
+          "english": "A solar microgrid solves this problem by generating and distributing electricity locally. Photovoltaic panels mounted on school rooftops capture sunlight during the day and convert it into direct current. An inverter then transforms that power into alternating current suitable for fans, LED lamps, and classroom computers.",
+          "bangla": "সৌর মাইক্রোগ্রিড স্থানীয়ভাবে বিদ্যুৎ উৎপাদন ও বিতরণ করে এই সমস্যার সমাধান দেয়। স্কুলের ছাদে বসানো ফটোভোল্টাইক প্যানেল দিনের বেলায় সূর্যালোক সংগ্রহ করে সেটিকে ডাইরেক্ট কারেন্টে রূপান্তর করে। এরপর একটি ইনভার্টার সেই বিদ্যুৎকে ফ্যান, এলইডি বাতি ও শ্রেণিকক্ষের কম্পিউটারের উপযোগী অল্টারনেটিং কারেন্টে বদলে দেয়।"
+        },
+        {
+          "id": "p3",
+          "order": 3,
+          "english": "To ensure electricity remains available on cloudy afternoons, modern microgrids store surplus energy inside lithium-iron-phosphate batteries. Smart charge controllers monitor battery temperature and prevent overcharging, which extends equipment lifespan.",
+          "bangla": "মেঘলা বিকেলেও যেন বিদ্যুৎ সরবরাহ চালু থাকে, সে জন্য আধুনিক মাইক্রোগ্রিড অতিরিক্ত শক্তি লিথিয়াম-আয়রন-ফসফেট ব্যাটারিতে সংরক্ষণ করে। স্মার্ট চার্জ কন্ট্রোলার ব্যাটারির তাপমাত্রা পর্যবেক্ষণ করে এবং অতিরিক্ত চার্জ হওয়া রোধ করে, যা যন্ত্রপাতির আয়ু বাড়ায়।"
+        },
+        {
+          "id": "p4",
+          "order": 4,
+          "english": "Reliable clean energy transforms daily education. Students can charge tablets for digital lessons, laboratories can run microscopes safely, and local technicians gain valuable skills maintaining the community's own energy network.",
+          "bangla": "নির্ভরযোগ্য পরিবেশবান্ধব বিদ্যুৎ দৈনন্দিন শিক্ষাব্যবস্থাকে বদলে দেয়। শিক্ষার্থীরা ডিজিটাল পাঠের জন্য ট্যাবলেট চার্জ করতে পারে, গবেষণাগারে নিরাপদে মাইক্রোস্কোপ চালানো যায় এবং স্থানীয় কারিগরেরা নিজেদের এলাকার বিদ্যুৎ নেটওয়ার্ক রক্ষণাবেক্ষণের মূল্যবান দক্ষতা অর্জন করেন।"
+        }
+      ],
+      "importantVocabulary": [
+        {
+          "word": "isolated",
+          "partOfSpeech": "adjective",
+          "banglaMeaning": "বিচ্ছিন্ন বা দূরবর্তী",
+          "banglaPronunciation": "আইসোলেটেড",
+          "contextNote": "মূল যোগাযোগ ব্যবস্থা থেকে দূরে অবস্থান করা।"
+        },
+        {
+          "word": "distributing",
+          "partOfSpeech": "verb",
+          "banglaMeaning": "বিতরণ বা বণ্টন করা",
+          "banglaPronunciation": "ডিস্ট্রিবিউটিং",
+          "contextNote": "বিভিন্ন ব্যবহারকারীর কাছে পৌঁছে দেওয়া।"
+        },
+        {
+          "word": "convert",
+          "partOfSpeech": "verb",
+          "banglaMeaning": "রূপান্তর করা",
+          "banglaPronunciation": "কনভার্ট",
+          "contextNote": "এক ধরনের শক্তি বা ফর্ম থেকে অন্য রূপে বদলানো।"
+        },
+        {
+          "word": "surplus",
+          "partOfSpeech": "adjective",
+          "banglaMeaning": "অতিরিক্ত বা উদ্বৃত্ত",
+          "banglaPronunciation": "সারপ্লাস",
+          "contextNote": "তাৎক্ষণিক চাহিদার চেয়ে বেশি পরিমাণ।"
+        },
+        {
+          "word": "lifespan",
+          "partOfSpeech": "noun",
+          "banglaMeaning": "আয়ুষ্কাল বা কার্যকাল",
+          "banglaPronunciation": "লাইফস্প্যান",
+          "contextNote": "কোনো যন্ত্র বা প্রাণীর টিকে থাকার সময়সীমা।"
+        },
+        {
+          "word": "maintaining",
+          "partOfSpeech": "verb",
+          "banglaMeaning": "রক্ষণাবেক্ষণ করা",
+          "banglaPronunciation": "মেইনটেইনিং",
+          "contextNote": "নিয়মিত দেখভাল করে সচল রাখা।"
+        }
+      ],
+      "comprehensionQuestions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "prompt": "What role does an inverter play in a solar microgrid?",
+          "options": [
+            "It cools the rooftop solar panels during summer",
+            "It changes direct current into alternating current for classroom devices",
+            "It carries electricity across wide rivers",
+            "It replaces classroom computers"
+          ],
+          "correctAnswer": "It changes direct current into alternating current for classroom devices",
+          "explanationBangla": "দ্বিতীয় অনুচ্ছেদে বলা হয়েছে, ইনভার্টার সৌর প্যানেলের ডাইরেক্ট কারেন্টকে ফ্যান, বাতি ও কম্পিউটারের উপযোগী অল্টারনেটিং কারেন্টে রূপান্তর করে।"
+        },
+        {
+          "id": "q2",
+          "type": "true_false",
+          "prompt": "True or False: Smart charge controllers increase battery life by monitoring temperature and avoiding overcharging.",
+          "options": ["True", "False"],
+          "correctAnswer": "True",
+          "explanationBangla": "তৃতীয় অনুচ্ছেদে ঠিক এই কথাই বলা হয়েছে যে স্মার্ট চার্জ কন্ট্রোলার তাপমাত্রা দেখে ও অতিরিক্ত চার্জ ঠেকিয়ে যন্ত্রপাতির আয়ু বাড়ায়।"
+        },
+        {
+          "id": "q3",
+          "type": "fill_blank",
+          "prompt": "Modern microgrids store _____ energy inside batteries for cloudy afternoons.",
+          "correctAnswer": "surplus",
+          "acceptableAnswers": ["surplus", "extra", "excess"],
+          "explanationBangla": "তৃতীয় অনুচ্ছেদে ব্যবহৃত শব্দটি হলো 'surplus' (অতিরিক্ত/উদ্বৃত্ত শক্তি)।"
+        },
+        {
+          "id": "q4",
+          "type": "find_meaning",
+          "prompt": "In paragraph 1, what does 'isolated regions' refer to?",
+          "options": [
+            "Crowded city business districts",
+            "Remote areas far from main power grids and transport links",
+            "Underground subway tunnels",
+            "Large university campuses"
+          ],
+          "correctAnswer": "Remote areas far from main power grids and transport links",
+          "explanationBangla": "'Isolated regions' বলতে মূল শহর বা বিদ্যুৎ নেটওয়ার্ক থেকে দূরে থাকা বিচ্ছিন্ন অঞ্চলকে বোঝানো হয়েছে।"
+        },
+        {
+          "id": "q5",
+          "type": "sentence_understanding",
+          "prompt": "Which community benefit is mentioned in the final paragraph besides lighting classrooms?",
+          "options": [
+            "Local technicians develop practical maintenance skills",
+            "Schools no longer need teachers",
+            "Students travel abroad every winter",
+            "Electricity becomes completely free worldwide"
+          ],
+          "correctAnswer": "Local technicians develop practical maintenance skills",
+          "explanationBangla": "শেষ অনুচ্ছেদে বলা হয়েছে, স্থানীয় কারিগরেরা এলাকার বিদ্যুৎ নেটওয়ার্ক রক্ষণাবেক্ষণ করে মূল্যবান দক্ষতা অর্জন করেন।"
+        },
+        {
+          "id": "q6",
+          "type": "short_answer",
+          "prompt": "What type of panels capture sunlight on school rooftops?",
+          "correctAnswer": "Photovoltaic panels",
+          "acceptableAnswers": ["photovoltaic panels", "photovoltaic", "solar panels"],
+          "keywords": ["photovoltaic"],
+          "explanationBangla": "দ্বিতীয় অনুচ্ছেদে স্পষ্টভাবে 'Photovoltaic panels' শব্দগুচ্ছটি ব্যবহার করা হয়েছে।"
+        }
+      ],
+      "writingPrompt": "Write a short paragraph explaining one way clean technology improves daily life in rural or urban Bangladesh.",
+      "writingPromptBangla": "পরিবেশবান্ধব প্রযুক্তি কীভাবে বাংলাদেশের গ্রাম বা শহরের দৈনন্দিন জীবনকে সহজ করে—সে বিষয়ে একটি ছোট ইংরেজি অনুচ্ছেদ লিখুন।",
+      "writingGuidanceBangla": "সৌরশক্তি, পরিষ্কার পানি বা ডিজিটাল শিক্ষার যেকোনো একটি উদাহরণ নিয়ে ৩–৫ বাক্য লিখতে পারেন।",
+      "tags": ["solar", "energy", "rural-education", "intermediate"]
+    },
+    {
+      "id": "read-general-knowledge-01",
+      "title": "Why Mangrove Forests Shield Coastal Cities",
+      "banglaTitle": "ম্যানগ্রোভ বন কীভাবে উপকূলীয় শহরগুলোকে রক্ষা করে",
+      "categorySlug": "general-knowledge",
+      "difficulty": "advanced",
+      "cefrLevel": "B2",
+      "estimatedMinutes": 5,
+      "summaryEnglish": "Exploring the ecological and protective value of mangrove wetlands such as the Sundarbans.",
+      "summaryBangla": "সুন্দরবনের মতো ম্যানগ্রোভ বনাঞ্চলের পরিবেশগত গুরুত্ব ও ঘূর্ণিঝড় প্রতিরোধে এর অবদান।",
+      "paragraphs": [
+        {
+          "id": "p1",
+          "order": 1,
+          "english": "Along tropical coastlines where freshwater rivers meet salty tides, mangrove trees thrive in conditions that would quickly kill ordinary forest species. Their tangled stilt roots rise above muddy banks like natural lattices, anchoring soft sediment even during violent storms.",
+          "bangla": "ক্রান্তীয় উপকূল বরাবর যেখানে মিঠাপানির নদী লবণাক্ত জোয়ারের সঙ্গে মেশে, সেখানে সাধারণ বনের গাছ দ্রুত মারা গেলেও ম্যানগ্রোভ গাছ টিকে থাকে। তাদের জট পাকানো ঠেসমূল কর্দমাক্ত তীরের ওপরে প্রাকৃতিক জালের মতো দাঁড়িয়ে থাকে এবং প্রচণ্ড ঝড়ের মধ্যেও নরম পলিমাটিকে ধরে রাখে।"
+        },
+        {
+          "id": "p2",
+          "order": 2,
+          "english": "The Sundarbans, shared by Bangladesh and India, remains the largest contiguous mangrove forest on Earth. Whenever cyclones approach from the Bay of Bengal, this dense green barrier absorbs wind speed and reduces storm surge height before waves reach inland villages and farmlands.",
+          "bangla": "বাংলাদেশ ও ভারতের মধ্যে বিস্তৃত সুন্দরবন এখনো পৃথিবীর বৃহত্তম অবিচ্ছিন্ন ম্যানগ্রোভ বন। বঙ্গোপসাগর থেকে যখনই ঘূর্ণিঝড় এগিয়ে আসে, তখন এই ঘন সবুজ প্রাচীর বাতাসের গতি শোষণ করে এবং ভেতরের গ্রাম ও কৃষিজমিতে পৌঁছানোর আগেই জলোচ্ছ্বাসের উচ্চতা কমিয়ে দেয়।"
+        },
+        {
+          "id": "p3",
+          "order": 3,
+          "english": "Beyond storm protection, mangroves act as rich biological nurseries and remarkable carbon sinks. Juvenile fish, crabs, and shrimp shelter among submerged roots away from open-ocean predators, supporting the livelihoods of millions of small-scale fishers.",
+          "bangla": "ঝড় থেকে সুরক্ষার পাশাপাশি ম্যানগ্রোভ বন সমৃদ্ধ জীববৈচিত্র্যের আঁতুড়ঘর এবং অসাধারণ কার্বন আধার হিসেবে কাজ করে। ছোট মাছ, কাঁকড়া ও চিংড়ি খোলা সাগরের শিকারি প্রাণীদের থেকে বাঁচতে ডুবে থাকা শিকড়ের মাঝে আশ্রয় নেয়, যা লক্ষ লক্ষ ক্ষুদ্র জেলের জীবিকা টিকিয়ে রাখে।"
+        },
+        {
+          "id": "p4",
+          "order": 4,
+          "english": "Because waterlogged mangrove soils decay organic matter very slowly, they lock away carbon for centuries. Protecting and restoring coastal wetlands therefore delivers a rare double return: immediate safety for coastal communities and long-term climate stability.",
+          "bangla": "জলাবদ্ধ ম্যানগ্রোভ মাটিতে জৈব পদার্থ খুব ধীরে পচে বলে তা শতাব্দীর পর শতাব্দী ধরে কার্বন আটকে রাখে। তাই উপকূলীয় জলাভূমি রক্ষা ও পুনরুদ্ধার করলে একসাথে দুটি বড় সুফল মেলে: উপকূলীয় মানুষের তাৎক্ষণিক নিরাপত্তা এবং দীর্ঘমেয়াদি জলবায়ু স্থিতিশীলতা।"
+        }
+      ],
+      "importantVocabulary": [
+        {
+          "word": "thrive",
+          "partOfSpeech": "verb",
+          "banglaMeaning": "ভালোভাবে বেড়ে ওঠা বা বিকশিত হওয়া",
+          "banglaPronunciation": "থ্রাইভ",
+          "contextNote": "কঠিন পরিবেশেও সুস্থভাবে টিকে থেকে বৃদ্ধি পাওয়া।"
+        },
+        {
+          "word": "contiguous",
+          "partOfSpeech": "adjective",
+          "banglaMeaning": "অবিচ্ছিন্ন বা পরস্পর সংলগ্ন",
+          "banglaPronunciation": "কনটিগুয়াস",
+          "contextNote": "মাঝে বড় বিচ্ছেদ না থেকে একটানা বিস্তৃত।"
+        },
+        {
+          "word": "absorbs",
+          "partOfSpeech": "verb",
+          "banglaMeaning": "শোষণ করে বা প্রশমিত করে",
+          "banglaPronunciation": "অ্যাবজর্বস",
+          "contextNote": "বাতাস, পানি বা আঘাতের শক্তি নিজের মধ্যে টেনে কমানো।"
+        },
+        {
+          "word": "nurseries",
+          "partOfSpeech": "noun",
+          "banglaMeaning": "লালন-পালনের ক্ষেত্র বা আঁতুড়ঘর",
+          "banglaPronunciation": "নার্সারিজ",
+          "contextNote": "যেখানে ছোট প্রাণী বা চারা নিরাপদে বেড়ে ওঠে।"
+        },
+        {
+          "word": "livelihoods",
+          "partOfSpeech": "noun",
+          "banglaMeaning": "জীবিকা বা উপার্জনের পথ",
+          "banglaPronunciation": "লাইভলিহুডস",
+          "contextNote": "মানুষের বেঁচে থাকার জন্য প্রয়োজনীয় আয় ও পেশা।"
+        },
+        {
+          "word": "restoring",
+          "partOfSpeech": "verb",
+          "banglaMeaning": "পুনরুদ্ধার করা বা আগের অবস্থায় ফিরিয়ে আনা",
+          "banglaPronunciation": "রিস্টোরিং",
+          "contextNote": "ক্ষতিগ্রস্ত বন বা পরিবেশকে আবার সুস্থ অবস্থায় গড়ে তোলা।"
+        }
+      ],
+      "comprehensionQuestions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "prompt": "How do mangroves lessen cyclone damage to inland towns?",
+          "options": [
+            "By freezing ocean water near the coast",
+            "By slowing wind speeds and lowering storm surge wave height",
+            "By turning saltwater completely into fresh drinking water",
+            "By blocking river boats from leaving harbors"
+          ],
+          "correctAnswer": "By slowing wind speeds and lowering storm surge wave height",
+          "explanationBangla": "দ্বিতীয় অনুচ্ছেদে বলা হয়েছে, ম্যানগ্রোভের ঘন প্রাচীর বাতাসের গতি শোষণ করে এবং জলোচ্ছ্বাসের উচ্চতা কমিয়ে দেয়।"
+        },
+        {
+          "id": "q2",
+          "type": "true_false",
+          "prompt": "True or False: Waterlogged mangrove soil breaks down organic matter very rapidly.",
+          "options": ["True", "False"],
+          "correctAnswer": "False",
+          "explanationBangla": "চতুর্থ অনুচ্ছেদে বলা হয়েছে জলাবদ্ধ মাটিতে জৈব পদার্থ খুব ধীরে ('very slowly') পচে, যার ফলে কার্বন দীর্ঘদিন আবদ্ধ থাকে।"
+        },
+        {
+          "id": "q3",
+          "type": "fill_blank",
+          "prompt": "Tangled stilt roots anchor soft _____ even during violent storms.",
+          "correctAnswer": "sediment",
+          "acceptableAnswers": ["sediment", "soil", "mud"],
+          "explanationBangla": "প্রথম অনুচ্ছেদে ব্যবহৃত শব্দটি হলো 'sediment' (নরম পলি বা তলানি)।"
+        },
+        {
+          "id": "q4",
+          "type": "find_meaning",
+          "prompt": "What does 'contiguous' mean in paragraph 2?",
+          "options": [
+            "Connected together in one continuous area",
+            "Separated into tiny distant islands",
+            "Recently planted by machines",
+            "Completely dry throughout the year"
+          ],
+          "correctAnswer": "Connected together in one continuous area",
+          "explanationBangla": "'Contiguous' অর্থ পরস্পর সংলগ্ন বা একটানা অবিচ্ছিন্নভাবে বিস্তৃত।"
+        },
+        {
+          "id": "q5",
+          "type": "sentence_understanding",
+          "prompt": "What is the 'double return' described in the final paragraph?",
+          "options": [
+            "Higher timber sales and wider shipping lanes",
+            "Immediate storm protection for coastal people and long-term carbon storage for climate stability",
+            "More tourist hotels and lower fuel taxes",
+            "Faster river currents and deeper harbors"
+          ],
+          "correctAnswer": "Immediate storm protection for coastal people and long-term carbon storage for climate stability",
+          "explanationBangla": "শেষ অনুচ্ছেদে দুটি সুফলের কথা বলা হয়েছে—উপকূলীয় মানুষের তাৎক্ষণিক নিরাপত্তা এবং দীর্ঘমেয়াদি জলবায়ু স্থিতিশীলতা।"
+        },
+        {
+          "id": "q6",
+          "type": "short_answer",
+          "prompt": "Name one aquatic creature mentioned in paragraph 3 that shelters among mangrove roots.",
+          "correctAnswer": "Juvenile fish, crabs, or shrimp",
+          "acceptableAnswers": ["fish", "crabs", "crab", "shrimp", "juvenile fish"],
+          "keywords": ["fish", "crab", "shrimp"],
+          "explanationBangla": "তৃতীয় অনুচ্ছেদ অনুযায়ী ছোট মাছ ('juvenile fish'), কাঁকড়া ('crabs') ও চিংড়ি ('shrimp') ম্যানগ্রোভ শিকড়ের মাঝে আশ্রয় নেয়।"
+        }
+      ],
+      "writingPrompt": "Write 4 to 5 sentences discussing why protecting natural ecosystems like the Sundarbans matters for future generations.",
+      "writingPromptBangla": "সুন্দরবনের মতো প্রাকৃতিক বাস্তুতন্ত্র রক্ষা করা ভবিষ্যৎ প্রজন্মের জন্য কেন জরুরি—তা নিয়ে ৪ থেকে ৫টি ইংরেজি বাক্যে লিখুন।",
+      "writingGuidanceBangla": "বাস্তব যুক্তি (ঘূর্ণিঝড় প্রতিরোধ, জীববৈচিত্র্য, বা জলবায়ু) যুক্ত করে পরিষ্কার cause-and-effect বাক্য লিখুন।",
+      "tags": ["environment", "sundarbans", "climate", "advanced"]
+    }
+  ]
+}

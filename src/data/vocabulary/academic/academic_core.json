@@ -1,0 +1,177 @@
+{
+  "schemaVersion": 1,
+  "datasetId": "orvy-academic-starter-v1",
+  "name": "Academic, IELTS & Formal English Core",
+  "version": "1.0.0",
+  "sourceName": "ORVY Starter Vocabulary Pack",
+  "sourceLicense": "CC0-1.0",
+  "exportedAt": "2026-12-05T00:00:00.000Z",
+  "words": [
+    {
+      "headword": "Analyze",
+      "pronunciation": "an-uh-lyz",
+      "phoneticUk": "/ˈæn.əl.aɪz/",
+      "phoneticUs": "/ˈæn.əl.aɪz/",
+      "difficulty": "intermediate",
+      "cefrLevel": "B2",
+      "categorySlugs": ["academic-vocabulary", "ielts-vocabulary", "verbs"],
+      "tags": ["research", "critical-thinking"],
+      "verificationStatus": "needs_review",
+      "meanings": [
+        {
+          "partOfSpeech": "verb",
+          "definition": "To examine methodically and in detail the constitution or structure of something for explanation or interpretation.",
+          "banglaMeanings": ["বিশ্লেষণ করা", "খুঁটিয়ে পরীক্ষা করা"],
+          "synonyms": ["examine", "evaluate", "investigate"],
+          "antonyms": ["ignore", "overlook"],
+          "register": "academic",
+          "verificationStatus": "needs_review",
+          "examples": [
+            {
+              "sentence": "Researchers analyze survey data before publishing conclusions.",
+              "banglaTranslation": "গবেষকরা সিদ্ধান্ত প্রকাশের আগে জরিপের তথ্য বিশ্লেষণ করেন।"
+            }
+          ]
+        }
+      ],
+      "forms": [
+        { "form": "analyzes", "formType": "third_person_singular" },
+        { "form": "analyzed", "formType": "past" },
+        { "form": "analyzed", "formType": "past_participle" },
+        { "form": "analyzing", "formType": "present_participle" },
+        { "form": "analysis", "formType": "noun_form" },
+        { "form": "analytical", "formType": "adjective_form" }
+      ]
+    },
+    {
+      "headword": "Resilient",
+      "pronunciation": "ri-zil-yuhnt",
+      "phoneticUk": "/rɪˈzɪl.i.ənt/",
+      "phoneticUs": "/rɪˈzɪl.jənt/",
+      "difficulty": "upper_intermediate",
+      "cefrLevel": "C1",
+      "categorySlugs": ["academic-vocabulary", "ielts-vocabulary", "advanced-vocabulary", "adjectives"],
+      "tags": ["character", "systems"],
+      "verificationStatus": "needs_review",
+      "meanings": [
+        {
+          "partOfSpeech": "adjective",
+          "definition": "Able to withstand or recover quickly from difficult conditions or failure.",
+          "banglaMeanings": ["সহনশীল", "দ্রুত ঘুরে দাঁড়াতে সক্ষম", "স্থিতিস্থাপক"],
+          "synonyms": ["adaptable", "robust", "hardy"],
+          "antonyms": ["fragile", "vulnerable"],
+          "register": "formal",
+          "verificationStatus": "needs_review",
+          "examples": [
+            {
+              "sentence": "Local communities proved resilient after the storm.",
+              "banglaTranslation": "ঝড়ের পর স্থানীয় মানুষজন দ্রুত ঘুরে দাঁড়াতে সক্ষম প্রমাণিত হয়েছে।"
+            }
+          ]
+        }
+      ],
+      "forms": [
+        { "form": "resilience", "formType": "noun_form" },
+        { "form": "resiliently", "formType": "adverb_form" }
+      ]
+    },
+    {
+      "headword": "Coherent",
+      "pronunciation": "koh-heer-uhnt",
+      "phoneticUk": "/kəʊˈhɪə.rənt/",
+      "phoneticUs": "/koʊˈhɪr.ənt/",
+      "difficulty": "upper_intermediate",
+      "cefrLevel": "C1",
+      "categorySlugs": ["academic-vocabulary", "formal-english", "ielts-vocabulary", "adjectives"],
+      "tags": ["writing", "logic"],
+      "verificationStatus": "needs_review",
+      "meanings": [
+        {
+          "partOfSpeech": "adjective",
+          "definition": "Logical, consistent, and clearly structured so that ideas fit together well.",
+          "banglaMeanings": ["সুসংগত", "যুক্তিসঙ্গত", "সুস্পষ্ট"],
+          "synonyms": ["logical", "consistent", "lucid"],
+          "antonyms": ["incoherent", "confused"],
+          "register": "academic",
+          "verificationStatus": "needs_review",
+          "examples": [
+            {
+              "sentence": "An academic essay requires a coherent argument from start to finish.",
+              "banglaTranslation": "একটি একাডেমিক প্রবন্ধে শুরু থেকে শেষ পর্যন্ত সুসংগত যুক্তি থাকা প্রয়োজন।"
+            }
+          ]
+        }
+      ],
+      "forms": [
+        { "form": "coherence", "formType": "noun_form" },
+        { "form": "coherently", "formType": "adverb_form" }
+      ]
+    },
+    {
+      "headword": "Substantial",
+      "pronunciation": "suhb-stan-shuhl",
+      "phoneticUk": "/səbˈstæn.ʃəl/",
+      "phoneticUs": "/səbˈstæn.ʃəl/",
+      "difficulty": "upper_intermediate",
+      "cefrLevel": "B2",
+      "categorySlugs": ["academic-vocabulary", "formal-english", "ielts-vocabulary", "adjectives"],
+      "tags": ["quantity", "writing"],
+      "verificationStatus": "needs_review",
+      "meanings": [
+        {
+          "partOfSpeech": "adjective",
+          "definition": "Of considerable importance, size, or worth.",
+          "banglaMeanings": ["উল্লেখযোগ্য", "যথেষ্ট পরিমাণ", "বাস্তবসম্মত"],
+          "synonyms": ["significant", "considerable", "sizable"],
+          "antonyms": ["negligible", "minor"],
+          "register": "formal",
+          "verificationStatus": "needs_review",
+          "examples": [
+            {
+              "sentence": "The report shows substantial progress in literacy rates.",
+              "banglaTranslation": "প্রতিবেদনটি সাক্ষরতার হারে উল্লেখযোগ্য অগ্রগতি দেখাচ্ছে।"
+            }
+          ]
+        }
+      ],
+      "forms": [
+        { "form": "substantially", "formType": "adverb_form" }
+      ]
+    },
+    {
+      "headword": "Mitigate",
+      "pronunciation": "mit-i-gayt",
+      "phoneticUk": "/ˈmɪt.ɪ.ɡeɪt/",
+      "phoneticUs": "/ˈmɪt̬.ə.ɡeɪt/",
+      "difficulty": "advanced",
+      "cefrLevel": "C1",
+      "categorySlugs": ["academic-vocabulary", "advanced-vocabulary", "formal-english", "verbs"],
+      "tags": ["risk", "policy"],
+      "verificationStatus": "needs_review",
+      "meanings": [
+        {
+          "partOfSpeech": "verb",
+          "definition": "To make something harmful, unpleasant, or bad less severe or serious.",
+          "banglaMeanings": ["প্রশমিত করা", "কমানো", "লাঘব করা"],
+          "synonyms": ["alleviate", "reduce", "lessen"],
+          "antonyms": ["aggravate", "worsen"],
+          "register": "formal",
+          "verificationStatus": "needs_review",
+          "examples": [
+            {
+              "sentence": "Early planning helps mitigate unexpected project risks.",
+              "banglaTranslation": "আগাম পরিকল্পনা অপ্রত্যাশিত প্রকল্প ঝুঁকি কমাতে সাহায্য করে।"
+            }
+          ]
+        }
+      ],
+      "forms": [
+        { "form": "mitigates", "formType": "third_person_singular" },
+        { "form": "mitigated", "formType": "past" },
+        { "form": "mitigated", "formType": "past_participle" },
+        { "form": "mitigating", "formType": "present_participle" },
+        { "form": "mitigation", "formType": "noun_form" }
+      ]
+    }
+  ]
+}

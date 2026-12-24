@@ -1,0 +1,203 @@
+{
+  "schemaVersion": 1,
+  "datasetId": "orvy-programming-starter-v1",
+  "name": "Programming, OOP & Web Development Core",
+  "version": "1.0.0",
+  "sourceName": "ORVY Starter Vocabulary Pack",
+  "sourceLicense": "CC0-1.0",
+  "exportedAt": "2026-12-05T00:00:00.000Z",
+  "words": [
+    {
+      "headword": "Algorithm",
+      "pronunciation": "al-guh-rith-uhm",
+      "phoneticUk": "/ˈæl.ɡə.rɪ.ðəm/",
+      "phoneticUs": "/ˈæl.ɡə.rɪ.ðəm/",
+      "difficulty": "intermediate",
+      "cefrLevel": "B2",
+      "categorySlugs": ["programming", "python", "software-engineering", "nouns"],
+      "tags": ["logic", "computation"],
+      "verificationStatus": "needs_review",
+      "meanings": [
+        {
+          "partOfSpeech": "noun",
+          "definition": "A step-by-step procedure or set of rules followed to solve a problem or perform a computation.",
+          "banglaMeanings": ["অ্যালগরিদম", "সমস্যা সমাধানের ধাপে ধাপে নিয়ম"],
+          "synonyms": ["procedure", "method", "formula"],
+          "antonyms": [],
+          "register": "technical",
+          "verificationStatus": "needs_review",
+          "examples": [
+            {
+              "sentence": "Choosing an efficient sorting algorithm saves significant processing time.",
+              "banglaTranslation": "একটি কার্যকর সাজানোর অ্যালগরিদম বেছে নিলে প্রক্রিয়াকরণের অনেক সময় বাঁচে।"
+            }
+          ]
+        }
+      ],
+      "forms": [
+        { "form": "algorithms", "formType": "plural" },
+        { "form": "algorithmic", "formType": "adjective_form" }
+      ]
+    },
+    {
+      "headword": "Variable",
+      "pronunciation": "vair-ee-uh-buhl",
+      "phoneticUk": "/ˈveə.ri.ə.bəl/",
+      "phoneticUs": "/ˈver.i.ə.bəl/",
+      "difficulty": "elementary",
+      "cefrLevel": "B1",
+      "categorySlugs": ["programming", "javascript", "python", "nouns", "adjectives"],
+      "tags": ["multi-meaning", "coding"],
+      "verificationStatus": "needs_review",
+      "meanings": [
+        {
+          "partOfSpeech": "noun",
+          "definition": "A named storage location in a program that holds a value which can change during execution.",
+          "banglaMeanings": ["চলক", "পরিবর্তনশীল মান ধারণকারী নাম"],
+          "contextNote": "Programming & Mathematics",
+          "synonyms": ["identifier", "placeholder"],
+          "antonyms": ["constant"],
+          "register": "technical",
+          "verificationStatus": "needs_review",
+          "examples": [
+            {
+              "sentence": "Declare a variable to store the user's current score.",
+              "banglaTranslation": "ব্যবহারকারীর বর্তমান স্কোর সংরক্ষণ করতে একটি চলক ঘোষণা করুন।"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": "adjective",
+          "definition": "Able to change or adapt; not consistent or fixed.",
+          "banglaMeanings": ["পরিবর্তনশীল", "অস্থির"],
+          "contextNote": "General usage",
+          "synonyms": ["changeable", "flexible"],
+          "antonyms": ["fixed", "constant"],
+          "register": "neutral",
+          "verificationStatus": "needs_review",
+          "examples": [
+            {
+              "sentence": "Mountain weather is highly variable throughout the afternoon.",
+              "banglaTranslation": "বিকেলজুড়ে পাহাড়ের আবহাওয়া অত্যন্ত পরিবর্তনশীল থাকে।"
+            }
+          ]
+        }
+      ],
+      "forms": [
+        { "form": "variables", "formType": "plural" },
+        { "form": "variability", "formType": "noun_form" }
+      ]
+    },
+    {
+      "headword": "Inheritance",
+      "pronunciation": "in-her-i-tuhns",
+      "phoneticUk": "/ɪnˈher.ɪ.təns/",
+      "phoneticUs": "/ɪnˈher.ə.təns/",
+      "difficulty": "upper_intermediate",
+      "cefrLevel": "B2",
+      "categorySlugs": ["oop", "programming", "python", "css", "nouns"],
+      "tags": ["multi-meaning", "oop"],
+      "verificationStatus": "needs_review",
+      "meanings": [
+        {
+          "partOfSpeech": "noun",
+          "definition": "A mechanism in object-oriented programming where a new class acquires properties and methods from an existing class.",
+          "banglaMeanings": ["উত্তরাধিকার প্রক্রিয়া", "গুণাবলি উত্তরাধিকারসূত্রে লাভ"],
+          "contextNote": "Object-Oriented Programming & CSS",
+          "synonyms": ["derivation", "extension"],
+          "antonyms": [],
+          "register": "technical",
+          "verificationStatus": "needs_review",
+          "examples": [
+            {
+              "sentence": "Inheritance allows subclasses to reuse shared behavior cleanly.",
+              "banglaTranslation": "উত্তরাধিকার প্রক্রিয়া সাবক্লাসগুলোকে অভিন্ন বৈশিষ্ট্য পুনরায় ব্যবহার করতে দেয়।"
+            }
+          ]
+        },
+        {
+          "partOfSpeech": "noun",
+          "definition": "Property, money, or traits passed down from parents or ancestors.",
+          "banglaMeanings": ["উত্তরাধিকার", "পৈতৃক সম্পত্তি"],
+          "contextNote": "General & Family usage",
+          "synonyms": ["legacy", "heritage"],
+          "antonyms": [],
+          "register": "neutral",
+          "verificationStatus": "needs_review",
+          "examples": [
+            {
+              "sentence": "She used her inheritance to fund community libraries.",
+              "banglaTranslation": "সে তার উত্তরাধিকারসূত্রে পাওয়া অর্থ দিয়ে পাঠাগার গড়ে তুলেছিল।"
+            }
+          ]
+        }
+      ],
+      "forms": [
+        { "form": "inherit", "formType": "verb_form" }
+      ]
+    },
+    {
+      "headword": "Responsive",
+      "pronunciation": "ri-spon-siv",
+      "phoneticUk": "/rɪˈspɒn.sɪv/",
+      "phoneticUs": "/rɪˈspɑːn.sɪv/",
+      "difficulty": "intermediate",
+      "cefrLevel": "B2",
+      "categorySlugs": ["web-development", "css", "html", "adjectives"],
+      "tags": ["ui", "frontend"],
+      "verificationStatus": "needs_review",
+      "meanings": [
+        {
+          "partOfSpeech": "adjective",
+          "definition": "Adapting smoothly to different screen sizes, devices, or user interactions.",
+          "banglaMeanings": ["প্রতিক্রিয়াশীল", "পর্দার আকার অনুযায়ী মানানসই"],
+          "synonyms": ["adaptive", "flexible"],
+          "antonyms": ["rigid", "unresponsive"],
+          "register": "technical",
+          "verificationStatus": "needs_review",
+          "examples": [
+            {
+              "sentence": "A responsive layout stays readable on both phones and wide monitors.",
+              "banglaTranslation": "একটি মানানসই লেআউট মোবাইল এবং বড় পর্দা উভয়েই সহজে পড়া যায়।"
+            }
+          ]
+        }
+      ],
+      "forms": [
+        { "form": "responsiveness", "formType": "noun_form" },
+        { "form": "respond", "formType": "verb_form" }
+      ]
+    },
+    {
+      "headword": "Asynchronous",
+      "pronunciation": "ay-sing-kruh-nuhs",
+      "phoneticUk": "/eɪˈsɪŋ.krə.nəs/",
+      "phoneticUs": "/eɪˈsɪŋ.krə.nəs/",
+      "difficulty": "advanced",
+      "cefrLevel": "C1",
+      "categorySlugs": ["javascript", "web-development", "programming", "adjectives"],
+      "tags": ["concurrency", "async"],
+      "verificationStatus": "needs_review",
+      "meanings": [
+        {
+          "partOfSpeech": "adjective",
+          "definition": "Occurring independently of the main program flow without blocking subsequent operations while waiting for completion.",
+          "banglaMeanings": ["অসমকালীন", "মূল ধারাকে না থামিয়ে চলা"],
+          "synonyms": ["non-blocking", "concurrent"],
+          "antonyms": ["synchronous", "blocking"],
+          "register": "technical",
+          "verificationStatus": "needs_review",
+          "examples": [
+            {
+              "sentence": "Asynchronous queries keep the interface smooth while data loads.",
+              "banglaTranslation": "তথ্য লোড হওয়ার সময় অসমকালীন কোয়েরি ইন্টারফেসকে মসৃণ রাখে।"
+            }
+          ]
+        }
+      ],
+      "forms": [
+        { "form": "asynchronously", "formType": "adverb_form" }
+      ]
+    }
+  ]
+}
